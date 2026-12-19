@@ -33,6 +33,11 @@ If you've never used Neovim, the vocabulary below will help. If you have, skip p
 - [**operator.nvim**](operator-nvim/) — a small library for plugin authors who want to invent their own keyboard commands without wrestling with Vim's internals.
 - [**vimhelp.nvim**](vimhelp-nvim/) — a full-text search engine over Neovim's built-in help pages. Search for a concept, not just an exact tag.
 
+### Plugin authoring tools
+
+- [**plug-audit**](plug-audit/) — a static analyzer that checks a Neovim plugin repo against the quiet conventions every long-lived plugin ends up following.
+- [**plug-scaffold**](plug-scaffold/) — a project generator that creates a new plugin skeleton, ready to build and release on the first commit. Pairs with `plug-audit`: scaffolds are clean out of the box.
+
 ### Python-focused tools
 
 - [**python.nvim**](python-nvim/) — a one-stop plugin for Python development in Neovim: testing, debugging, formatting, virtual environments, and task runners.
