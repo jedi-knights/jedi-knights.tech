@@ -23,8 +23,10 @@ RUN git config --global --add safe.directory /src \
 FROM caddy:alpine
 
 COPY --from=build /src/public /srv
+COPY Caddyfile /etc/caddy/Caddyfile
 
 EXPOSE 8080
 
-# file-server auto-serves index.html + 404.html from the root.
-CMD ["caddy", "file-server", "--root", "/srv", "--listen", ":8080"]
+# Caddyfile handles the /login → /portal/sign-in redirect alongside
+# static file serving; see Caddyfile for the per-directive rationale.
+CMD ["caddy", "run", "--config", "/etc/caddy/Caddyfile"]

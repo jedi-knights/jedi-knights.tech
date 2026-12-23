@@ -18,6 +18,18 @@
             </a>
           </li>
           {{ end }}
+          {{/* Sign in: handled by login-ui at /portal/sign-in behind
+               jk-api-gateway. Hardcoded rather than menu-driven because
+               the apex Hugo build has SectionPagesMenu="main" which
+               auto-populates the main menu from content/en/* sections
+               and silently drops any additional menu entries declared
+               in config. See jedi-knights/architecture
+               docs/portal-on-apex.md for the trajectory. */}}
+          <li class="list f5 f4-ns fw4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
+            <a class="hover-white no-underline white-90" href="/portal/sign-in" title="Sign in">
+              Sign in
+            </a>
+          </li>
         </ul>
       {{ end }}
       {{ partialCached "social-follow.html" . }}
