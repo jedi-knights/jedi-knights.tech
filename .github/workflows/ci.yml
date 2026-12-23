@@ -87,19 +87,6 @@ jobs:
       - name: Setup flyctl
         uses: superfly/flyctl-actions/setup-flyctl@master
 
-      # Secret-shape sanity probe. Prints only token length + first-6
-      # chars (token is 687 chars + prefix "FlyV1 fm..."). Zero length
-      # means the secret never reached CI; mismatched length means
-      # something between `gh secret set` and $FLY_API_TOKEN mangled
-      # the value. Remove this step once the auth is proven working.
-      - name: Check token shape
-        env:
-          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
-        run: |
-          echo "token len: ${#FLY_API_TOKEN}"
-          echo "starts with: ${FLY_API_TOKEN:0:6}"
-          printf 'last byte hex: 0x'; printf '%s' "${FLY_API_TOKEN: -1}" | xxd -p
-
       # fly deploy runs the Dockerfile's multi-stage build on Fly's
       # remote builder — the builder stage installs pinned Hugo and
       # runs `hugo --minify`, then the runtime stage serves
