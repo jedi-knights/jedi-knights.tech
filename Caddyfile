@@ -1,0 +1,16 @@
+# Caddy config for jk-apex (Hugo static site). The container runs
+# `caddy run --config /etc/caddy/Caddyfile`; this file lives at that
+# path per the Dockerfile. See fly.apex.toml.
+
+:8080 {
+	# /login is a user-typed convenience URL. Redirect to the actual
+	# login-ui handler mounted at /portal/sign-in behind the gateway.
+	# Permanent (308) so browsers cache the mapping and the redirect
+	# stops being a per-visit round trip.
+	redir /login /portal/sign-in permanent
+
+	# Static site root. Caddy's file_server auto-serves index.html on
+	# directory requests and surfaces 404.html when Hugo generated one.
+	root * /srv
+	file_server
+}
