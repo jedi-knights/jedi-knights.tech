@@ -1,3 +1,10 @@
+## [1.2.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.1.0...1.2.0) (2026-12-23)
+
+
+### Features
+
+* **apex:** Sign in nav link + /login → /portal/sign-in redirect ([9823240](https://github.com/jedi-knights/jedi-knights.tech/commit/98232400c729f4ee526579805269ceb341e184e0))
+
 ## [1.1.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.0.0...1.1.0) (2026-08-18)
 
 
