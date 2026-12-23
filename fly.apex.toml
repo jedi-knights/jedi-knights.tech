@@ -1,0 +1,49 @@
+# Fly.io deployment for jk-apex — Hugo static marketing site, served
+# as the apex catch-all behind jk-api-gateway. See
+# jedi-knights/architecture docs/portal-on-apex.md for the trajectory.
+#
+# Deploy: fly deploy -c fly.apex.toml
+# First-time setup: fly apps create jk-apex -o personal
+#
+# The gateway's `apex` route block in jk-api-gateway's gateway.yaml
+# points at http://jk-apex.internal:8080 — this file defines that
+# origin.
+
+app            = "jk-apex"
+primary_region = "iad"
+
+kill_signal  = "SIGTERM"
+kill_timeout = "10s"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[http_service]
+  internal_port        = 8080
+  force_https          = true
+  # Always-on apex: no scale-to-zero. Cold starts on a user-facing
+  # landing page are visible and hurt trust; the cost of a second
+  # shared-cpu-1x machine is lower than the cost of one slow apex load
+  # from a cold prospect.
+  auto_stop_machines   = false
+  auto_start_machines  = true
+  min_machines_running = 2
+
+  # Caddy's file-server serves "/" as index.html; GET / is the
+  # cheapest readiness probe we can fire.
+  [[http_service.checks]]
+    path         = "/"
+    method       = "GET"
+    interval     = "15s"
+    timeout      = "5s"
+    grace_period = "10s"
+
+[[vm]]
+  size   = "shared-cpu-1x"
+  memory = "256mb"
+
+# No [metrics] block. jk-apex is a static file server, not a
+# go-platform-instrumented Go service — the fleet-wide "observability
+# is non-negotiable" rule in jedi-knights/architecture CLAUDE.md
+# applies to Go services. Caddy's own logs reach the Fly log stream
+# via stdout and are sufficient for a static apex.
