@@ -1,5 +1,8 @@
-# Sample workflow for building and deploying a Hugo site to GitHub Pages
-name: Deploy Hugo site to Pages
+# CI/CD for jedi-knights.tech. Hugo static site served from jk-apex
+# on Fly.io (see fly.apex.toml + Dockerfile). The portal-on-apex
+# trajectory in jedi-knights/architecture docs/portal-on-apex.md
+# tracks why.
+name: CI / Deploy to Fly
 
 on:
   # Runs on pushes targeting the default branch
@@ -8,12 +11,6 @@ on:
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
-
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
-# permissions:
-#   contents: read
-#   pages: write
-#   id-token: write
 
 # Default to bash
 defaults:
@@ -60,22 +57,20 @@ jobs:
         run: |
           git log -1 --pretty=%B | npx commitlint --verbose
 
+      # Build the site here to catch Hugo-build regressions in CI even
+      # though the deploy job rebuilds inside the Dockerfile's builder
+      # stage. baseURL comes from hugo.toml (currently
+      # 'https://jedi-knights.tech/') — no --baseURL override; the
+      # previous `--baseURL "${{ steps.pages.outputs.base_url }}/"` arg
+      # referenced a `pages` step that never existed, so it has been
+      # silently building with an empty baseURL since the workflow was
+      # ported from the GitHub Pages sample.
       - name: Build with Hugo
         env:
-          # For maximum backward compatibility with Hugo modules
           HUGO_ENVIRONMENT: production
           HUGO_ENV: production
         run: |
-          hugo \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
-
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: public
-          path: ./public
-
+          hugo --minify
 
   # Deployment job
   deploy:
@@ -86,8 +81,25 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          submodules: recursive
           fetch-depth: 0
 
+      - name: Setup flyctl
+        uses: superfly/flyctl-actions/setup-flyctl@master
+
+      # fly deploy runs the Dockerfile's multi-stage build on Fly's
+      # remote builder — the builder stage installs pinned Hugo and
+      # runs `hugo --minify`, then the runtime stage serves
+      # /src/public via caddy on :8080. See Dockerfile + fly.apex.toml.
+      # --remote-only skips the local Docker daemon that the CI runner
+      # does not have.
+      - name: Deploy to Fly (jk-apex)
+        run: flyctl deploy -c fly.apex.toml --remote-only
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+
+      # Semantic Release uses the committed CHANGELOG + conventional
+      # commits to cut version tags. Unaffected by the deploy switch.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
@@ -96,32 +108,6 @@ jobs:
       - name: Install Dependencies
         run: |
           npm install
-
-      - name: Download artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: public
-          path: ./public
-
-      - name: Configure AWS Credentials
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          aws-region: us-east-1
-
-      - name: Install AWS CLI
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y python3-pip
-          sudo pip3 install awscli
-        if: success()  # Only run if previous steps were successful
-
-      - name: Deploy to S3
-        run: |
-          aws s3 sync public/ s3://jedi-knights.tech
-        env:
-          AWS_S3_BUCKET_URL: s3://jedi-knights.tech
 
       - name: Run Semantic Release
         run: |
