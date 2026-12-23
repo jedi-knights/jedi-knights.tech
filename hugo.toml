@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://jedi-knights.tech/'
 languageCode = 'en-us'
 title = 'The Jedi-Knights Collective'
 theme = 'ananke'
