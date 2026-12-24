@@ -1,3 +1,10 @@
+## [1.5.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.4.0...1.5.0) (2026-12-24)
+
+
+### Features
+
+* **theme:** WCAG-safe palette swap in jk.css + commit DESIGN.md ([7aaa783](https://github.com/jedi-knights/jedi-knights.tech/commit/7aaa783bab939f2592f52828e5354659e9054dd3)), closes [#c3663](https://github.com/jedi-knights/jedi-knights.tech/issues/c3663)
+
 ## [1.4.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.3.0...1.4.0) (2026-12-24)
 
 
