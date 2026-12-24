@@ -1,3 +1,10 @@
+## [1.6.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.5.0...1.6.0) (2026-12-24)
+
+
+### Features
+
+* **nav:** rename apex CTA from "Get started" to "Join the Collective" (closes impeccable F8) ([#18](https://github.com/jedi-knights/jedi-knights.tech/issues/18)) ([30b311c](https://github.com/jedi-knights/jedi-knights.tech/commit/30b311c68ab9681537edc50679a9edb15ad324a5))
+
 ## [1.5.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.4.0...1.5.0) (2026-12-24)
 
 
