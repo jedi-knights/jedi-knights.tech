@@ -1,0 +1,270 @@
+/*
+ * jk.css — the Jedi-Knights Collective design system.
+ *
+ * Authored from the tokens and named rules in DESIGN.md (local to
+ * this repo). Served at /theme/jk.css by jk-apex; also consumed by
+ * login-ui's base.html behind the apex /portal/* path mount (both
+ * paths resolve to this file via jk-api-gateway).
+ *
+ * Phase 2 of the portal-on-apex trajectory
+ * (jedi-knights/architecture docs/portal-on-apex.md).
+ *
+ * Non-negotiable scope guardrails from DESIGN.md:
+ *   - No JS framework, no SPA primitives. CSS only.
+ *   - One accent only. Honeyed Terracotta (--jk-color-primary) is
+ *     the sole interactive color — never on backgrounds, borders,
+ *     or decorative fills. Capped at ~10% of any screen.
+ *
+ * Load order: Ananke's GetMainCSS first, this bundle second —
+ * see jedi-knights.tech/layouts/partials/site-style.html. Rules
+ * below override Ananke defaults where they conflict (links,
+ * primary buttons) and leave Tachyons utilities alone otherwise.
+ */
+
+/* ================================================================
+ * Tokens — compiled from DESIGN.md frontmatter.
+ * ================================================================ */
+
+:root {
+  /* --- Colors ---
+   * Primary + primary-deep: the single accent + its hover state.
+   * Everything else: neutral stops lifted from Ananke / Tachyons.
+   */
+  --jk-color-primary:        #c3663a; /* Honeyed Terracotta */
+  --jk-color-primary-deep:   #a2512a; /* Terracotta Deep (hover + pressed) */
+  --jk-color-masthead-black: #000000;
+  --jk-color-near-white:     #f4f4f4; /* page background (warmer than #fff) */
+  --jk-color-light-gray:     #eeeeee; /* ghost-button resting fill */
+  --jk-color-moon-gray:      #cccccc; /* ghost-button border + hover fill */
+  --jk-color-dark-gray:      #333333; /* body copy (NOT pure black) */
+  --jk-color-mid-gray:       #555555; /* secondary copy, timestamps */
+  --jk-color-light-silver:   #aaaaaa; /* masthead site title */
+
+  /* --- Typography ---
+   * Avenir for structural chrome (nav, labels, body).
+   * Athelas for editorial (card titles, section headings in posts).
+   * The two-face headline rule in DESIGN.md: strict separation.
+   */
+  --jk-font-sans:     'Avenir Next', Avenir, 'Helvetica Neue', Helvetica, sans-serif;
+  --jk-font-serif:    Athelas, Georgia, 'Times New Roman', serif;
+
+  --jk-size-display:  clamp(2.25rem, 2rem + 2.5vw, 5rem);
+  --jk-size-headline: 1.5rem;
+  --jk-size-title:    1.25rem;
+  --jk-size-body:     1.25rem;
+  --jk-size-label:    1rem;
+
+  --jk-weight-thin:    200; /* display (masthead hero) */
+  --jk-weight-hairline: 100; /* headline (Athelas serif titles) */
+  --jk-weight-regular: 400; /* title, body, label */
+
+  --jk-line-tight: 1.25;
+  --jk-line-copy:  1.5;
+
+  /* --- Spacing ---
+   * Geometric scale mirroring Tachyons' pa3/pa4/pa5.
+   */
+  --jk-space-xs: 0.25rem;
+  --jk-space-sm: 0.5rem;
+  --jk-space-md: 1rem;
+  --jk-space-lg: 2rem;
+  --jk-space-xl: 4rem;
+
+  /* --- Radius ---
+   * Rectangle-default rule: rectangles everywhere, small radius
+   * reserved for interactive chips/buttons/tokens only.
+   */
+  --jk-radius-sm: 0.25rem;
+  --jk-radius-md: 0.5rem;
+
+  /* --- Transitions ---
+   * Tactile-hover rule: every interactive element reacts.
+   * 150ms is fast enough to feel instant without stuttering on
+   * slower devices.
+   */
+  --jk-transition-fast: 150ms ease;
+}
+
+/* ================================================================
+ * Named rules — the Do-these-always rules from DESIGN.md.
+ * ================================================================ */
+
+/* One Accent: Honeyed Terracotta appears on link hover. Scoped to
+ * links that DO NOT carry Ananke's explicit color classes
+ * (hover-white, white-90, link, dim) so masthead/nav behavior stays
+ * Ananke-defined. Content-area hyperlinks get the accent. */
+a:not([class*="white"]):not([class*="light-silver"]):not([class*="moon-gray"]):hover,
+a:not([class*="white"]):not([class*="light-silver"]):not([class*="moon-gray"]):focus {
+  color: var(--jk-color-primary);
+  text-decoration: none;
+  transition: color var(--jk-transition-fast);
+}
+
+/* Tactile Hover: buttons (both primary and ghost) lift on hover.
+ * Cards (bb b--black-10 hairline + inner image/link) are handled by
+ * Ananke's .grow class on the inner element — left alone here. */
+
+/* Flat-At-Rest: no resting box-shadow on surfaces. */
+.card,
+.jk-card,
+article,
+section {
+  box-shadow: none;
+}
+
+/* Measure-Wide: long-form body copy caps at ~34em. The Ananke
+ * .measure-wide class already enforces this; the reinforcement
+ * below locks it in case a future theme change loosens it. */
+.measure-wide,
+article .lh-copy {
+  max-width: 34em;
+}
+
+/* Reading Gray: body copy is dark-gray, not black. Scoped to
+ * article content — nav bars and other explicit-white contexts
+ * keep their own color story. */
+article,
+article p,
+article li,
+.nested-copy-line-height {
+  color: var(--jk-color-dark-gray);
+}
+
+/* Thin-Weight Hero: masthead site title stays thin. Ananke's
+ * .fw2 class on the h1 already does this; preserved here with a
+ * selector for future layout changes that might drop fw2. */
+header .bg-black h1 {
+  font-weight: var(--jk-weight-thin);
+  color: var(--jk-color-light-silver);
+}
+
+/* ================================================================
+ * Components — the 8 named components from DESIGN.md.
+ * Prefixed `.jk-*` to avoid collisions with Tachyons/Ananke classes.
+ * Templates opt in by adding these class names where they want the
+ * system look; existing Tachyons-composed markup keeps working
+ * unchanged until migrated.
+ * ================================================================ */
+
+/* Primary CTA — Honeyed Terracotta fill, near-white text, lift on
+ * hover to Terracotta Deep. ONE primary button per page per the
+ * One Accent rule. */
+.jk-button-primary {
+  background-color: var(--jk-color-primary);
+  color: var(--jk-color-near-white);
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: var(--jk-radius-sm);
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-label);
+  font-weight: var(--jk-weight-regular);
+  letter-spacing: 0.02em;
+  line-height: var(--jk-line-tight);
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color var(--jk-transition-fast),
+              transform var(--jk-transition-fast);
+}
+.jk-button-primary:hover,
+.jk-button-primary:focus {
+  background-color: var(--jk-color-primary-deep);
+  color: var(--jk-color-near-white);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Ghost pill — light-gray fill, moon-gray border, dark-gray text.
+ * Ananke's native "read more" pattern, canonicalized. */
+.jk-button-ghost {
+  background-color: var(--jk-color-light-gray);
+  color: var(--jk-color-dark-gray);
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--jk-color-moon-gray);
+  border-radius: var(--jk-radius-sm);
+  font-family: var(--jk-font-sans);
+  font-size: 0.75rem;
+  line-height: var(--jk-line-tight);
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  transition: background-color var(--jk-transition-fast);
+}
+.jk-button-ghost:hover,
+.jk-button-ghost:focus {
+  background-color: var(--jk-color-moon-gray);
+  color: var(--jk-color-dark-gray);
+  text-decoration: none;
+}
+
+/* Card — article-row container. Separated by hairlines, not
+ * shadows. Flat at rest; inner image/link uses Ananke's .grow for
+ * the hover response. */
+.jk-card {
+  background-color: var(--jk-color-near-white);
+  color: var(--jk-color-dark-gray);
+  padding: var(--jk-space-lg) var(--jk-space-md);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: none;
+}
+
+/* Nav link — white-90 at rest, pure white on hover, no underline.
+ * Lives inside the black masthead; never carries the accent color. */
+.jk-nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-label);
+  font-weight: var(--jk-weight-regular);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color var(--jk-transition-fast);
+}
+.jk-nav-link:hover,
+.jk-nav-link:focus {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ================================================================
+ * Typographic shorthands.
+ * Expose each typography scale as a utility class templates can
+ * compose without pulling the full token tree.
+ * ================================================================ */
+
+.jk-type-display {
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-display);
+  font-weight: var(--jk-weight-thin);
+  line-height: var(--jk-line-tight);
+  letter-spacing: -0.01em;
+}
+
+.jk-type-headline {
+  font-family: var(--jk-font-serif);
+  font-size: var(--jk-size-headline);
+  font-weight: var(--jk-weight-hairline);
+  line-height: var(--jk-line-tight);
+}
+
+.jk-type-title {
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-title);
+  font-weight: var(--jk-weight-regular);
+  line-height: var(--jk-line-tight);
+}
+
+.jk-type-body {
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-body);
+  font-weight: var(--jk-weight-regular);
+  line-height: var(--jk-line-copy);
+  color: var(--jk-color-dark-gray);
+}
+
+.jk-type-label {
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-label);
+  font-weight: var(--jk-weight-regular);
+  line-height: var(--jk-line-tight);
+  letter-spacing: 0.02em;
+}
