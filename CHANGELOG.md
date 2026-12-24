@@ -1,3 +1,10 @@
+## [1.4.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.3.0...1.4.0) (2026-12-24)
+
+
+### Features
+
+* **apex:** ship design-system stylesheet from DESIGN.md (phase 2 stage 1) ([1d430fe](https://github.com/jedi-knights/jedi-knights.tech/commit/1d430fe3701fe986cd8f358924de0d20018802af))
+
 ## [1.3.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.2.1...1.3.0) (2026-12-24)
 
 
