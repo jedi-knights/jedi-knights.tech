@@ -1,3 +1,10 @@
+## [1.3.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.2.1...1.3.0) (2026-12-24)
+
+
+### Features
+
+* **content:** migrate notes, legal, and projects from jedi-knights/website ([03096db](https://github.com/jedi-knights/jedi-knights.tech/commit/03096dbfbee8f03536eb54f5a2c11ce462daed91))
+
 ## [1.2.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.2.0...1.2.1) (2026-12-24)
 
 
