@@ -7,3 +7,11 @@
     <link rel="stylesheet" href="{{ relURL (.) }}">
   {{ end }}
 {{ end }}
+
+{{/* Phase 2 of the portal-on-apex trajectory
+     (jedi-knights/architecture docs/portal-on-apex.md): the shared
+     design system lives at /theme/jk.css. Loaded AFTER Ananke's
+     GetMainCSS so system rules win on conflicts (links, buttons).
+     Also consumed by login-ui's base.html at the same URL via the
+     apex path mount. See static/theme/jk.css. */}}
+<link rel="stylesheet" href="/theme/jk.css">
