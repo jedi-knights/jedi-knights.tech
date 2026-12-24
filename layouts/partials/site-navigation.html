@@ -18,8 +18,8 @@
             </a>
           </li>
           {{ end }}
-          {{/* Get started: lands on login-ui's /portal/sign-up form
-               (create-account), the only portal entry that works
+          {{/* Join the Collective: lands on login-ui's /portal/sign-up
+               form (create-account), the only portal entry that works
                standalone today — /sign-in requires an OAuth
                login_challenge and authorization_code isn't yet
                deployed on jk-auth-server. When authorization_code
@@ -27,10 +27,13 @@
                Tracked at jedi-knights/identity-platform-go issue
                (see portal-on-apex trajectory). Hardcoded rather than
                menu-driven because SectionPagesMenu="main" silently
-               drops additional config-defined menu entries. */}}
+               drops additional config-defined menu entries. Entry
+               copy matches the landed surface's h1 "Create your
+               account" lede ("You're joining the Collective…");
+               generic "Get started" didn't. */}}
           <li class="list f5 f4-ns fw4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
-            <a class="hover-white no-underline white-90" href="/portal/sign-up" title="Get started">
-              Get started
+            <a class="hover-white no-underline white-90" href="/portal/sign-up" title="Join the Collective">
+              Join the Collective
             </a>
           </li>
         </ul>
