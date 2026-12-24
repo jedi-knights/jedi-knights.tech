@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.2.0...1.2.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **apex:** point apex nav + /login at /portal/sign-up until authcode is wired ([a24395b](https://github.com/jedi-knights/jedi-knights.tech/commit/a24395b60e3ff0c174111b510091e99570e0b208)), closes [#13](https://github.com/jedi-knights/jedi-knights.tech/issues/13)
+
 ## [1.2.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.1.0...1.2.0) (2026-12-23)
 
 
