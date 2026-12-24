@@ -29,10 +29,15 @@
                menu-driven because SectionPagesMenu="main" silently
                drops additional config-defined menu entries. Entry
                copy matches the landed surface's h1 "Create your
-               account" lede ("You're joining the Collective…");
-               generic "Get started" didn't. */}}
-          <li class="list f5 f4-ns fw4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
-            <a class="hover-white no-underline white-90" href="/portal/sign-up" title="Join the Collective">
+               account" lede ("You're joining the Collective…").
+
+               Rendered as .jk-button-primary (Terracotta Deep fill at
+               rest, Honeyed Terracotta on hover) to detach the CTA
+               from the plain nav-link row and put the One Accent on
+               the apex at rest — see DESIGN.md rules and the 2026-12-24
+               apex critique F1. */}}
+          <li class="list dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
+            <a class="jk-button-primary" href="/portal/sign-up" title="Join the Collective">
               Join the Collective
             </a>
           </li>
