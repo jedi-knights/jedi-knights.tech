@@ -18,16 +18,19 @@
             </a>
           </li>
           {{ end }}
-          {{/* Sign in: handled by login-ui at /portal/sign-in behind
-               jk-api-gateway. Hardcoded rather than menu-driven because
-               the apex Hugo build has SectionPagesMenu="main" which
-               auto-populates the main menu from content/en/* sections
-               and silently drops any additional menu entries declared
-               in config. See jedi-knights/architecture
-               docs/portal-on-apex.md for the trajectory. */}}
+          {{/* Get started: lands on login-ui's /portal/sign-up form
+               (create-account), the only portal entry that works
+               standalone today — /sign-in requires an OAuth
+               login_challenge and authorization_code isn't yet
+               deployed on jk-auth-server. When authorization_code
+               lands, flip this to "Sign in" → /portal/sign-in.
+               Tracked at jedi-knights/identity-platform-go issue
+               (see portal-on-apex trajectory). Hardcoded rather than
+               menu-driven because SectionPagesMenu="main" silently
+               drops additional config-defined menu entries. */}}
           <li class="list f5 f4-ns fw4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
-            <a class="hover-white no-underline white-90" href="/portal/sign-in" title="Sign in">
-              Sign in
+            <a class="hover-white no-underline white-90" href="/portal/sign-up" title="Get started">
+              Get started
             </a>
           </li>
         </ul>
