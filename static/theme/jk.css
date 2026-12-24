@@ -11,9 +11,21 @@
  *
  * Non-negotiable scope guardrails from DESIGN.md:
  *   - No JS framework, no SPA primitives. CSS only.
- *   - One accent only. Honeyed Terracotta (--jk-color-primary) is
- *     the sole interactive color — never on backgrounds, borders,
- *     or decorative fills. Capped at ~10% of any screen.
+ *   - One accent only — Terracotta (--jk-color-primary at rest,
+ *     --jk-color-primary-deep for hover response). Never on
+ *     backgrounds, borders, or decorative fills. Capped at ~10% of
+ *     any screen.
+ *
+ * Accent usage (updated after impeccable critique 2026-12-24):
+ *   REST = Terracotta Deep #a2512a (passes WCAG AA against near-
+ *   white body text at small-text 4.5:1 and primary-button-fill
+ *   contrast). HOVER = Honeyed Terracotta #c3663a (brighter lift
+ *   response, transient so WCAG-small-text doesn't apply).
+ *
+ *   `--jk-color-primary` and `--jk-color-primary-deep` keep their
+ *   values and names; only their usage inside `.jk-button-primary`
+ *   and `a:hover` swapped so the rest state is the AA-safe darker
+ *   shade and the hover state is the brighter warmer one.
  *
  * Load order: Ananke's GetMainCSS first, this bundle second —
  * see jedi-knights.tech/layouts/partials/site-style.html. Rules
@@ -89,10 +101,15 @@
  * Named rules — the Do-these-always rules from DESIGN.md.
  * ================================================================ */
 
-/* One Accent: Honeyed Terracotta appears on link hover. Scoped to
- * links that DO NOT carry Ananke's explicit color classes
- * (hover-white, white-90, link, dim) so masthead/nav behavior stays
- * Ananke-defined. Content-area hyperlinks get the accent. */
+/* One Accent: Honeyed Terracotta appears on link hover as the
+ * brighter "lift" response — rest state inherits the body color,
+ * hover jumps to the warmer accent. Scoped to links that DO NOT
+ * carry Ananke's explicit color classes (hover-white, white-90,
+ * link, dim) so masthead/nav behavior stays Ananke-defined.
+ * Content-area hyperlinks get the accent on hover only. Hover
+ * states are transient so WCAG small-text 4.5:1 does not apply
+ * strictly; the brighter shade reads correctly against the
+ * Reading-Gray rest body and provides a clear response. */
 a:not([class*="white"]):not([class*="light-silver"]):not([class*="moon-gray"]):hover,
 a:not([class*="white"]):not([class*="light-silver"]):not([class*="moon-gray"]):focus {
   color: var(--jk-color-primary);
@@ -146,11 +163,12 @@ header .bg-black h1 {
  * unchanged until migrated.
  * ================================================================ */
 
-/* Primary CTA — Honeyed Terracotta fill, near-white text, lift on
- * hover to Terracotta Deep. ONE primary button per page per the
- * One Accent rule. */
+/* Primary CTA — Terracotta Deep fill at rest (AA-safe against
+ * near-white body text; impeccable critique 2026-12-24 F21),
+ * Honeyed Terracotta on hover as the brighter "lift" response.
+ * ONE primary button per page per the One Accent rule. */
 .jk-button-primary {
-  background-color: var(--jk-color-primary);
+  background-color: var(--jk-color-primary-deep);
   color: var(--jk-color-near-white);
   padding: 0.75rem 1.25rem;
   border: none;
@@ -168,7 +186,7 @@ header .bg-black h1 {
 }
 .jk-button-primary:hover,
 .jk-button-primary:focus {
-  background-color: var(--jk-color-primary-deep);
+  background-color: var(--jk-color-primary);
   color: var(--jk-color-near-white);
   transform: translateY(-2px);
   text-decoration: none;
