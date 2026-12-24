@@ -3,11 +3,17 @@
 # path per the Dockerfile. See fly.apex.toml.
 
 :8080 {
-	# /login is a user-typed convenience URL. Redirect to the actual
-	# login-ui handler mounted at /portal/sign-in behind the gateway.
-	# Permanent (308) so browsers cache the mapping and the redirect
-	# stops being a per-visit round trip.
-	redir /login /portal/sign-in permanent
+	# /login is a user-typed convenience URL. Points at /portal/sign-up
+	# today — /portal/sign-in requires an OAuth login_challenge param
+	# supplied by jk-auth-server's authorize redirect, and
+	# authorization_code is not yet deployed (AUTH_LOGIN_UI_URL unset).
+	# Until authcode lands, a cold /login visit landing on sign-up is
+	# the least-broken UX. When authcode deploys, flip this back to
+	# /portal/sign-in. Tracked at jedi-knights/identity-platform-go
+	# issue referenced in the portal-on-apex trajectory.
+	# "temporary" so browsers DO NOT cache the mapping — we want the
+	# flip-back to take effect on the next visit, not hours later.
+	redir /login /portal/sign-up temporary
 
 	# Static site root. Caddy's file_server auto-serves index.html on
 	# directory requests and surfaces 404.html when Hugo generated one.
