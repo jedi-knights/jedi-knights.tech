@@ -1,3 +1,10 @@
+## [1.24.8](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.7...1.24.8) (2026-12-25)
+
+
+### Bug Fixes
+
+* **content:** align aurora copy with the actual repo ([#74](https://github.com/jedi-knights/jedi-knights.tech/issues/74)) ([179ace6](https://github.com/jedi-knights/jedi-knights.tech/commit/179ace6fc9c466428e3b975a70fcd47afc522259))
+
 ## [1.24.7](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.6...1.24.7) (2026-12-25)
 
 
