@@ -1,3 +1,10 @@
+## [1.24.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.0...1.24.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** unify large-title treatment across every page (polish) ([#66](https://github.com/jedi-knights/jedi-knights.tech/issues/66)) ([6ec042c](https://github.com/jedi-knights/jedi-knights.tech/commit/6ec042c5e352f6fad9a2c39b3db1ac8ba9ccd260))
+
 ## [1.24.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.23.0...1.24.0) (2026-12-25)
 
 
