@@ -1,3 +1,10 @@
+## [1.22.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.21.0...1.22.0) (2026-12-25)
+
+
+### Features
+
+* **content:** new tools section — 12 developer tools, 5 migrated from projects stubs ([#54](https://github.com/jedi-knights/jedi-knights.tech/issues/54)) ([a30ea47](https://github.com/jedi-knights/jedi-knights.tech/commit/a30ea478900a3457112c6708b8dc30a7696ef683))
+
 ## [1.21.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.20.0...1.21.0) (2026-12-25)
 
 
