@@ -3,8 +3,6 @@ title: "The Jedi-Knights Collective"
 
 description: "A collective at the intersection of technology, youth sports, and open-source tooling. Plugins, platforms, writing — all free, all open."
 theme_version: '2.8.2'
-cascade:
-  featured_image: '/images/gohugo-default-sample-hero-image.jpg'
 ---
 
 Welcome. We're a tech collective that started with frustrations in youth sports and grew into an open-source hub. Everything we publish is free and lives on [GitHub](https://github.com/jedi-knights).
