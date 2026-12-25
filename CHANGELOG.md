@@ -1,3 +1,10 @@
+## [1.13.8](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.7...1.13.8) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** reading-gray extends to tachyons black/near-black utilities (F21) ([#38](https://github.com/jedi-knights/jedi-knights.tech/issues/38)) ([dbc8579](https://github.com/jedi-knights/jedi-knights.tech/commit/dbc85797d6f43cfd67e5923bfef77e117fbdab78)), closes [#000](https://github.com/jedi-knights/jedi-knights.tech/issues/000) [#333](https://github.com/jedi-knights/jedi-knights.tech/issues/333) [#000](https://github.com/jedi-knights/jedi-knights.tech/issues/000)
+
 ## [1.13.7](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.6...1.13.7) (2026-12-25)
 
 
