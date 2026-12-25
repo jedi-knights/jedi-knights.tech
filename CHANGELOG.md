@@ -1,3 +1,10 @@
+## [1.21.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.20.0...1.21.0) (2026-12-25)
+
+
+### Features
+
+* **content:** complete sports section — cutline, wsoccer-stats, sdk family ([#53](https://github.com/jedi-knights/jedi-knights.tech/issues/53)) ([c80292b](https://github.com/jedi-knights/jedi-knights.tech/commit/c80292b5f589c49580db27440f1f33e4175ad341))
+
 ## [1.20.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.19.0...1.20.0) (2026-12-25)
 
 
