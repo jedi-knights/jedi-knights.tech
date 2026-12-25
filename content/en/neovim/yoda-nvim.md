@@ -31,6 +31,20 @@ It comes with autocomplete, project search, testing, debugging, Git integration,
 
 yoda.nvim ships with its own help pages. Once installed, type `:help yoda` inside Neovim to browse them.
 
+## The yoda ecosystem
+
+yoda.nvim is deliberately small — most of the moving parts live in dedicated sibling libraries so each one can be tested, versioned, and reused on its own. If you'd like to borrow a piece without taking the whole distribution:
+
+- [**yoda-core.nvim**](https://github.com/jedi-knights/yoda-core.nvim) — the core module registry and runtime surfaces every other yoda-* library depends on.
+- [**yoda-logging.nvim**](https://github.com/jedi-knights/yoda-logging.nvim) — a logging framework for Neovim plugins. Strategy pattern with console / file / notify / multi backends, lazy evaluation, level filtering, and structured context. 77 tests, ~95% coverage.
+- [**yoda-diagnostics.nvim**](https://github.com/jedi-knights/yoda-diagnostics.nvim) — a diagnostics library used by the distribution for self-checks and surfaced in `:checkhealth`.
+- [**yoda-terminal.nvim**](https://github.com/jedi-knights/yoda-terminal.nvim) — Python virtual-environment integration for Neovim terminals. Auto-detects `.venv`, activates it cross-platform (bash / zsh / Windows), interactive selection if multiple candidates exist.
+- [**yoda-window.nvim**](https://github.com/jedi-knights/yoda-window.nvim) — window utilities (splits, focus, sizing) used by the distribution's layout commands.
+- [**yoda.nvim-adapters**](https://github.com/jedi-knights/yoda.nvim-adapters) — abstract notification and picker backends. Auto-detects noice / snacks / telescope at runtime, falls back to native Neovim APIs when none are present.
+- [**yoda-starter**](https://github.com/jedi-knights/yoda-starter) — a starter template you can clone into `~/.config/nvim` as a clean starting point before layering your own customizations.
+
+If you're just a user of yoda.nvim, you'll never need to touch these directly — the distribution wires them all up.
+
 ## Status
 
 Actively maintained. The project is well-tested (191 automated tests, 100% coverage) and updated regularly.

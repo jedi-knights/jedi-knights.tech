@@ -9,7 +9,7 @@ Welcome. We're a tech collective that started with frustrations in youth sports 
 
 A few places to start, depending on why you're here:
 
-- **[Neovim](/neovim/)** — a full Neovim distribution ([yoda.nvim](/neovim/yoda-nvim/)), eight plugins, and the tools we use to build them ([plug-audit](/neovim/plug-audit/), [plug-scaffold](/neovim/plug-scaffold/)).
+- **[Neovim](/neovim/)** — a full Neovim distribution ([yoda.nvim](/neovim/yoda-nvim/)), ten plugins, and the tools we use to build and test them ([plug-audit](/neovim/plug-audit/), [plug-scaffold](/neovim/plug-scaffold/), [neospec](/neovim/neospec/)).
 - **[Sports](/sports/)** — MCP servers that give Claude live sports data: ECNL and ECRL youth soccer, the NWSL, Premier League, MLS, NFL, and more.
 - **[Holocron](/holocron/)** — a Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
 - **[Identity](/identity/)** — [identity-platform-go](/identity/identity-platform-go/), a reference OAuth 2.0 / OIDC platform in Go (eight small services), plus [jk-metering](/identity/jk-metering/), the Lago billing shim that pairs with it.
