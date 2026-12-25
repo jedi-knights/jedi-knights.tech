@@ -12,15 +12,25 @@
      values in content front-matter become inert from here on;
      cleanup scheduled as a follow-up. */}}
 <header>
+  {{/* Unified with site-header.html on 2026-12-25 — the previous
+       page-header rendered the masthead title as a plain <div>
+       with `f1-l` and `white-90`, while site-header rendered an
+       <h1> with `f-subheadline-l` and `light-silver`. Three
+       distinct masthead treatments across the site (home /
+       site-header / page-header) were flagged as inconsistent;
+       every page now uses the same h1 markup + classes + wrapper
+       so "Page Title" reads as one visual role across the site. */}}
   <div class="pb3-m pb6-l {{ .Site.Params.background_color_class | default "bg-black" }}">
     {{ partial "site-navigation.html" . }}
     {{ if not .Params.omit_header_text }}
     <div class="tc-l pv3 ph3 ph4-ns">
-      <div class="f2 f1-l fw2 white-90 mb0 lh-title">{{ .Title | default .Site.Title }}</div>
+      <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
+        {{ .Title | default .Site.Title }}
+      </h1>
       {{ with .Params.description }}
-        <div class="fw1 f5 f3-l white-80 measure-wide-l center lh-copy mt3 mb4">
+        <p class="fw1 f5 f3-l white-80 measure-wide-l center lh-copy mt3 mb4">
           {{ . }}
-        </div>
+        </p>
       {{ end }}
     </div>
     {{ end }}
