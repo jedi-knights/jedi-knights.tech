@@ -1,3 +1,10 @@
+## [1.18.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.17.0...1.18.0) (2026-12-25)
+
+
+### Features
+
+* **content:** three new neovim pages + yoda ecosystem callout (tier 3a) ([#50](https://github.com/jedi-knights/jedi-knights.tech/issues/50)) ([01f1f11](https://github.com/jedi-knights/jedi-knights.tech/commit/01f1f11db81c14496318aa581155f54e7c125c7d))
+
 ## [1.17.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.16.0...1.17.0) (2026-12-25)
 
 
