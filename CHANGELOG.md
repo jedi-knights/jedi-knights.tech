@@ -1,3 +1,10 @@
+## [1.24.3](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.2...1.24.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** drop double horizontal padding on section indexes at mobile (layout) ([#68](https://github.com/jedi-knights/jedi-knights.tech/issues/68)) ([1f9dc6c](https://github.com/jedi-knights/jedi-knights.tech/commit/1f9dc6c6597ff64cf5d507375d7c937624c8e67a)), closes [#67](https://github.com/jedi-knights/jedi-knights.tech/issues/67)
+
 ## [1.24.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.1...1.24.2) (2026-12-25)
 
 
