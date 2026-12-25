@@ -1,3 +1,11 @@
+## [1.24.7](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.6...1.24.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** balance masthead top and bottom whitespace ([#73](https://github.com/jedi-knights/jedi-knights.tech/issues/73)) ([e9e3c7c](https://github.com/jedi-knights/jedi-knights.tech/commit/e9e3c7c10601a3d9e26cc8d44e2db17449412172))
+* **content:** shorten `name — subtitle` titles to just the name ([#72](https://github.com/jedi-knights/jedi-knights.tech/issues/72)) ([e28dc12](https://github.com/jedi-knights/jedi-knights.tech/commit/e28dc1247562ee15fdf73f2b1c016b4676b0fafe)), closes [#71](https://github.com/jedi-knights/jedi-knights.tech/issues/71)
+
 ## [1.24.6](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.5...1.24.6) (2026-12-25)
 
 
