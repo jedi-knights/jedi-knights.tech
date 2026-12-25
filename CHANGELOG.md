@@ -1,3 +1,10 @@
+## [1.15.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.14.0...1.15.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** nav + primary cta tap-targets clear 44x44 (adapt) ([#41](https://github.com/jedi-knights/jedi-knights.tech/issues/41)) ([fdf8488](https://github.com/jedi-knights/jedi-knights.tech/commit/fdf84889dbbe8dc6a65abc240ed766179b69d596))
+
 ## [1.14.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.9...1.14.0) (2026-12-25)
 
 
