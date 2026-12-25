@@ -3,7 +3,6 @@ title: "go.nvim — Go development inside Neovim"
 description: "A complete plugin for writing, testing, and debugging Go programs from Neovim."
 date: 2026-08-16
 tags: ["neovim", "plugin", "go"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

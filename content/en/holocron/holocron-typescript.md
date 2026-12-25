@@ -3,7 +3,6 @@ title: "holocron-typescript — TypeScript SDK for Holocron"
 description: "A TypeScript client for the Holocron message broker, with full wire v1 coverage, idempotent producer, producer linger, and a consumer-group session."
 date: 2026-12-16
 tags: ["holocron", "typescript", "sdk"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

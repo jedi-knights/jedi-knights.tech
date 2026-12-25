@@ -3,7 +3,6 @@ title: "operator.nvim — invent your own Vim commands, without the boilerplate"
 description: "A small library for plugin authors who want to define custom keyboard commands that behave like Vim's built-ins."
 date: 2026-08-16
 tags: ["neovim", "plugin", "library"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

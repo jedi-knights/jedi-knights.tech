@@ -3,7 +3,6 @@ title: "jk-mcp-epl — live English Premier League data for Claude"
 description: "An MCP server that gives Claude live Premier League data from ESPN plus richer Pulselive/Opta player registrations, with schedule-strength analytics."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "premier-league"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

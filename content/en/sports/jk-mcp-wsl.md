@@ -3,7 +3,6 @@ title: "jk-mcp-wsl — live Women's Super League data for Claude"
 description: "An MCP server that gives Claude live Women's Super League (England) data: scores, standings, rosters, schedules, and schedule-strength analytics."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "wsl"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

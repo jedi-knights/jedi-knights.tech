@@ -3,7 +3,6 @@ title: "holocron-dotnet — .NET SDK for Holocron"
 description: "A .NET 8 and .NET 9 client for the Holocron message broker, published to NuGet, with zero third-party runtime dependencies."
 date: 2026-12-16
 tags: ["holocron", "dotnet", "sdk"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

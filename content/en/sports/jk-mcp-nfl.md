@@ -3,7 +3,6 @@ title: "jk-mcp-nfl — live NFL data, analytics, and betting splits for Claude"
 description: "An MCP server that gives Claude live NFL data plus advanced analytics, betting splits, and kickoff weather — across 22 tools and four free data sources."
 date: 2026-12-16
 tags: ["mcp", "sports", "nfl"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

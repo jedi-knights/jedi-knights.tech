@@ -3,7 +3,6 @@ title: "pytest.nvim — run Python tests from Neovim"
 description: "A focused plugin for running Pytest from inside the editor, with results in Neovim's quickfix list."
 date: 2026-08-16
 tags: ["neovim", "plugin", "python", "testing"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is
