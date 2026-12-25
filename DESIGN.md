@@ -177,6 +177,8 @@ Essentially empty. The system does not use `box-shadow` at any elevation. If a f
 
 **The Tactile Hover Rule.** Every interactive element reacts: links use `dim` (opacity 50%), buttons use `translateY(-2px)` + accent fill, cards use `grow` (`transform: scale(1.05)`). A stationary hover state is a bug in this system.
 
+**Reduced-motion fallback.** Under `prefers-reduced-motion: reduce` the translate / scale lifts drop to `transform: none` and the state change is carried by the color / background shift alone (Terracotta on link hover, Honeyed-Terracotta fill on primary button, ghost-button background shift on moon-gray). The hover remains legible — feedback that confirms a user action never disappears — but the spatial depth cue, which only carries decoration, does. See the `@media (prefers-reduced-motion: reduce)` block at the bottom of `static/theme/jk.css`.
+
 ## Shapes
 
 Mostly rectangular. Small radius where radius appears at all.
