@@ -44,8 +44,17 @@
 
   <body class="ma0 {{ $.Param "body_classes"  | default "avenir bg-near-white"}}{{ with getenv "HUGO_ENV" }} {{ . }}{{ end }}">
 
+    {{/* Skip-link: WCAG 2.4.1 Bypass Blocks. The home page carries
+         9+ nav items plus the Join CTA before the main content; a
+         keyboard user shouldn't have to tab through every one of
+         them on every page load. Offscreen at rest, visible top-
+         left on focus (see .jk-skip-link in jk.css). Target is the
+         `id="main"` on the <main> element below. Impeccable harden
+         P1 (2026-12-25). */}}
+    <a href="#main" class="jk-skip-link">{{ i18n "skipToContent" | default "Skip to main content" }}</a>
+
     {{ block "header" . }}{{ partial "site-header.html" .}}{{ end }}
-    <main class="pb7" role="main">
+    <main class="pb7" role="main" id="main">
       {{ block "main" . }}{{ end }}
     </main>
     {{ block "footer" . }}{{ partialCached "site-footer.html" . }}{{ end }}

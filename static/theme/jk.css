@@ -356,6 +356,56 @@ header nav a[aria-current="page"],
 }
 
 /* ================================================================
+ * Accessibility utilities — added in the impeccable harden pass
+ * (2026-12-25) after the P1 audit findings: no <h1> landmark on
+ * home, no skip-link. These two classes let the layouts carry
+ * proper a11y chrome without a visible change at rest.
+ * ================================================================ */
+
+/* Visually-hidden content for screen readers. Used for the home
+ * page's semantic <h1> so the page-landmark heading exists in the
+ * outline without re-introducing the visible wordmark echo F10
+ * removed. Standard offscreen-but-focusable pattern. */
+.jk-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip-link: offscreen at rest, pulled back on focus into a
+ * top-left Terracotta-Deep button. The accent is appropriate here
+ * because the skip-link is only ever visible when a keyboard user
+ * has focused it — it does not count against the One Accent
+ * Rule's per-fold budget (not visible at rest). */
+.jk-skip-link {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  z-index: 100;
+  background-color: var(--jk-color-primary-deep);
+  color: var(--jk-color-near-white);
+  padding: 0.75rem 1.25rem;
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-label);
+  font-weight: var(--jk-weight-regular);
+  letter-spacing: 0.02em;
+  line-height: var(--jk-line-tight);
+  text-decoration: none;
+  border-radius: 0 0 var(--jk-radius-sm) 0;
+}
+.jk-skip-link:focus,
+.jk-skip-link:focus-visible {
+  left: 0;
+  outline: none;
+}
+
+/* ================================================================
  * Clubhouse doors — the landing-page hero grid that carries the four
  * destinations (data/doors.yml). Closes impeccable F13 (2026-12-25):
  * on 1440px viewports the pre-fix hero sat in a 34em measure-wide

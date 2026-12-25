@@ -37,15 +37,30 @@
          block where center alignment reads correctly.
          Impeccable F17 (2026-12-25). */}}
     <div class="pv3 ph3 ph4-ns {{ if .IsHome }}mw8 center{{ else }}tc-l{{ end }}">
-      {{ if not .IsHome }}
+      {{ if .IsHome }}
+      {{/* Visually-hidden <h1> on home: the page needs a landmark
+           heading for screen-reader outline navigation. F10 removed
+           the visible duplicate wordmark h1 because the nav
+           wordmark already carries the brand within 100px; the
+           visually-hidden h1 restores the semantic landmark without
+           re-introducing the visual echo. Impeccable harden P1
+           (2026-12-25). */}}
+      <h1 class="jk-sr-only">{{ .Site.Title }}</h1>
+      {{ else }}
       <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
         {{ .Title | default .Site.Title }}
       </h1>
       {{ end }}
       {{ with .Params.description }}
-        <h2 class="fw1 f5 f3-l white-80 lh-copy mt3 mb4 {{ if $.IsHome }}measure-wide{{ else }}measure-wide-l center{{ end }}">
+        {{/* <p>, not <h2>: the description is a hero/subtitle
+             sentence of editorial prose, not a heading. Pre-F21
+             audit (2026-12-25) it rendered as h2 which polluted the
+             outline — screen readers announced "heading, level 2"
+             on a full sentence that has no subsection content under
+             it. Visual class set unchanged. Impeccable harden P1. */}}
+        <p class="fw1 f5 f3-l white-80 lh-copy mt3 mb4 {{ if $.IsHome }}measure-wide{{ else }}measure-wide-l center{{ end }}">
           {{ . }}
-        </h2>
+        </p>
       {{ end }}
     </div>
   </div>
