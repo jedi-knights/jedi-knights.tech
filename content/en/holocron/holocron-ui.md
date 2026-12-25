@@ -1,5 +1,5 @@
 ---
-title: "holocron-ui — a real-time dashboard for a running Holocron broker"
+title: "holocron-ui"
 description: "A read-only dashboard: topics and partitions, a tail-following message browser, connections, and consumer-group lag — all updating live."
 date: 2026-12-16
 tags: ["holocron", "dashboard", "observability"]

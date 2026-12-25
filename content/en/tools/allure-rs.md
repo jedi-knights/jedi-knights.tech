@@ -1,5 +1,5 @@
 ---
-title: "allure-rs — a fast, modular Rust alternative to Allure 2"
+title: "allure-rs"
 description: "Same report shape, no JVM. For teams that love Allure's report format but don't love shipping a Java runtime alongside their Rust / Go / Python tests."
 date: 2026-12-25
 tags: ["rust", "testing", "reporting", "allure"]

@@ -1,5 +1,5 @@
 ---
-title: "cutline-go-sdk — a Go client for The Cutline NCAA API"
+title: "cutline-go-sdk"
 description: "Go SDK for The Cutline — a read-only API over NCAA standings, scoreboards, conferences, player career journeys, and conference tournament brackets. OpenTelemetry-instrumented, small enough to read in one sitting."
 date: 2026-12-25
 tags: ["ncaa", "sports", "soccer", "go", "sdk"]

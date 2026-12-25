@@ -1,5 +1,5 @@
 ---
-title: "go.nvim — Go development inside Neovim"
+title: "go-nvim"
 description: "A complete plugin for writing, testing, and debugging Go programs from Neovim."
 date: 2026-08-16
 tags: ["neovim", "plugin", "go"]

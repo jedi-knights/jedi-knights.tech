@@ -1,5 +1,5 @@
 ---
-title: "jk-mcp-ecnl — live youth-soccer data for Claude"
+title: "jk-mcp-ecnl"
 description: "An MCP server that gives Claude live ECNL and ECRL data: schedules, standings, results, teams, clubs, and RPI ratings for every conference and age group."
 date: 2026-12-16
 tags: ["mcp", "sports", "youth-soccer", "ecnl"]

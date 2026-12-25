@@ -1,5 +1,5 @@
 ---
-title: "jk-mcp-usls — live USL Super League data for Claude"
+title: "jk-mcp-usls"
 description: "An MCP server that gives Claude live USL Super League data: scores, standings, rosters, schedules, and schedule-strength analytics."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "usls"]

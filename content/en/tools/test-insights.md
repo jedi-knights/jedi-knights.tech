@@ -1,5 +1,5 @@
 ---
-title: "test-insights — analyze your test-suite runs"
+title: "test-insights"
 description: "A Go + HTMX web application for finding flaky tests, slowest cases, and failure trends across your CI pipelines. Stops the 'pass? fail? fail again?' blur from drowning out the trend."
 date: 2026-12-25
 tags: ["testing", "ci", "go", "htmx", "flaky-tests"]

@@ -1,5 +1,5 @@
 ---
-title: "neospec — run Lua tests for Neovim plugins in CI, with coverage"
+title: "neospec"
 description: "One Go binary that downloads a pinned Neovim, runs your Lua tests in an isolated sandbox, and produces coverage reports (LCOV, Cobertura, JUnit, Coveralls). Includes a Neovim-version matrix mode with merged coverage."
 date: 2026-12-25
 tags: ["neovim", "testing", "ci", "coverage", "go"]

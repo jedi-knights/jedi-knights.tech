@@ -1,5 +1,5 @@
 ---
-title: "kyber — function-level Go code-quality analyzer"
+title: "kyber"
 description: "Scores complexity, testability, and readability per function — for use inside CI, in a pre-commit hook, or as a quiet nudge in the editor. Complements golangci-lint by targeting the shape of code rather than its syntax."
 date: 2026-12-25
 tags: ["go", "static-analysis", "code-quality", "ci"]

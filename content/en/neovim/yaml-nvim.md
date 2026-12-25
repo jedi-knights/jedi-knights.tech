@@ -1,5 +1,5 @@
 ---
-title: "yaml.nvim — a YAML parsing API for Lua inside Neovim"
+title: "yaml-nvim"
 description: "A Neovim plugin that exposes a full YAML parsing API for Lua — read, write, and manipulate YAML safely from inside plugins. Pure Lua, no external dependencies."
 date: 2026-12-25
 tags: ["neovim", "plugin", "yaml", "library"]

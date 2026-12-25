@@ -1,5 +1,5 @@
 ---
-title: "yoda.nvim — a friendly Neovim distribution"
+title: "yoda-nvim"
 description: "A batteries-included Neovim setup for people who want a working editor on day one — with AI assistance built in."
 date: 2026-08-16
 tags: ["neovim", "distribution", "ai"]

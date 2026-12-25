@@ -1,5 +1,5 @@
 ---
-title: "holocron-python — Python SDK for Holocron"
+title: "holocron-python"
 description: "A typed, synchronous Python client for the Holocron message broker — produce, fetch, subscribe, and manage topics from Python 3.11+."
 date: 2026-12-16
 tags: ["holocron", "python", "sdk"]

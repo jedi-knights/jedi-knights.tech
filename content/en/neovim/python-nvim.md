@@ -1,5 +1,5 @@
 ---
-title: "python.nvim — Python development inside Neovim"
+title: "python-nvim"
 description: "An all-in-one plugin for Python: testing, debugging, formatting, linting, virtual environments, and task running."
 date: 2026-08-16
 tags: ["neovim", "plugin", "python"]

@@ -1,5 +1,5 @@
 ---
-title: "wireaudit — probe a live HTTP/HTTPS API for protocol conformance"
+title: "wireaudit"
 description: "A standalone CLI that probes a running API and reports RFC 9110 / 9111 / 9112 conformance findings. The quiet class of problems unit tests never catch because they only show up on the wire."
 date: 2026-12-25
 tags: ["http", "conformance", "cli", "testing", "rfc"]

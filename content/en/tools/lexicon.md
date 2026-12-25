@@ -1,5 +1,5 @@
 ---
-title: "lexicon — a markdown-native requirements DSL"
+title: "lexicon"
 description: "A small, intentional language for requirements that reads like markdown, translates to Gherkin and Gauge, and keeps Dev, QA, and Product reading the same requirement the same way."
 date: 2026-12-25
 tags: ["dsl", "requirements", "bdd", "gherkin", "gauge"]

@@ -1,5 +1,5 @@
 ---
-title: "vcl-toolkit — static analysis and a test harness for VCL"
+title: "vcl-toolkit"
 description: "Static analysis and a test harness for VCL (Varnish Configuration Language). Closes some of the gap between Fastly/Varnish practitioners and the tooling they'd expect from more mainstream languages."
 date: 2026-12-25
 tags: ["vcl", "varnish", "fastly", "static-analysis", "testing"]

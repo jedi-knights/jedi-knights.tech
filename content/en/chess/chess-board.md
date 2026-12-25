@@ -1,5 +1,5 @@
 ---
-title: "chess-board — a Tauri + Three.js chess game viewer"
+title: "chess-board"
 description: "Desktop app for visualizing and stepping through chess games move by move. Load a PGN, step through with arrow keys, rotate the board. The companion to chess-engine."
 date: 2026-12-25
 tags: ["chess", "tauri", "threejs", "desktop", "pgn"]

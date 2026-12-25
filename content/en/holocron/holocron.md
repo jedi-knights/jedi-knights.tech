@@ -1,5 +1,5 @@
 ---
-title: "holocron — a Go-native distributed-log message broker"
+title: "holocron"
 description: "An append-only, replayable message broker in a single Go binary — Kafka-shaped where it matters, smaller where it doesn't."
 date: 2026-12-16
 tags: ["holocron", "go", "message-broker", "distributed-log"]

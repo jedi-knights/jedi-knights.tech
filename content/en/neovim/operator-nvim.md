@@ -1,5 +1,5 @@
 ---
-title: "operator.nvim — invent your own Vim commands, without the boilerplate"
+title: "operator-nvim"
 description: "A small library for plugin authors who want to define custom keyboard commands that behave like Vim's built-ins."
 date: 2026-08-16
 tags: ["neovim", "plugin", "library"]

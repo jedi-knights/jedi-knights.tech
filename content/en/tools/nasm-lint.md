@@ -1,5 +1,5 @@
 ---
-title: "nasm-lint — static analysis for NASM assembly"
+title: "nasm-lint"
 description: "A static analyzer for NASM assembly that ships as a CLI for local checks, an LSP for editor integration, and a GitHub Action that emits SARIF for the Security tab."
 date: 2026-12-25
 tags: ["assembly", "nasm", "static-analysis", "lsp", "sarif"]

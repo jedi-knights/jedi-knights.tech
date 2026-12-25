@@ -1,5 +1,5 @@
 ---
-title: "vimhelp.nvim — search Neovim's help pages by meaning, not by tag"
+title: "vimhelp-nvim"
 description: "A full-text search engine over Neovim's built-in help documentation."
 date: 2026-08-16
 tags: ["neovim", "plugin", "search", "documentation"]

@@ -1,5 +1,5 @@
 ---
-title: "college-sports-api — open NCAA scoreboards, schedules, and RPI"
+title: "college-sports-api"
 description: "A Go HTTP API that scrapes NCAA.com and exposes scoreboards, per-team season schedules, and computed metrics (standings, RPI) behind a Redis-backed cache. The data layer your dashboard wants and the NCAA won't ship."
 date: 2026-12-25
 tags: ["ncaa", "sports", "soccer", "go", "http-api"]

@@ -1,5 +1,5 @@
 ---
-title: "jk-metering — the metering plane for the portfolio"
+title: "jk-metering"
 description: "The billing shim that converts audit events into Lago usage events. One repo, two binaries: the worker that drains the audit pipeline, and the ingest HTTP entry point for web clients."
 date: 2026-12-25
 tags: ["metering", "billing", "go", "lago", "hexagonal"]
