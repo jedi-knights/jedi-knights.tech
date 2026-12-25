@@ -1,3 +1,10 @@
+## [1.10.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.1...1.10.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** drop home duplicate <h1> that echoed the wordmark (F10) ([#26](https://github.com/jedi-knights/jedi-knights.tech/issues/26)) ([746f51f](https://github.com/jedi-knights/jedi-knights.tech/commit/746f51f2a789f7a2981cc3bd9940a5ccaee3bdf2))
+
 ## [1.10.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.0...1.10.1) (2026-12-25)
 
 
