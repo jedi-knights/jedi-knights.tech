@@ -90,9 +90,23 @@
           </h2>
         {{ end }}
 
-        {{/* As above, Use $section_name to get the section title, and URL. Use "with" to only show it if it exists */}}
+        {{/* "See all" mirrors the read-more pill on each post card
+             above (same Tachyons ghost-pill composition): light-gray
+             fill, moon-gray hairline border, inherited dark-gray
+             text, 0.25rem radius, hover shifts to moon-gray fill.
+             Pre-F19 (2026-12-25) the Ananke default was
+             `bg-mid-gray br3 w4 white dim` — gray fill outside the
+             DESIGN.md palette, 0.5rem radius exceeding the
+             Rectangle-Default `br2` ceiling, and a white-on-gray
+             contrast that broke the ghost-button language the rest
+             of the page already uses. The `b--moon-gray` class also
+             excludes the link from jk.css's a:hover Terracotta
+             color-shift rule, so the ghost-button stays in the
+             neutral-grays as intended. */}}
         {{ with .Site.GetPage "section" $section_name }}
-          <a href="{{ .RelPermalink }}" class="link db f6 pa2 br3 bg-mid-gray white dim w4 tc">{{ $.Param "all_copy" | default "See all" }}</a>
+          <div class="mt3">
+            <a href="{{ .RelPermalink }}" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link ph2 pv1">{{ $.Param "all_copy" | default "See all" }}</a>
+          </div>
         {{ end }}
         </section>
       {{ end }}
