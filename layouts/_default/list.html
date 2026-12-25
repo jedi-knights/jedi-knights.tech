@@ -1,6 +1,16 @@
 {{ define "main" }}
+  {{/* Widened from `measure-wide` (34em) to `mw8` (64em) on
+       2026-12-25 — user flagged the Work landing (/en/) as wasting
+       horizontal space and wrapping heavily. The content of a
+       section index is primarily navigation (a bulleted list of
+       destinations) rather than long-form reading, so the
+       Measure-Wide Rule's 34em floor doesn't apply here. Prose
+       inside the list templates is usually a single lead-in
+       sentence that reads fine at 65-80ch within mw8. Also
+       dropped `tc-l` center-align to match the home's left-aligned
+       intro column (F16). */}}
   <article class="pa3 pa4-ns nested-copy-line-height">
-    <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
+    <section class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
       {{- .Content -}}
     </section>
     <section class="flex-ns flex-wrap justify-around mt5">
