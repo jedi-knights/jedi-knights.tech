@@ -9,7 +9,16 @@
        sentence that reads fine at 65-80ch within mw8. Also
        dropped `tc-l` center-align to match the home's left-aligned
        intro column (F16). */}}
-  <article class="pa3 pa4-ns nested-copy-line-height">
+  {{/* Article padding set to vertical-only (`pv3 pv4-ns`) on
+       2026-12-25 — the previous `pa3 pa4-ns` (padding all sides)
+       stacked with the inner section's `ph3 ph4-ns` to produce
+       2rem of combined horizontal padding at mobile. Content on
+       section-index pages (/en/neovim/, /en/holocron/, etc.) was
+       indented ~55px from the viewport edge vs. ~15px on home,
+       about, and contact. Letting the section handle horizontal
+       padding alone keeps the content edge consistent across
+       every page type at mobile. */}}
+  <article class="pv3 pv4-ns nested-copy-line-height">
     <section class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
       {{- .Content -}}
     </section>
