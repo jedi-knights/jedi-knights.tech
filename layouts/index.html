@@ -50,7 +50,16 @@
     {{/* Derive the section name  */}}
     {{ $section_name := index (.Site.Params.mainSections) 0 }}
 
-    <div class="pa3 pa4-ns w-100 w-70-ns center">
+    {{/* Recent-work wrapper matches the doors grid wrapper above:
+         mw8 width cap, centered, same ph3/ph4-ns horizontal padding,
+         so the content column's left edge is continuous from the
+         "Articles" door straight down into the "Recent work"
+         heading and posts. Pre-F18 (2026-12-25) the Ananke default
+         was `w-70-ns center pa3 pa4-ns`, which indented the Recent
+         column ~8px to the right of the doors above on 1440px
+         viewports — a small but visible seam between sections.
+         Impeccable F18. */}}
+    <div class="mw8 center ph3 ph4-ns pv3 pv4-ns w-100">
       {{/* Use $section_name to get the section title. Use "with" to only show it if it exists */}}
        {{ with .Site.GetPage "section" $section_name }}
           <h1 class="flex-none">
