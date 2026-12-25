@@ -95,6 +95,15 @@
    * slower devices.
    */
   --jk-transition-fast: 150ms ease;
+
+  /* --- Borders / hairlines ---
+   * 10% black over the near-white body matches Tachyons'
+   * `b--black-10` hairline used throughout Ananke's card/article
+   * separator pattern, and gives the system a single source of
+   * truth if the hairline tone ever needs to shift. Impeccable
+   * polish (2026-12-25) tokenized two pre-existing hardcoded
+   * `rgba(0, 0, 0, 0.1)` references on .jk-card and .jk-door. */
+  --jk-color-hairline: rgba(0, 0, 0, 0.1);
 }
 
 /* ================================================================
@@ -288,7 +297,7 @@ header .bg-black h1 {
   background-color: var(--jk-color-near-white);
   color: var(--jk-color-dark-gray);
   padding: var(--jk-space-lg) var(--jk-space-md);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid var(--jk-color-hairline);
   box-shadow: none;
 }
 
@@ -518,7 +527,7 @@ header nav a[aria-current="page"],
 .jk-door {
   display: block;
   padding: var(--jk-space-lg) 0;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid var(--jk-color-hairline);
   color: var(--jk-color-dark-gray);
   text-decoration: none;
   transition: transform var(--jk-transition-fast);
