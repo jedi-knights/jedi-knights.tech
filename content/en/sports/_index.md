@@ -8,7 +8,7 @@ date: 2026-12-16
 
 This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here is free, open source, and lives on [GitHub](https://github.com/jedi-knights).
 
-The work is anchored in our youth-sports origin: the first server covers [ECNL and ECRL](jk-mcp-ecnl/) youth soccer, which is directly on the collective's founding mission. The sibling servers for women's and men's pro leagues share the same engineering. The NCAA stack ([college-sports-api](college-sports-api/), [cutline-go-sdk](cutline-go-sdk/)) sits on top of a separate scraper-and-cache layer because NCAA.com has no public API of its own.
+The work spans youth, college, and pro — one youth-soccer server ([ECNL and ECRL](jk-mcp-ecnl/)) came first because that's where the original frustration was, and the sibling servers for women's and men's pro leagues grew out of the same engineering once the shape of a sports MCP was settled. The NCAA stack ([college-sports-api](college-sports-api/), [cutline-go-sdk](cutline-go-sdk/)) sits on top of a separate scraper-and-cache layer because NCAA.com has no public API of its own.
 
 ## A quick vocabulary for newcomers
 
