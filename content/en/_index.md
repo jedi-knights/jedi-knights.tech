@@ -5,7 +5,7 @@ description: "A tech collective that builds in the open. Developer tools, platfo
 theme_version: '2.8.2'
 ---
 
-Welcome. We're a tech collective that builds in the open. Developer tools, platforms, plugins, writing — on [GitHub](https://github.com/jedi-knights). Most repos are MIT-licensed; commercial pieces (The Cutline platform at [thecutline.app](https://thecutline.app), for example) are source-available but not open-sourced, and have their own pricing. Each repo's license (or absence of one) is the source of truth.
+Welcome. We're a tech collective that builds in the open. Developer tools, platforms, plugins, writing — on [GitHub](https://github.com/jedi-knights). Most repos are MIT-licensed; some are commercial — [The Cutline](/sports/cutline/) sports-data platform and [Aurora](/aurora/) are source-available but not open-sourced, and each has its own pricing. Each repo's license (or absence of one) is the source of truth.
 
 A few places to start, depending on why you're here:
 
