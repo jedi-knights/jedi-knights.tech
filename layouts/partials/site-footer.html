@@ -1,8 +1,18 @@
 <footer class="{{ .Site.Params.background_color_class | default "bg-black" }} bottom-0 w-100 pa3" role="contentinfo">
-  <div class="flex justify-between">
+  <div class="flex justify-between items-center">
   <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="{{ .Site.Home.Permalink }}" >
     &copy; {{ with .Site.Copyright | default .Site.Title }} {{ . | safeHTML }} {{ now.Format "2006"}} {{ end }}
   </a>
-    <div>{{ partial "social-follow.html" . }}</div>
+    <div class="flex items-center">
+      {{/* Legal link: pulled from top-nav in F6 (nav 10 → 3 + CTA)
+           and re-surfaced here per DESIGN.md convention — footer is
+           the right place for low-affinity legal / privacy links.
+           Matches the copyright anchor's Tachyons classes so the two
+           sides balance; `mr3` separates it from the social cluster. */}}
+      <a class="f6 f5-ns fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3 mr3" href="/en/legal/" title="Legal, privacy, and cancellation">
+        Legal
+      </a>
+      {{ partial "social-follow.html" . }}
+    </div>
   </div>
 </footer>
