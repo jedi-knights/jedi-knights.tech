@@ -1,3 +1,10 @@
+## [1.9.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.8.1...1.9.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** restructure nav from 10 flat items to 3 + CTA (F6) ([#23](https://github.com/jedi-knights/jedi-knights.tech/issues/23)) ([71a2a87](https://github.com/jedi-knights/jedi-knights.tech/commit/71a2a877af1afb32e9fb656b712b058d36156a05))
+
 ## [1.8.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.8.0...1.8.1) (2026-12-25)
 
 
