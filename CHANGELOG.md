@@ -1,3 +1,10 @@
+## [1.13.7](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.6...1.13.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** home-page heading hierarchy (F20) ([#37](https://github.com/jedi-knights/jedi-knights.tech/issues/37)) ([34d7643](https://github.com/jedi-knights/jedi-knights.tech/commit/34d764395d0be7129361233d7a921f07c2d35b77))
+
 ## [1.13.6](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.5...1.13.6) (2026-12-25)
 
 
