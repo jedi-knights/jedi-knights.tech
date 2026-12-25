@@ -1,3 +1,10 @@
+## [1.8.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.8.0...1.8.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** interior typography — Avenir body + Athelas hairline h1 (F3) ([#22](https://github.com/jedi-knights/jedi-knights.tech/issues/22)) ([598431f](https://github.com/jedi-knights/jedi-knights.tech/commit/598431fc43038cf54d39c930f07a48d64acb503a))
+
 ## [1.8.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.7.0...1.8.0) (2026-12-25)
 
 
