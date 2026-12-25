@@ -243,6 +243,19 @@ header .bg-black h1 {
   text-decoration: none;
 }
 
+/* Active nav indicator — the one place the Terracotta accent is
+ * allowed inside the masthead per the Active-State treatment in
+ * DESIGN.md. box-shadow instead of border-bottom so the underline
+ * takes no layout space and sibling nav items stay aligned.
+ * Honeyed Terracotta (not Deep) because the brighter shade reads
+ * better against the near-white nav text on the black band and
+ * mirrors the hover-lift response elsewhere on the site. */
+header nav a[aria-current="page"],
+.masthead nav a[aria-current="page"] {
+  box-shadow: inset 0 -2px 0 var(--jk-color-primary);
+  color: #ffffff;
+}
+
 /* ================================================================
  * Typographic shorthands.
  * Expose each typography scale as a utility class templates can

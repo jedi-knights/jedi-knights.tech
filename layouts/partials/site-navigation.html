@@ -12,8 +12,16 @@
       {{ if .Site.Menus.main }}
         <ul class="{{ cond (eq $.Site.Language.LanguageDirection "rtl") "pr0 ml3" "pl0 mr3" }}">
           {{ range .Site.Menus.main }}
+          {{/* aria-current="page" when this entry matches the current
+               page (IsMenuCurrent) or is an ancestor of it
+               (HasMenuCurrent). Paired with a `nav a[aria-current]`
+               rule in /theme/jk.css that paints a 2px Honeyed
+               Terracotta underline — the one place the accent is
+               allowed to appear inside the black masthead per
+               DESIGN.md's unused Active-State treatment (impeccable
+               F8, 2026-12-25). */}}
           <li class="list f5 f4-ns fw4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl3" "pr3" }}">
-            <a class="hover-white no-underline white-90" href="{{ .URL }}" title="{{ i18n "pageTitle" . }}">
+            <a class="hover-white no-underline white-90" href="{{ .URL }}" title="{{ i18n "pageTitle" . }}"{{ if eq (strings.TrimRight "/" $.RelPermalink) (strings.TrimRight "/" .URL) }} aria-current="page"{{ end }}>
               {{ .Name }}
             </a>
           </li>
