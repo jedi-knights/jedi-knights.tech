@@ -1,3 +1,10 @@
+## [1.17.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.16.0...1.17.0) (2026-12-25)
+
+
+### Features
+
+* **content:** add identity section — identity-platform-go + jk-metering (tier 2) ([#49](https://github.com/jedi-knights/jedi-knights.tech/issues/49)) ([63d9727](https://github.com/jedi-knights/jedi-knights.tech/commit/63d97275e1eba2d59cd8848d6edb3c2de15f4dda))
+
 ## [1.16.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.15.0...1.16.0) (2026-12-25)
 
 
