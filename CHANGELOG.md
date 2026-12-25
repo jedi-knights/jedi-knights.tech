@@ -1,3 +1,13 @@
+## [1.23.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.22.0...1.23.0) (2026-12-25)
+
+
+### Features
+
+* **content:** add aurora section — personal-productivity app ([#58](https://github.com/jedi-knights/jedi-knights.tech/issues/58)) ([52922aa](https://github.com/jedi-knights/jedi-knights.tech/commit/52922aab6d25a6400d13e7c4ff51fdf9117fb8b8))
+* **content:** new chess section — chess-engine + chess-board ([#55](https://github.com/jedi-knights/jedi-knights.tech/issues/55)) ([3ebd404](https://github.com/jedi-knights/jedi-knights.tech/commit/3ebd404918cac9bf99780b13aea7ad1a58c40c82))
+* **content:** new toon section — index linking to the four implementations ([#56](https://github.com/jedi-knights/jedi-knights.tech/issues/56)) ([07fd0ed](https://github.com/jedi-knights/jedi-knights.tech/commit/07fd0ed6dba52aeacdce2ccc5b9f687a5cba6c93))
+* **content:** new workflows section — 10 ci/release utilities as index ([#57](https://github.com/jedi-knights/jedi-knights.tech/issues/57)) ([6d79f69](https://github.com/jedi-knights/jedi-knights.tech/commit/6d79f69919b8a56268647a517a211c4ffb9d8945))
+
 ## [1.22.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.21.0...1.22.0) (2026-12-25)
 
 
