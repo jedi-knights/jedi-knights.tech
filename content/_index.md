@@ -1,5 +1,4 @@
 ---
-title: "The Jedi-Knights Collective"
 description: "A collective at the intersection of technology, youth sports, and open-source tooling. Plugins, platforms, writing — all free, all open."
 recent_copy: "Recent work"
 ---
