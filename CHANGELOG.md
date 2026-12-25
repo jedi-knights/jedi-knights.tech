@@ -1,3 +1,10 @@
+## [1.16.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.15.0...1.16.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** future-proof wraps with text-wrap pretty + balance (typeset) ([#44](https://github.com/jedi-knights/jedi-knights.tech/issues/44)) ([bb5539b](https://github.com/jedi-knights/jedi-knights.tech/commit/bb5539b1b28f1624d0d0073cc94c7ad0fc5b975e))
+
 ## [1.15.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.14.0...1.15.0) (2026-12-25)
 
 
