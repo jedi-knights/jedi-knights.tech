@@ -6,7 +6,7 @@ date: 2026-12-25
 
 ## What this section is about
 
-This part of the site covers the small CI-pipeline utilities that sit underneath the other projects — the ones that run after every commit, cut every release, publish every artifact, and update every badge. Everything here is free, open source, and lives on [github.com/jedi-knights](https://github.com/jedi-knights).
+This part of the site covers the small CI-pipeline utilities that sit underneath the other projects — the ones that run after every commit, cut every release, publish every artifact, and update every badge. Everything here lives on [github.com/jedi-knights](https://github.com/jedi-knights); the licensing is mixed (some MIT, some all-rights-reserved) because several of these started as internal GitHub Actions and the license files haven't been added yet — individual repos are the source of truth.
 
 Each one does one thing. Shaped like a GitHub Action, a stand-alone CLI, or both, so you can run them in any pipeline that lets you call a binary and read exit codes.
 

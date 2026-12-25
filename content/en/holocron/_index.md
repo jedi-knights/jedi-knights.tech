@@ -6,7 +6,7 @@ date: 2026-12-16
 
 ## What this section is about
 
-This part of the site covers **Holocron** — a message broker we've built — along with the four client libraries that talk to it and the dashboard that watches it in real time. Everything here is free, open source, and lives on [GitHub](https://github.com/jedi-knights).
+This part of the site covers **Holocron** — a message broker we've built — along with the four client libraries that talk to it and the dashboard that watches it in real time. Everything here lives on [GitHub](https://github.com/jedi-knights) — most of it MIT-licensed; individual repos list their license.
 
 ## A quick vocabulary for newcomers
 

@@ -10,16 +10,16 @@ web
 
 Two co-primary audiences the site must serve without hiding either from the other:
 
-- **Developers** who arrive via any of the open-source projects — the Neovim ecosystem, the Holocron message broker, the identity-platform-go reference, the Tools cluster (static analyzers, HTTP services, protocol audit, CI analytics), Chess, TOON, Workflows — and want to explore the work, read the writing, or learn from it.
+- **Developers** who arrive via any of the public projects — the Neovim ecosystem, the Holocron message broker, the identity-platform-go reference, the Tools cluster (static analyzers, HTTP services, protocol audit, CI analytics), Chess, TOON, Workflows — and want to explore the work, read the writing, or learn from it. Most projects are MIT-licensed; a handful (Workflows CI utilities, Aurora, a few others) are source-visible but not yet openly licensed.
 - **Tech + youth-sports collaborators** — community members, contributors, and parents who come for the sports-data work the collective publishes (ECNL / ECRL soccer MCP, NCAA stack) and the broader mission.
 
 ## Product Purpose
 
-jedi-knights.tech is the home of the Jedi-Knights Collective: a community hub that actively recruits contributors around open-source tooling across software — developer tools, platforms, plugins, sports-data servers, writing. Success is visitors who leave as contributors, collaborators, or users of the published work — not just as readers.
+jedi-knights.tech is the home of the Jedi-Knights Collective: a community hub that actively recruits contributors around tools and writing built in the open across software — developer tools, platforms, plugins, sports-data servers, writing. Most shipped work is openly licensed (MIT); a growing minority is source-visible-but-not-yet-licensed. Success is visitors who leave as contributors, collaborators, or users of the published work — not just as readers.
 
 ## Positioning
 
-A tech collective founded from frustrations with the youth-sports experience that has grown into an open-source hub across many domains. The mix of (a) real shipped open-source output across eight content sections — Neovim, Sports, Holocron, Identity, Tools, Chess, TOON, Workflows — and (b) a youth-sports origin story preserved in context, and (c) a book-in-progress and ongoing blog, is what a neighboring product could not truthfully copy. Youth sports is **origin and one anchor**, not the current center of gravity.
+A tech collective founded from frustrations with the youth-sports experience that has grown into a build-in-the-open hub across many domains. The mix of (a) real shipped work across eight content sections — Neovim, Sports, Holocron, Identity, Tools, Chess, TOON, Workflows — most of it MIT-licensed, and (b) a youth-sports origin story preserved in context, and (c) a book-in-progress and ongoing blog, is what a neighboring product could not truthfully copy. Youth sports is **origin and one anchor**, not the current center of gravity. The licensing mix means "open-source" is the dominant practice, not a universal claim; individual repos list their license.
 
 ## Operating Context
 

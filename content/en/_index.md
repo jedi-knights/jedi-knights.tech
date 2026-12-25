@@ -1,11 +1,11 @@
 ---
 title: "The Jedi-Knights Collective"
 
-description: "An open-source tech collective. Developer tools, platforms, plugins, writing — all free, all open."
+description: "A tech collective that builds in the open. Developer tools, platforms, plugins, writing — all free, all on GitHub."
 theme_version: '2.8.2'
 ---
 
-Welcome. We're an open-source tech collective. Developer tools, platforms, plugins, writing — all free, all on [GitHub](https://github.com/jedi-knights).
+Welcome. We're a tech collective that builds in the open. Developer tools, platforms, plugins, writing — all free, all on [GitHub](https://github.com/jedi-knights). Most of the work is MIT-licensed; individual repos list their license.
 
 A few places to start, depending on why you're here:
 

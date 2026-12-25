@@ -6,7 +6,7 @@ date: 2026-08-16
 
 ## What this section is about
 
-This part of the site is a plain-language tour of the work I've done for **Neovim** — a keyboard-driven code editor that runs in your terminal. Everything here is free, open source, and lives on [GitHub](https://github.com/jedi-knights).
+This part of the site is a plain-language tour of the work I've done for **Neovim** — a keyboard-driven code editor that runs in your terminal. Everything here lives on [GitHub](https://github.com/jedi-knights) — most of it MIT-licensed; individual repos list their license.
 
 If you've never used Neovim, the vocabulary below will help. If you have, skip past it — the good stuff is further down.
 
