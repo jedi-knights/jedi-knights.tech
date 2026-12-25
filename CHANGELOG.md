@@ -1,3 +1,10 @@
+## [1.24.5](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.4...1.24.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** minimal + consistent masthead height (layout) ([#70](https://github.com/jedi-knights/jedi-knights.tech/issues/70)) ([6602655](https://github.com/jedi-knights/jedi-knights.tech/commit/66026558b7984020fa02ae365e6f4b666cc60697))
+
 ## [1.24.4](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.3...1.24.4) (2026-12-25)
 
 
