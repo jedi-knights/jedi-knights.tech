@@ -1,3 +1,10 @@
+## [1.24.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.23.0...1.24.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** expand home-page doors from 4 to 6 (3x2 grid on wide) ([#59](https://github.com/jedi-knights/jedi-knights.tech/issues/59)) ([21649ff](https://github.com/jedi-knights/jedi-knights.tech/commit/21649ff6fc335ed3c541205d0b1b645ef520a182))
+
 ## [1.23.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.22.0...1.23.0) (2026-12-25)
 
 
