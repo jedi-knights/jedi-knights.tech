@@ -8,7 +8,7 @@ date: 2026-12-25
 
 **Aurora** is a personal-productivity app. One place for the things that usually live in three: thinking, journaling, and planning. Each mode feels like its own app from inside — thinking is a canvas, journaling is a stream, planning is a schedule — but they share one underlying store, so a plan can reference a journal entry, a journal entry can link back to the canvas it came out of, and nothing has to be re-filed every time you switch mode.
 
-MIT-licensed, lives on [GitHub](https://github.com/jedi-knights/aurora).
+Lives on [GitHub](https://github.com/jedi-knights/aurora) — **commercial, source-available, not open-sourced**. The repo is public to read but the app is intended as a paid product; the self-build instructions in the repo exist for transparency about how it's built, not as a license to redistribute it.
 
 ## A quick vocabulary for newcomers
 
