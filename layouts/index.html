@@ -60,11 +60,19 @@
          viewports — a small but visible seam between sections.
          Impeccable F18. */}}
     <div class="mw8 center ph3 ph4-ns pv3 pv4-ns w-100">
-      {{/* Use $section_name to get the section title. Use "with" to only show it if it exists */}}
+      {{/* "Recent work" section heading is h2 (not h1): the home
+           page has no visible h1 after F10, and even if that is
+           revisited, section headings should still be h2.
+           Pre-F20 (2026-12-25) it rendered as `<h1 class="flex-none">`
+           — browser-default h1 sizing, `flex-none` a dead class
+           inherited from a flex-container context that no longer
+           exists. Now `<h2 class="f2 fw2 lh-title mb3">` gives an
+           explicit size and tight bottom spacing so the heading
+           doesn't push the first post card too far down. */}}
        {{ with .Site.GetPage "section" $section_name }}
-          <h1 class="flex-none">
+          <h2 class="f2 fw2 lh-title mb3">
             {{ $.Param "recent_copy" | default (i18n "recentTitle" .) }}
-          </h1>
+          </h2>
         {{ end }}
 
       {{ $n_posts := $.Param "recent_posts_number" | default 3 }}
@@ -80,14 +88,18 @@
 
       {{ if ge $section_count (add $n_posts 1) }}
       <section class="w-100">
-        <h1 class="f3">{{ $.Param "more_copy" | default "More to explore" }}</h1>
+        {{/* h2 (same level as Recent work), tightened spacing to
+             match. h3 inside (was h2) to nest title-list items
+             under this section heading. Closes impeccable F20's
+             outline fix end-to-end. */}}
+        <h2 class="f3 fw2 lh-title mb3">{{ $.Param "more_copy" | default "More to explore" }}</h2>
         {{/* Now, range through the next four after the initial $n_posts items. Nest the requirements, "after" then "first" on the outside */}}
         {{ range (first 4 (after $n_posts $section))  }}
-          <h2 class="f5 fw4 mb4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "ml3" "mr3" }}">
+          <h3 class="f5 fw4 mb4 dib {{ cond (eq $.Site.Language.LanguageDirection "rtl") "ml3" "mr3" }}">
             <a href="{{ .RelPermalink }}" class="link black dim">
               {{ .Title }}
             </a>
-          </h2>
+          </h3>
         {{ end }}
 
         {{/* "See all" mirrors the read-more pill on each post card
