@@ -45,6 +45,10 @@ The three Wikipedia-tier leagues ended up there after a deep probe (2026-11-17) 
 
 Active. Day-one sport is D1 women's soccer; broader sports and divisions queue behind the catalog build-out.
 
+## Licensing
+
+**Commercial, source-available, not open-sourced.** The cutline monorepo powers [The Cutline](https://thecutline.app), a for-profit platform; the repo is public to read but not licensed for reuse. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client. If you want to understand how the platform is built, the code on GitHub is the authoritative answer — just don't fork and redeploy.
+
 ## What you'll need
 
 - **Go 1.26+**
