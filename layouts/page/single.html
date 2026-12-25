@@ -1,6 +1,19 @@
 {{ define "header" }}{{ partial "page-header.html" . }}{{ end }}
 {{ define "main" }}
-  <div class="flex-l mt2 mw8 center">
+  {{/* Dropped `flex-l` from the outer wrapper on 2026-12-25 —
+       user flagged the Contact page as wasting horizontal space.
+       Root cause: the outer `flex-l mt2 mw8 center` wrapper created
+       a flex container whose single <article> child had no explicit
+       width, so the article shrank to its content's intrinsic width.
+       The form inputs inside have `w-100` relative to the article,
+       and the article was ~230px wide instead of the mw7 (48em)
+       ceiling it was supposed to hit. Without flex, the article
+       behaves as a block element with its `mw7` max-width + `center`
+       auto-margins doing the layout work directly. The article's
+       body width grew from ~230px to the full 48em, which is the
+       right reading measure for individual pages. Prose at mw7 is
+       55-65ch — within the Measure-Wide comfort range. */}}
+  <div class="mt2 mw8 center">
     <article class="center cf pv5 ph3 ph4-ns mw7">
       <header>
         <h1 class="f1">
