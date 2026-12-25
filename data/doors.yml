@@ -1,0 +1,21 @@
+# Doors — the four destinations rendered as the landing-page hero grid
+# (layouts/index.html). Single source of truth; _index.md no longer lists
+# them inline. Order here is the on-page order on all viewports.
+#
+# Shape: each door is a horizontal card at mw8 width (one row on wide
+# viewports, 2x2 at tablet, stacked on mobile). Keep the 'description'
+# sentence short enough that a 2-column grid at ~480px per card does not
+# wrap to more than three lines at the body size.
+doors:
+  - name: Neovim
+    href: /en/neovim/
+    description: A full Neovim distribution (yoda.nvim), eight plugins, and the tools we use to build them.
+  - name: Sports
+    href: /en/sports/
+    description: MCP servers that give Claude live sports data — ECNL and ECRL youth soccer, the NWSL, Premier League, MLS, NFL, and more.
+  - name: Holocron
+    href: /en/holocron/
+    description: A Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
+  - name: Articles
+    href: /en/post/
+    description: Short pieces and a book-in-progress; the first chapters are up.

@@ -1,7 +1,34 @@
 {{ define "main" }}
- <article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
+  {{/* Hero intro — stays in measure-wide (34em) per the Measure-Wide
+       Rule in DESIGN.md. _index.md's .Content is the single welcome
+       paragraph plus the closing mission line. The four destinations
+       below are navigation, not long-form reading, and live in
+       data/doors.yml so they can render at mw8 width without
+       violating the reading-measure floor. */}}
+  <article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
     {{ .Content }}
   </article>
+
+  {{/* Clubhouse doors — four destinations, same mw8 container the
+       Recent-work section uses below. 1 column stacked on small, a
+       2x2 grid at tablet (-ns), a single row of 4 on wide viewports
+       (-l). Each door is a horizontal hairline-bottom card following
+       the signature-component language (Athelas title, Avenir body,
+       translateY hover response). No terracotta fill — the accent is
+       spent on the masthead's Join CTA per the One Accent Rule.
+       Closes impeccable F13 (2026-12-25): the hero no longer leaves
+       ~900px of empty horizontal band on 1440px viewports. */}}
+  {{ with .Site.Data.doors }}
+    <section class="jk-doors center mw8 ph3 ph4-ns pb4 pb5-l" aria-label="Where to start">
+      {{ range .doors }}
+        <a href="{{ .href }}" class="jk-door">
+          <h2 class="jk-door__title athelas fw1 lh-title mt0 mb2">{{ .name }}</h2>
+          <p class="jk-door__body lh-copy mv0">{{ .description }}</p>
+        </a>
+      {{ end }}
+    </section>
+  {{ end }}
+
   {{/* Define a section to pull recent posts from. For Hugo 0.20 this will default to the section with the most number of pages. */}}
   {{ $mainSections := .Site.Params.mainSections | default (slice "post") }}
   {{/* Create a variable with that section to use in multiple places. */}}
