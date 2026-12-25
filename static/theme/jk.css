@@ -406,6 +406,43 @@ header nav a[aria-current="page"],
 }
 
 /* ================================================================
+ * Reduced-motion fallback — WCAG 2.3.3 / user preference honored.
+ * ================================================================
+ *
+ * DESIGN.md's Tactile Hover Rule requires motion as the depth cue
+ * (buttons translate up 2px, cards grow 5%, doors translate up 2px).
+ * For users who have set `prefers-reduced-motion: reduce` at the OS
+ * level, that motion should degrade to the color / background state
+ * changes that still communicate the hover without moving pixels.
+ *
+ * Per the animate guidance, reduced motion does NOT mean no motion:
+ * feedback that confirms a hover remains legible, but the spatial
+ * translate / scale lifts that carry only depth — not meaning —
+ * drop away. Color transitions (Terracotta on link hover, ghost
+ * button background shift, primary button Honeyed-Terracotta fill)
+ * remain so cause and result stay unmistakable.
+ *
+ * Added by impeccable animate (2026-12-25) after the P2 re-audit
+ * surfaced `prefers-reduced-motion` as an open gap. See DESIGN.md
+ * Named Rules "Tactile Hover" for the documented fallback behavior. */
+@media (prefers-reduced-motion: reduce) {
+  .jk-button-primary:hover,
+  .jk-button-primary:focus,
+  .jk-door:hover,
+  .jk-door:focus {
+    transform: none;
+  }
+  /* Ananke's `.grow` utility on post-card image+link inners applies
+   * `transform: scale(1.05)` on hover. Cancel the scale; the link
+   * still responds via color change on the inner title (handled by
+   * the a:hover rule above). */
+  .grow:hover,
+  .grow:focus {
+    transform: none;
+  }
+}
+
+/* ================================================================
  * Clubhouse doors — the landing-page hero grid that carries the four
  * destinations (data/doors.yml). Closes impeccable F13 (2026-12-25):
  * on 1440px viewports the pre-fix hero sat in a 34em measure-wide
