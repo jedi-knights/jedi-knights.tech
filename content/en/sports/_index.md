@@ -6,9 +6,9 @@ date: 2026-12-16
 
 ## What this section is about
 
-This part of the site covers the sports-data tools we've built so that **AI assistants like Claude can answer today's questions** — today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here is free, open source, and lives on [GitHub](https://github.com/jedi-knights).
+This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here is free, open source, and lives on [GitHub](https://github.com/jedi-knights).
 
-The work is anchored in our youth-sports origin: the first server covers [ECNL and ECRL](jk-mcp-ecnl/) youth soccer, which is directly on the collective's founding mission. The sibling servers for women's and men's pro leagues share the same engineering.
+The work is anchored in our youth-sports origin: the first server covers [ECNL and ECRL](jk-mcp-ecnl/) youth soccer, which is directly on the collective's founding mission. The sibling servers for women's and men's pro leagues share the same engineering. The NCAA stack ([college-sports-api](college-sports-api/), [cutline-go-sdk](cutline-go-sdk/)) sits on top of a separate scraper-and-cache layer because NCAA.com has no public API of its own.
 
 ## A quick vocabulary for newcomers
 
@@ -40,8 +40,17 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 
 - [**jk-mcp-nfl**](jk-mcp-nfl/) — live NFL data, advanced analytics (EPA, success rate, red-zone efficiency), betting splits (ATS, O/U, situational), and kickoff weather. 22 tools across four free data sources.
 
+### NCAA — direct APIs and SDKs
+
+The NCAA coverage sits outside the MCP line because NCAA.com has no public API; we built the data layer ourselves.
+
+- [**college-sports-api**](college-sports-api/) — a Go HTTP API that scrapes NCAA.com and exposes scoreboards, per-team season schedules, standings, and RPI behind a Redis cache. Live at `jk-college-sports-api.fly.dev`. Being consolidated into cutline.
+- [**cutline-go-sdk**](cutline-go-sdk/) — the Go client for [The Cutline](https://thecutline.app). Standings, scoreboards, conferences, player career journeys, conference tournament brackets. Instrumented for OpenTelemetry.
+
 ## Where this is going
 
-NCAA men's and women's soccer coverage is the next planned addition; the underlying [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa) SDK is in place and a separate [`college-sports-api`](https://github.com/jedi-knights/college-sports-api) stack is live at the data-pipeline layer. Expect international competitions and deeper analytics to follow — all of it hexagonal-Python with one SDK layer per data source. The underlying SDKs are separate repos ([`jk-soccer-core`](https://github.com/jedi-knights/jk-soccer-core), [`jk-soccer-ecnl`](https://github.com/jedi-knights/jk-soccer-ecnl), [`jk-soccer-nwsl`](https://github.com/jedi-knights/jk-soccer-nwsl), [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa), [`jk-soccer-mls`](https://github.com/jedi-knights/jk-soccer-mls)) so the data access is reusable outside the MCP context too.
+NCAA coverage is actively consolidating into a monorepo platform called [**cutline**](https://github.com/jedi-knights/cutline) — four services plus one scheduled worker that will subsume college-sports-api, `athletics-ingest-platform`, and `wsoccer-stats` with one shared Postgres and Redis. The public API surface stays shaped the same, and `cutline-go-sdk` is the forward-compatible Go client.
+
+An NCAA MCP server is planned on top once the catalog and standings surfaces stabilize; the underlying [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa) SDK is in place. Expect international competitions and deeper analytics to follow — all of it hexagonal-Python with one SDK layer per data source. The underlying SDKs are separate repos ([`jk-soccer-core`](https://github.com/jedi-knights/jk-soccer-core), [`jk-soccer-ecnl`](https://github.com/jedi-knights/jk-soccer-ecnl), [`jk-soccer-nwsl`](https://github.com/jedi-knights/jk-soccer-nwsl), [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa), [`jk-soccer-mls`](https://github.com/jedi-knights/jk-soccer-mls)) so the data access is reusable outside the MCP context too.
 
 If you'd like to follow along or contribute, everything lives under [github.com/jedi-knights](https://github.com/jedi-knights).
