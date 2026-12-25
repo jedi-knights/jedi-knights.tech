@@ -28,14 +28,22 @@
        Impeccable F15 (2026-12-25). */}}
   <div class="pb3-m {{ if .IsHome }}pb3-l{{ else }}pb6-l{{ end }} {{ .Site.Params.background_color_class | default "bg-black" }}">
     {{ partial "site-navigation.html" . }}
-    <div class="tc-l pv3 ph3 ph4-ns">
+    {{/* Home left-anchors the masthead description at the same
+         mw8 column the F13 doors + F16 intro use below, so the
+         vertical left edge is continuous from the first word of
+         the hero sentence down through the intro and into the
+         doors grid. Interior pages keep the centered editorial
+         layout — their <h1> + description acts as a book-title
+         block where center alignment reads correctly.
+         Impeccable F17 (2026-12-25). */}}
+    <div class="pv3 ph3 ph4-ns {{ if .IsHome }}mw8 center{{ else }}tc-l{{ end }}">
       {{ if not .IsHome }}
       <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
         {{ .Title | default .Site.Title }}
       </h1>
       {{ end }}
       {{ with .Params.description }}
-        <h2 class="fw1 f5 f3-l white-80 measure-wide-l center lh-copy mt3 mb4">
+        <h2 class="fw1 f5 f3-l white-80 lh-copy mt3 mb4 {{ if $.IsHome }}measure-wide{{ else }}measure-wide-l center{{ end }}">
           {{ . }}
         </h2>
       {{ end }}
