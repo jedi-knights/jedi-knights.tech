@@ -221,20 +221,31 @@ header .bg-black h1 {
 /* Primary CTA — Terracotta Deep fill at rest (AA-safe against
  * near-white body text; impeccable critique 2026-12-24 F21),
  * Honeyed Terracotta on hover as the brighter "lift" response.
- * ONE primary button per page per the One Accent rule. */
+ * ONE primary button per page per the One Accent rule.
+ *
+ * `min-height: 44px` + inline-flex centering adopted via
+ * impeccable adapt (2026-12-25): the previous `padding:
+ * 0.75rem 1.25rem` + text ~1rem rendered a ~40px-tall tap
+ * target, just below WCAG 2.5.5's recommended 44x44. The
+ * padding stays for visual rhythm; min-height guarantees the
+ * hit area clears 44px regardless of font-size fluctuation. */
 .jk-button-primary {
   background-color: var(--jk-color-primary-deep);
   color: var(--jk-color-near-white);
   padding: 0.75rem 1.25rem;
+  min-height: 44px;
   border: none;
   border-radius: var(--jk-radius-sm);
+  box-sizing: border-box;
   font-family: var(--jk-font-sans);
   font-size: var(--jk-size-label);
   font-weight: var(--jk-weight-regular);
   letter-spacing: 0.02em;
   line-height: var(--jk-line-tight);
   text-decoration: none;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   transition: background-color var(--jk-transition-fast),
               transform var(--jk-transition-fast);
@@ -425,6 +436,38 @@ header nav a[aria-current="page"],
  * Added by impeccable animate (2026-12-25) after the P2 re-audit
  * surfaced `prefers-reduced-motion` as an open gap. See DESIGN.md
  * Named Rules "Tactile Hover" for the documented fallback behavior. */
+/* ================================================================
+ * Touch-pointer tap-target floor — WCAG 2.5.5 recommended 44x44.
+ * ================================================================
+ *
+ * Nav anchors in the masthead carry no vertical padding of their
+ * own — their visible hit area is just the text's line box (~30px
+ * tall at `f4-ns` + default line-height). Mouse users don't need
+ * more than that, but a thumb landing on "About" between "Contact"
+ * and the Join CTA regularly lands adjacent. Rather than enlarge
+ * every nav link universally (which would thicken the airy
+ * masthead on desktop), raise the floor only on coarse pointers.
+ * Per adapt.md: detect input method with `pointer: coarse`, not
+ * screen size — laptops with touchscreens benefit too.
+ *
+ * `min-height: 44px` + inline-flex centering preserves the
+ * visible text position (centered within the 44px box) and adds
+ * invisible hit area above and below. The nav's `pv3` padding on
+ * the container absorbs the extra height without visible layout
+ * shift.
+ *
+ * Scope: header nav anchors (both the wordmark and the menu
+ * items). Ghost pills on post cards are covered by WCAG 2.5.8's
+ * equivalent-control exception (image + title links to the same
+ * URL on each card). Impeccable adapt (2026-12-25). */
+@media (pointer: coarse) {
+  header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .jk-button-primary:hover,
   .jk-button-primary:focus,
