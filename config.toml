@@ -5,7 +5,12 @@ theme = ["github.com/theNewDynamic/gohugo-theme-ananke"]
 resourceDir = "../resources"
 
 DefaultContentLanguage = "en"
-SectionPagesMenu = "main"
+# SectionPagesMenu removed — each section's `_index.md` previously
+# registered itself into menu.main via `menu: main` front-matter,
+# yielding 10 flat nav items that wrapped 3 rows on 1200px desktop
+# and 4 on phone (impeccable F6). Those front-matter entries have
+# been dropped from each section; explicit [[menu.main]] in hugo.toml
+# is the single source of top-nav items (About / Contact / Work).
 Paginate = 3 # this is set low for demonstrating with dummy content. Set to a higher number
 googleAnalytics = ""
 enableRobotsTXT = true

@@ -3,7 +3,6 @@ title: "Holocron"
 description: "A plain-English tour of Holocron — our Go-native message broker, its four client SDKs, and the live-updating dashboard that runs on top of it."
 date: 2026-12-16
 featured_image: "/images/gohugo-default-sample-hero-image.jpg"
-menu: main
 ---
 
 ## What this section is about

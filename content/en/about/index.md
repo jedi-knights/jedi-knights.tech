@@ -2,9 +2,6 @@
 title: "About Us"
 description: "We're a dynamic community of parents, sports enthusiasts, and tech aficionados creating innovative solutions for youth sports and beyond. Join us in our mission to make a positive impact through technology."
 featured_image: '/images/Victor_Hugo-Hunchback.jpg'
-menu:
-  main:
-    weight: 1
 ---
 
 [//]: # ({{< figure src="/images/Victor_Hugo-Hunchback.jpg" title="Illustration from Victor Hugo et son temps &#40;1881&#41;" >}})

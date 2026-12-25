@@ -2,3 +2,23 @@ baseURL = 'https://jedi-knights.tech/'
 languageCode = 'en-us'
 title = 'The Jedi-Knights Collective'
 theme = 'ananke'
+
+# Top-nav. "Join the Collective" is hardcoded in
+# layouts/partials/site-navigation.html as a primary button and is
+# NOT part of this menu. Content sections (Holocron, Neovim, Sports,
+# Projects, Notes) are reachable through the home hero and the Work
+# index at /en/; Legal is still reachable at /en/legal/ directly.
+# Avoids SectionPagesMenu's wrap-10-items-across-3-rows behavior
+# (impeccable F6, 2026-12-24).
+[[menu.main]]
+  name = "About"
+  url = "/en/about/"
+  weight = 10
+[[menu.main]]
+  name = "Contact"
+  url = "/en/contact/"
+  weight = 20
+[[menu.main]]
+  name = "Work"
+  url = "/en/"
+  weight = 30
