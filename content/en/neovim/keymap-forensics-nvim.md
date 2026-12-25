@@ -3,7 +3,6 @@ title: "keymap-forensics.nvim — figure out who bound that shortcut"
 description: "A small detective tool that tells you which plugin claimed a keyboard shortcut and which shortcuts are hiding others."
 date: 2026-08-16
 tags: ["neovim", "plugin", "diagnostics"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

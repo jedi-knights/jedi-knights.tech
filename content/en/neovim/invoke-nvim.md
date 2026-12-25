@@ -3,7 +3,6 @@ title: "invoke.nvim — run Python Invoke tasks from Neovim"
 description: "A searchable menu inside Neovim for running Invoke tasks from any Python project."
 date: 2026-08-16
 tags: ["neovim", "plugin", "python", "task-runner"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

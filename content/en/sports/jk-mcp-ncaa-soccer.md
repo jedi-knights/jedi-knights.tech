@@ -3,7 +3,6 @@ title: "jk-mcp-ncaa-soccer — NCAA men's and women's soccer data for Claude"
 description: "An MCP server that exposes NCAA men's and women's soccer scoreboards across Divisions I–III, with locally computed NCAA RPI breakdowns."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "ncaa"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is

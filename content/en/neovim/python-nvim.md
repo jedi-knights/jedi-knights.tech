@@ -3,7 +3,6 @@ title: "python.nvim — Python development inside Neovim"
 description: "An all-in-one plugin for Python: testing, debugging, formatting, linting, virtual environments, and task running."
 date: 2026-08-16
 tags: ["neovim", "plugin", "python"]
-featured_image: "/images/gohugo-default-sample-hero-image.jpg"
 ---
 
 ## What it is
