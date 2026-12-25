@@ -30,11 +30,17 @@ If you've never used Neovim, the vocabulary below will help. If you have, skip p
 - [**keymap-forensics.nvim**](keymap-forensics-nvim/) — a debugger for keyboard shortcuts. Tells you which plugin bound a key and which shortcut is hiding another one.
 - [**operator.nvim**](operator-nvim/) — a small library for plugin authors who want to invent their own keyboard commands without wrestling with Vim's internals.
 - [**vimhelp.nvim**](vimhelp-nvim/) — a full-text search engine over Neovim's built-in help pages. Search for a concept, not just an exact tag.
+- [**asmview.nvim**](asmview-nvim/) — compile the function at your cursor to assembly side-by-side with your source, with the asm lines for the current source line highlighted as you navigate. C, C++, Rust, Go.
+- [**yaml.nvim**](yaml-nvim/) — a YAML parsing API for Lua inside Neovim. Pure Lua, no external dependencies. A library for other plugins.
 
 ### Plugin authoring tools
 
 - [**plug-audit**](plug-audit/) — a static analyzer that checks a Neovim plugin repo against the quiet conventions every long-lived plugin ends up following.
 - [**plug-scaffold**](plug-scaffold/) — a project generator that creates a new plugin skeleton, ready to build and release on the first commit. Pairs with `plug-audit`: scaffolds are clean out of the box.
+
+### Testing and CI
+
+- [**neospec**](neospec/) — one Go binary that runs Lua tests for Neovim plugins and distributions in CI, with coverage. Downloads a pinned Neovim, sandboxes the environment, emits LCOV / Cobertura / JUnit / Coveralls reports. Includes a Neovim-version matrix mode with merged coverage.
 
 ### Python-focused tools
 

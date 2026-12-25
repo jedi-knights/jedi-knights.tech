@@ -9,7 +9,7 @@
 doors:
   - name: Neovim
     href: /en/neovim/
-    description: A Neovim distribution (yoda.nvim), eight plugins, and the tools behind them.
+    description: A Neovim distribution (yoda.nvim), ten plugins, and the tools behind them.
   - name: Sports
     href: /en/sports/
     description: MCP servers that bring live sports data to Claude. Youth soccer, women's and men's pro, and NFL.
