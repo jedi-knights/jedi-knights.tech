@@ -14,7 +14,19 @@
      .Title differs from .Site.Title so the <h1> is meaningful and
      stays. */}}
 <header>
-  <div class="pb3-m pb6-l {{ .Site.Params.background_color_class | default "bg-black" }}">
+  {{/* Home gets a trimmed black-band (`pb3-l` = 1rem) because F10
+       removed the duplicate <h1>: the band now carries only the
+       single-line description, and the inherited `pb6-l` (8rem)
+       left ~8rem of empty black below it on wide viewports, which
+       pushed the doors grid below a 900px fold and overweighted
+       an otherwise light landing page.
+
+       Interior section indexes still get `pb6-l` — their <h1> +
+       description fills that vertical space legitimately and the
+       breathing room is part of DESIGN.md's masthead rhythm.
+
+       Impeccable F15 (2026-12-25). */}}
+  <div class="pb3-m {{ if .IsHome }}pb3-l{{ else }}pb6-l{{ end }} {{ .Site.Params.background_color_class | default "bg-black" }}">
     {{ partial "site-navigation.html" . }}
     <div class="tc-l pv3 ph3 ph4-ns">
       {{ if not .IsHome }}
