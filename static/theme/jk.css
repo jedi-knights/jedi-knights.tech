@@ -394,6 +394,27 @@ header nav a[aria-current="page"],
 }
 
 /* ================================================================
+ * Masthead polish (2026-12-25) — user flagged jumpy, oversized
+ * mastheads. The black band's height previously varied page-to-
+ * page from ~210px (short-description pages) to ~450px (long-
+ * title + 3-line-description pages), with the giant `pb6-l` 8rem
+ * desktop-only bottom padding making every page uncomfortably
+ * tall on top of the per-page variance.
+ *
+ * `.jk-masthead` sets a `min-height` floor so short pages do not
+ * collapse below taller ones — the band stays visually consistent
+ * as visitors navigate. The value (240px) is tuned to fit nav row
+ * + title + typical single-line description + light padding
+ * without any extra air. Taller content (long titles or multi-
+ * line descriptions) still grows past the floor, just not by as
+ * much as before now that the outer `pb3-m pb6-l` has been cut
+ * to a flat `pb3`.
+ * ================================================================ */
+.jk-masthead {
+  min-height: 240px;
+}
+
+/* ================================================================
  * Accessibility utilities — added in the impeccable harden pass
  * (2026-12-25) after the P1 audit findings: no <h1> landmark on
  * home, no skip-link. These two classes let the layouts carry

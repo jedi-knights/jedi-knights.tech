@@ -20,11 +20,16 @@
        site-header / page-header) were flagged as inconsistent;
        every page now uses the same h1 markup + classes + wrapper
        so "Page Title" reads as one visual role across the site. */}}
-  <div class="pb3-m pb6-l {{ .Site.Params.background_color_class | default "bg-black" }}">
+  {{/* Masthead height polish (2026-12-25): mirrors the exact
+       change in site-header.html — `pb3` instead of `pb3-m pb6-l`,
+       `.jk-type-display` instead of `f2 f-subheadline-l`, and the
+       `.jk-masthead` min-height floor so every page has a
+       consistent, minimal black band. */}}
+  <div class="pb3 {{ .Site.Params.background_color_class | default "bg-black" }} jk-masthead">
     {{ partial "site-navigation.html" . }}
     {{ if not .Params.omit_header_text }}
     <div class="tc-l pv3 ph3 ph4-ns">
-      <h1 class="f2 f-subheadline-l fw2 light-silver mb0 lh-title">
+      <h1 class="jk-type-display light-silver mb0">
         {{ .Title | default .Site.Title }}
       </h1>
       {{ with .Params.description }}
