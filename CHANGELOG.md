@@ -1,3 +1,10 @@
+## [1.13.5](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.4...1.13.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** recent-work section joins the mw8 content column (F18) ([#35](https://github.com/jedi-knights/jedi-knights.tech/issues/35)) ([eeccc84](https://github.com/jedi-knights/jedi-knights.tech/commit/eeccc842a0cc1373f84818e2a889c0ba06569444))
+
 ## [1.13.4](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.3...1.13.4) (2026-12-25)
 
 
