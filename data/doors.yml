@@ -9,10 +9,10 @@
 doors:
   - name: Neovim
     href: /en/neovim/
-    description: A full Neovim distribution (yoda.nvim), eight plugins, and the tools we use to build them.
+    description: A Neovim distribution (yoda.nvim), eight plugins, and the tools behind them.
   - name: Sports
     href: /en/sports/
-    description: MCP servers that give Claude live sports data — ECNL and ECRL youth soccer, the NWSL, Premier League, MLS, NFL, and more.
+    description: MCP servers that bring live sports data to Claude. ECNL and ECRL youth soccer, NWSL, Premier League, MLS, NFL.
   - name: Holocron
     href: /en/holocron/
     description: A Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
