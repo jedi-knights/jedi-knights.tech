@@ -1,3 +1,10 @@
+## [1.8.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.7.0...1.8.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** kill stock hero cascade + single page title (closes F4 H1) ([#21](https://github.com/jedi-knights/jedi-knights.tech/issues/21)) ([d6e0c15](https://github.com/jedi-knights/jedi-knights.tech/commit/d6e0c151e9bd80315578a9356087b606ffc4dc04)), closes [#19](https://github.com/jedi-knights/jedi-knights.tech/issues/19) [#8](https://github.com/jedi-knights/jedi-knights.tech/issues/8)
+
 ## [1.7.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.6.0...1.7.0) (2026-12-25)
 
 
