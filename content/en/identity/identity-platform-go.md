@@ -1,5 +1,5 @@
 ---
-title: "identity-platform-go — a reference OAuth 2.0 / OIDC platform in Go"
+title: "identity-platform-go"
 description: "Eight small services you can run on a laptop and read in an afternoon each — PKCE, JWKS, introspection, revocation, and refresh-token rotation, all present and explained in ADRs."
 date: 2026-12-25
 tags: ["identity", "oauth", "oidc", "go", "hexagonal"]
