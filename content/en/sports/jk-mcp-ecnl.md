@@ -15,7 +15,7 @@ Once connected, you can ask Claude natural-language questions ("What's the sched
 
 Parents, players, coaches, and club staff who want to pull up live ECNL/ECRL information through Claude without wrestling with a spreadsheet or a league website. No subscription, no API key, no programming required.
 
-This is also the server most directly tied to the collective's founding mission — making youth-sports information easier for families to work with.
+This is the server that got the Sports section started — making youth-sports information easier for families to work with was the first problem we tried to solve, and it set the shape every sibling server has followed since.
 
 ## What you can ask
 

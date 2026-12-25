@@ -1,16 +1,16 @@
 ---
 title: "The Jedi-Knights Collective"
 
-description: "A collective at the intersection of technology, youth sports, and open-source tooling. Plugins, platforms, writing — all free, all open."
+description: "An open-source tech collective. Developer tools, platforms, plugins, writing — all free, all open."
 theme_version: '2.8.2'
 ---
 
-Welcome. We're a tech collective that started with frustrations in youth sports and grew into an open-source hub. Everything we publish is free and lives on [GitHub](https://github.com/jedi-knights).
+Welcome. We're an open-source tech collective. Developer tools, platforms, plugins, writing — all free, all on [GitHub](https://github.com/jedi-knights).
 
 A few places to start, depending on why you're here:
 
 - **[Neovim](/neovim/)** — a full Neovim distribution ([yoda.nvim](/neovim/yoda-nvim/)), ten plugins, and the tools we use to build and test them ([plug-audit](/neovim/plug-audit/), [plug-scaffold](/neovim/plug-scaffold/), [neospec](/neovim/neospec/)).
-- **[Sports](/sports/)** — MCP servers that give Claude live sports data: ECNL and ECRL youth soccer, the NWSL, Premier League, MLS, NFL, and more.
+- **[Sports](/sports/)** — MCP servers that give Claude live sports data: NWSL, Premier League, MLS, NFL, USL Super League, WSL, plus ECNL and ECRL youth soccer. The NCAA stack (college-sports-api, cutline, cutline-go-sdk) sits alongside.
 - **[Holocron](/holocron/)** — a Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
 - **[Identity](/identity/)** — [identity-platform-go](/identity/identity-platform-go/), a reference OAuth 2.0 / OIDC platform in Go (eight small services), plus [jk-metering](/identity/jk-metering/), the Lago billing shim that pairs with it.
 - **[Tools](/tools/)** — static analyzers ([kyber](/tools/kyber/), [nasm-lint](/tools/nasm-lint/), [vcl-toolkit](/tools/vcl-toolkit/)), services ([api-gateway](/tools/api-gateway/), [astromech](/tools/astromech/)), protocol auditing ([wireaudit](/tools/wireaudit/)), test analytics ([test-insights](/tools/test-insights/), [allure-rs](/tools/allure-rs/)), and scaffolding ([scaffit](/tools/scaffit/), [repometa](/tools/repometa/) + [repo](/tools/repo/)).
@@ -20,4 +20,4 @@ A few places to start, depending on why you're here:
 - **[Aurora](/aurora/)** — a unified personal-productivity app. One place for thinking, journaling, and planning; three modes, one underlying store, local-first.
 - **[Articles](/post/)** — short pieces and a book-in-progress; the first chapters are up.
 
-If you're here for the mission — tech applied to youth-sports problems — the [About page](/about/) tells that story.
+If you want the origin story — how youth-sports frustrations turned into an open-source hub across many domains — the [About page](/about/) tells that.
