@@ -1,3 +1,10 @@
+## [1.10.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.0...1.10.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** give the Neovim home-feed card a summary (F9) ([#25](https://github.com/jedi-knights/jedi-knights.tech/issues/25)) ([d3f62d3](https://github.com/jedi-knights/jedi-knights.tech/commit/d3f62d38f0c8df09346419a68b3f1e588ce33586))
+
 ## [1.10.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.9.0...1.10.0) (2026-12-25)
 
 
