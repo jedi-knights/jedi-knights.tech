@@ -1,5 +1,5 @@
 ---
-title: "plug-audit — a code reviewer for your Neovim plugin"
+title: "plug-audit"
 description: "A static analyzer that checks a Neovim plugin repo against the quiet conventions every long-lived plugin ends up following."
 date: 2026-12-16
 tags: ["neovim", "tooling", "linter"]

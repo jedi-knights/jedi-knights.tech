@@ -1,5 +1,5 @@
 ---
-title: "holocron-dotnet — .NET SDK for Holocron"
+title: "holocron-dotnet"
 description: "A .NET 8 and .NET 9 client for the Holocron message broker, published to NuGet, with zero third-party runtime dependencies."
 date: 2026-12-16
 tags: ["holocron", "dotnet", "sdk"]

@@ -1,5 +1,5 @@
 ---
-title: "wsoccer-stats — desktop viewer for NCAA women's soccer stats"
+title: "wsoccer-stats"
 description: "A Tauri + React desktop app for NCAA Division I women's soccer standings, on-demand RPI rankings, and per-team drill-down. Fresh scaffold today; being folded into the cutline platform."
 date: 2026-12-25
 tags: ["ncaa", "sports", "soccer", "desktop", "tauri", "wip"]

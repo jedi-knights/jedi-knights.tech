@@ -1,5 +1,5 @@
 ---
-title: "jk-mcp-mls — live Major League Soccer data for Claude"
+title: "jk-mcp-mls"
 description: "An MCP server that gives Claude live MLS data: scores, standings, rosters, schedules, and schedule-strength analytics across Eastern and Western Conferences."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "mls"]

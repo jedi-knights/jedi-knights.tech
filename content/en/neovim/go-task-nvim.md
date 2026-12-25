@@ -1,5 +1,5 @@
 ---
-title: "go-task.nvim — run Taskfile tasks from Neovim"
+title: "go-task-nvim"
 description: "A focused plugin for running Task (a modern Make replacement) from a searchable menu inside Neovim."
 date: 2026-08-16
 tags: ["neovim", "plugin", "go", "task-runner"]

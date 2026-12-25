@@ -1,5 +1,5 @@
 ---
-title: "cutline — the Go monorepo behind The Cutline"
+title: "cutline"
 description: "Four services plus a scheduled worker that make up the Cutline sports-data platform — the consolidation target for college-sports-api, athletics-ingest-platform, and wsoccer-stats."
 date: 2026-12-25
 tags: ["ncaa", "sports", "go", "platform", "monorepo"]

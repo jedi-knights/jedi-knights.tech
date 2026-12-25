@@ -1,5 +1,5 @@
 ---
-title: "asmview.nvim — see what your function compiles to, in your editor"
+title: "asmview-nvim"
 description: "Compile the function at your cursor to assembly side-by-side with your source, with the asm lines for the current source line highlighted as you navigate. C, C++, Rust, Go."
 date: 2026-12-25
 tags: ["neovim", "plugin", "assembly", "c", "cpp", "rust", "go"]

@@ -1,5 +1,5 @@
 ---
-title: "scaffit — scaffold Go projects consistently"
+title: "scaffit"
 description: "A Go utility that creates a new Go project with a hexagonal layout, CI workflows, lint config, and release automation wired up from day one."
 date: 2026-12-25
 tags: ["go", "scaffolding", "cli", "template"]

@@ -1,5 +1,5 @@
 ---
-title: "api-gateway — configurable Go reverse-proxy gateway"
+title: "api-gateway"
 description: "Rate limiting, circuit breaking, MCP routing, and pluggable middleware — sized to sit in front of a small constellation of services without turning the ops story into a research project."
 date: 2026-12-25
 tags: ["go", "gateway", "reverse-proxy", "middleware"]

@@ -1,5 +1,5 @@
 ---
-title: "plug-scaffold — start a new Neovim plugin with one command"
+title: "plug-scaffold"
 description: "A project generator that emits a fresh Neovim plugin skeleton — ready to build, test, and release on the first commit."
 date: 2026-12-16
 tags: ["neovim", "tooling", "scaffold"]

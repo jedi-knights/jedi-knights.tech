@@ -1,5 +1,5 @@
 ---
-title: "repometa — scan a repo, report its components"
+title: "repometa"
 description: "A bounded Go library that scans a source repository and reports its components (buildable units) and monorepo workspace layout. Shared dependency for downstream tools."
 date: 2026-12-25
 tags: ["go", "library", "repo-analysis", "monorepo"]

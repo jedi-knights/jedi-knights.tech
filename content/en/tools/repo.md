@@ -1,5 +1,5 @@
 ---
-title: "repo — demo CLI over the repometa library"
+title: "repo"
 description: "Hexagonal Go with cobra + viper. The reference consumer of the repometa library — pointed at any repo, prints its components, workspaces, and monorepo layout."
 date: 2026-12-25
 tags: ["go", "cli", "cobra", "viper", "monorepo"]

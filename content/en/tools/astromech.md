@@ -1,5 +1,5 @@
 ---
-title: "astromech — Linux-cron-compatible job scheduler for Go"
+title: "astromech"
 description: "A library plus a daemon. OpenTelemetry out of the box, YAML config, per-job overlap policy. Cron, with real observability."
 date: 2026-12-25
 tags: ["go", "scheduler", "cron", "observability", "yaml"]

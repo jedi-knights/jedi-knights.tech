@@ -1,5 +1,5 @@
 ---
-title: "jk-mcp-nwsl — live NWSL data for Claude"
+title: "jk-mcp-nwsl"
 description: "An MCP server that gives Claude live NWSL data: scores, standings, rosters, player and team stats, historical seasons, and awards."
 date: 2026-12-16
 tags: ["mcp", "sports", "soccer", "nwsl"]

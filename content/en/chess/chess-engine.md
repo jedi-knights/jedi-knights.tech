@@ -1,5 +1,5 @@
 ---
-title: "chess-engine — a C++ chess engine with bitboards + UCI"
+title: "chess-engine"
 description: "Classical chess engine in C++. Bitboard move generation, alpha-beta search, UCI protocol — slot it into any UCI-aware front-end."
 date: 2026-12-25
 tags: ["chess", "cpp", "engine", "uci", "bitboard"]
