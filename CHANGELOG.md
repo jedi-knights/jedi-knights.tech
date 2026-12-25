@@ -1,3 +1,15 @@
+## [1.7.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.6.0...1.7.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** above-the-fold rewrite — hero copy + Terracotta CTA + intent-named sections (closes impeccable F1 F2 F5) ([#19](https://github.com/jedi-knights/jedi-knights.tech/issues/19)) ([bdef0db](https://github.com/jedi-knights/jedi-knights.tech/commit/bdef0dba5c19106bfd3aa515803a4783f3fce4df)), closes [#2](https://github.com/jedi-knights/jedi-knights.tech/issues/2) [#6](https://github.com/jedi-knights/jedi-knights.tech/issues/6) [#8](https://github.com/jedi-knights/jedi-knights.tech/issues/8)
+
+
+### Bug Fixes
+
+* **apex:** rename hugo-template "All {Site.Title}" footer link to "See all" ([#20](https://github.com/jedi-knights/jedi-knights.tech/issues/20)) ([da75580](https://github.com/jedi-knights/jedi-knights.tech/commit/da75580992875742b2a3aa34e9832a15fb238f07)), closes [#19](https://github.com/jedi-knights/jedi-knights.tech/issues/19) [#19](https://github.com/jedi-knights/jedi-knights.tech/issues/19)
+
 ## [1.6.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.5.0...1.6.0) (2026-12-24)
 
 
