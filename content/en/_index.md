@@ -17,6 +17,7 @@ A few places to start, depending on why you're here:
 - **[Chess](/chess/)** — a C++ [chess-engine](/chess/chess-engine/) with bitboard move generation and UCI support, plus [chess-board](/chess/chess-board/), a Tauri + Three.js desktop viewer.
 - **[TOON](/toon/)** — Token-Oriented Object Notation (spec v4.1): Go, Python, and Rust implementations with wire-compatible semantics across all three, plus a TOON ⇄ JSON / YAML converter CLI.
 - **[Workflows](/workflows/)** — the CI-pipeline utilities underneath the rest of the portfolio: semantic-release implementations (Go, Python × 2), commitlint, coverage-badge, publish-test-results, uv-publish, uv-python-setup.
+- **[Aurora](/aurora/)** — a unified personal-productivity app. One place for thinking, journaling, and planning; three modes, one underlying store, local-first.
 - **[Articles](/post/)** — short pieces and a book-in-progress; the first chapters are up.
 
 If you're here for the mission — tech applied to youth-sports problems — the [About page](/about/) tells that story.
