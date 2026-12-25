@@ -1,3 +1,10 @@
+## [1.13.4](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.3...1.13.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** left-anchor home masthead description (F17) ([#34](https://github.com/jedi-knights/jedi-knights.tech/issues/34)) ([334b3f9](https://github.com/jedi-knights/jedi-knights.tech/commit/334b3f94b860988fdcea59e500afbc69b389eb21))
+
 ## [1.13.3](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.2...1.13.3) (2026-12-25)
 
 
