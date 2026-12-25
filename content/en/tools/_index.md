@@ -6,7 +6,7 @@ date: 2026-12-25
 
 ## What this section is about
 
-This part of the site covers the **tools** we've built for building and running software — things you install, run from a terminal, or wire into CI. Each one came out of a real problem we hit while building something else, and ended up small enough to publish on its own. Everything here lives on [GitHub](https://github.com/jedi-knights) — most of it MIT-licensed (wireaudit and test-insights are source-visible but not yet openly licensed); individual repos list their license.
+This part of the site covers the **tools** we've built for building and running software — things you install, run from a terminal, or wire into CI. Each one came out of a real problem we hit while building something else, and ended up small enough to publish on its own. Everything here lives on [GitHub](https://github.com/jedi-knights), all MIT-licensed.
 
 If you're looking for frameworks or libraries meant to live inside another program, the Neovim section covers the editor side, the Sports section covers the sports-data SDKs, and the Identity section covers the auth platform. Everything in here is a **tool**: it runs on its own.
 

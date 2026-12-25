@@ -6,7 +6,7 @@ date: 2026-12-25
 
 ## What this section is about
 
-This part of the site covers our implementations of **TOON** — Token-Oriented Object Notation — across three languages, plus a CLI that converts between TOON and the two formats it's most often compared against (JSON and YAML). Everything here lives on [github.com/jedi-knights](https://github.com/jedi-knights) — most of it MIT-licensed; individual repos list their license.
+This part of the site covers our implementations of **TOON** — Token-Oriented Object Notation — across three languages, plus a CLI that converts between TOON and the two formats it's most often compared against (JSON and YAML). Everything here lives on [github.com/jedi-knights](https://github.com/jedi-knights), all MIT-licensed.
 
 The point of the library family is **wire compatibility across languages**. A TOON document produced by `go-toon` parses identically with `python-toon` and `rust-toon`. The bytes are the same; the semantics match. If you need a document that a Go service writes and a Python worker consumes, this family is the serialization layer that doesn't drift.
 

@@ -6,7 +6,7 @@ date: 2026-12-25
 
 ## What this section is about
 
-This part of the site covers the chess work: a **chess engine** written in C++ that speaks the UCI protocol other front-ends use, and a **desktop viewer app** that reads games and steps through them with a 3D board. Everything here lives on [GitHub](https://github.com/jedi-knights) — most of it MIT-licensed; individual repos list their license.
+This part of the site covers the chess work: a **chess engine** written in C++ that speaks the UCI protocol other front-ends use, and a **desktop viewer app** that reads games and steps through them with a 3D board. Everything here lives on [GitHub](https://github.com/jedi-knights), all MIT-licensed.
 
 Two small projects, written together so each exercises the other.
 
