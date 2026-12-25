@@ -1,12 +1,23 @@
 {{ define "main" }}
-  {{/* Hero intro — stays in measure-wide (34em) per the Measure-Wide
-       Rule in DESIGN.md. _index.md's .Content is the single welcome
-       paragraph plus the closing mission line. The four destinations
-       below are navigation, not long-form reading, and live in
-       data/doors.yml so they can render at mw8 width without
-       violating the reading-measure floor. */}}
-  <article class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
-    {{ .Content }}
+  {{/* Hero intro — article now spans mw8 (same container width as
+       the doors section below) with a measure-wide wrapper around
+       .Content so the paragraph still reads at 34em per the
+       Measure-Wide Rule but the paragraph's left edge lines up with
+       the doors' left edge. Horizontal padding (`ph3 ph4-ns`)
+       matches the doors wrapper exactly so the content column is
+       flush top-to-bottom.
+
+       Pre-F16 (2026-12-25) the Ananke default was `tc-l center
+       measure-wide`: center-aligned multi-line body copy in a
+       centered 34em ribbon. Reading was slower (ragged left edge)
+       and the intro visually disconnected from the left-aligned
+       doors grid below. Dropping `tc-l`, swapping `measure-wide` →
+       `mw8` on the article, and moving the measure-wide cap to an
+       inner wrapper fixes both. Closes impeccable F16. */}}
+  <article class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
+    <div class="measure-wide">
+      {{ .Content }}
+    </div>
   </article>
 
   {{/* Clubhouse doors — four destinations, same mw8 container the
