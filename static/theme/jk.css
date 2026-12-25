@@ -306,3 +306,98 @@ header nav a[aria-current="page"],
   line-height: var(--jk-line-tight);
   letter-spacing: 0.02em;
 }
+
+/* ================================================================
+ * Clubhouse doors — the landing-page hero grid that carries the four
+ * destinations (data/doors.yml). Closes impeccable F13 (2026-12-25):
+ * on 1440px viewports the pre-fix hero sat in a 34em measure-wide
+ * column with ~900px of empty horizontal band on either side. The
+ * doors grid matches the Recent-work section's mw8 width below so
+ * the whole page reads as one vertical column, not a thin ribbon
+ * beside empty gutters.
+ *
+ * Rules honored:
+ *   - Measure-Wide: the intro paragraph above stays in its 34em
+ *     reading column; only the navigation surface widens.
+ *   - One Accent: no terracotta fill on the doors; the hover-shift
+ *     on the title link alone surfaces the accent (via the existing
+ *     a:hover color rule above). Terracotta remains reserved for
+ *     the masthead Join CTA.
+ *   - Flat-At-Rest: no resting shadows; depth is the translateY(-2px)
+ *     tactile-hover response.
+ *   - Rectangle-Default: no border-radius; separated by hairline
+ *     bottom borders like the signature post cards.
+ *   - Two-Face Headline: door titles use Athelas (editorial voice),
+ *     body copy uses Avenir (structural voice).
+ * ================================================================ */
+
+.jk-doors {
+  display: grid;
+  grid-template-columns: 1fr; /* mobile stack */
+  gap: 0;
+}
+
+.jk-door {
+  display: block;
+  padding: var(--jk-space-lg) 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  color: var(--jk-color-dark-gray);
+  text-decoration: none;
+  transition: transform var(--jk-transition-fast);
+}
+
+.jk-door:hover,
+.jk-door:focus {
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Title: Athelas serif in dark-gray at rest; the a:hover rule above
+ * already shifts the color to Honeyed Terracotta on hover-with-the-
+ * accent-rules intact (link is the whole card). */
+.jk-door__title {
+  font-family: var(--jk-font-serif);
+  font-size: 1.75rem;
+  color: inherit;
+}
+
+.jk-door__body {
+  font-family: var(--jk-font-sans);
+  font-size: var(--jk-size-body);
+  color: var(--jk-color-dark-gray);
+  /* Each card body sits inside its grid cell; the measure-wide floor
+   * from the global article rule does not apply here, but we still
+   * cap long lines so a stretched single-column layout on tablet
+   * does not produce a 90ch measure. */
+  max-width: 34em;
+}
+
+/* At tablet width (-ns / 30em+), split into a 2x2 grid; the gap
+ * aligns with the lg spacing token so vertical and horizontal rhythm
+ * match. The bottom border on each card doubles as the separator
+ * row — no extra divider needed. */
+@media screen and (min-width: 30em) {
+  .jk-doors {
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--jk-space-xl);
+  }
+}
+
+/* On wide viewports (-l / 60em+), the four destinations read as one
+ * horizontal row. Keeps the eye moving left-to-right once, then down
+ * into the Recent-work section — matches the information architecture
+ * the markdown copy described ("A few places to start"). */
+@media screen and (min-width: 60em) {
+  .jk-doors {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: var(--jk-space-lg);
+  }
+  /* At four-across, the card bodies become narrow columns themselves;
+   * the earlier 34em cap is a ceiling that never bites here. Reset
+   * the title scale so four Athelas titles in a row read as a row,
+   * not four competing headlines. */
+  .jk-door__title {
+    font-size: 1.5rem;
+  }
+}
+
