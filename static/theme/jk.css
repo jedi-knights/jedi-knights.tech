@@ -172,6 +172,36 @@ article li,
   color: var(--jk-color-dark-gray);
 }
 
+/* Reading-Gray, Tachyons-utility extension: Ananke's layouts paint
+ * content-area anchors and titles with Tachyons' `.black` (#000)
+ * and `.near-black` (#111) utilities — the "More to explore" title
+ * list on the home, the default/post summary partials, and the
+ * terms page. DESIGN.md's Reading-Gray Rule reserves pure black
+ * for masthead and footer framing only; body-copy text should be
+ * dark-gray (#333). Overriding the utility classes themselves (at
+ * selector specificity high enough to beat Tachyons' flat `.black
+ * { color: #000 }` rule) applies the fix wherever those classes
+ * land without touching nine template files.
+ *
+ * `.link.black` chaining lifts specificity from (0,1,0) to (0,2,0),
+ * beating Tachyons' `.black`. `.near-black` on headings gets the
+ * same treatment via element.class chaining. The jk.css a:hover
+ * rule above still shifts non-white/light-silver/moon-gray anchors
+ * to Honeyed Terracotta on hover, so these rest-state adjustments
+ * do not affect the hover response. Closes impeccable F21
+ * (2026-12-25). */
+a.link.black {
+  color: var(--jk-color-dark-gray);
+}
+h1.near-black,
+h2.near-black,
+h3.near-black,
+h4.near-black,
+h5.near-black,
+h6.near-black {
+  color: var(--jk-color-dark-gray);
+}
+
 /* Thin-Weight Hero: masthead site title stays thin. Ananke's
  * .fw2 class on the h1 already does this; preserved here with a
  * selector for future layout changes that might drop fw2. */
