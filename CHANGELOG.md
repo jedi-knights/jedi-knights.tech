@@ -1,3 +1,10 @@
+## [1.13.3](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.2...1.13.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** left-align and left-anchor home intro column (F16) ([#33](https://github.com/jedi-knights/jedi-knights.tech/issues/33)) ([e5a78fd](https://github.com/jedi-knights/jedi-knights.tech/commit/e5a78fdd68d91909291852240710b9e971a3771e))
+
 ## [1.13.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.1...1.13.2) (2026-12-25)
 
 
