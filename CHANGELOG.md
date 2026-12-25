@@ -1,3 +1,10 @@
+## [1.13.9](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.8...1.13.9) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** add home h1 + skip-link, demote masthead description to p (harden) ([#39](https://github.com/jedi-knights/jedi-knights.tech/issues/39)) ([6d131b9](https://github.com/jedi-knights/jedi-knights.tech/commit/6d131b98171e4e8f322c242dadc3dd1b8085622a))
+
 ## [1.13.8](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.7...1.13.8) (2026-12-25)
 
 
