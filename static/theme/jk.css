@@ -117,6 +117,24 @@ a:not([class*="white"]):not([class*="light-silver"]):not([class*="moon-gray"]):f
   transition: color var(--jk-transition-fast);
 }
 
+/* Content-area link rest color: markdown-generated naked anchors
+ * inside any <article> wrapper (hero intro, single-page content,
+ * single-post content, summary bodies) carry Terracotta Deep at
+ * rest — the One Accent rule puts the accent on link color inside
+ * contained content regions. Styled card/link/button anchors are
+ * excluded by the :not([class]) guard: every card title, read-more
+ * pill, ghost button, and jk-door uses an explicit class, so this
+ * rule only touches anchors Hugo's markdown renderer produces.
+ *
+ * Contrast: #a2512a on #f4f4f4 passes WCAG AA small-text 4.5:1
+ * (same shade the primary button fill uses — DESIGN.md Colors).
+ * Pre-fix (impeccable F14, 2026-12-25), these anchors inherited
+ * Ananke's browser-default blue (#357edd) because no rest-state
+ * rule existed — only the hover rule above. Closes F14. */
+article a:not([class]) {
+  color: var(--jk-color-primary-deep);
+}
+
 /* Tactile Hover: buttons (both primary and ghost) lift on hover.
  * Cards (bb b--black-10 hairline + inner image/link) are handled by
  * Ananke's .grow class on the inner element — left alone here. */
