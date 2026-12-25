@@ -1,3 +1,10 @@
+## [1.13.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.1...1.13.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** trim home masthead bottom padding (F15) ([#32](https://github.com/jedi-knights/jedi-knights.tech/issues/32)) ([ca29141](https://github.com/jedi-knights/jedi-knights.tech/commit/ca29141199e36ac89510651c1c0991760699be81))
+
 ## [1.13.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.0...1.13.1) (2026-12-25)
 
 
