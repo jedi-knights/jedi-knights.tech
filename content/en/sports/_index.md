@@ -3,7 +3,6 @@ title: "Sports"
 description: "A plain-English tour of the sports-data MCP servers we've built — connect Claude to live scores, standings, schedules, and analytics."
 date: 2026-12-16
 featured_image: "/images/gohugo-default-sample-hero-image.jpg"
-menu: main
 ---
 
 ## What this section is about
