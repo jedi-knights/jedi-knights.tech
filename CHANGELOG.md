@@ -1,3 +1,10 @@
+## [1.20.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.19.0...1.20.0) (2026-12-25)
+
+
+### Features
+
+* **content:** add astromech + wireaudit stubs (tier 3c) ([#52](https://github.com/jedi-knights/jedi-knights.tech/issues/52)) ([8fc9b6e](https://github.com/jedi-knights/jedi-knights.tech/commit/8fc9b6eedd5d817a58adc9be5abaf584f5d1eacb))
+
 ## [1.19.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.18.0...1.19.0) (2026-12-25)
 
 
