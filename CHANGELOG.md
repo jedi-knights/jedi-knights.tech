@@ -1,3 +1,10 @@
+## [1.13.6](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.5...1.13.6) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** see-all link uses ghost-pill vocabulary (F19) ([#36](https://github.com/jedi-knights/jedi-knights.tech/issues/36)) ([90c1303](https://github.com/jedi-knights/jedi-knights.tech/commit/90c13031d289c0e703d4156894b1dfc79437b4fc))
+
 ## [1.13.5](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.4...1.13.5) (2026-12-25)
 
 
