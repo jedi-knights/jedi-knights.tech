@@ -15,6 +15,10 @@ tags: ["ncaa", "sports", "soccer", "desktop", "tauri", "wip"]
 
 The surrounding effort is also consolidating — the roster, result, schedule, and RPI pipelines are being built into [**cutline**](cutline/)'s services + ingest worker. When that lands, wsoccer-stats either becomes a thin Tauri shell over the cutline gateway or is retired in favor of a web surface on top of the same data.
 
+## Licensing
+
+**Commercial, source-available, not open-sourced** — part of The Cutline platform. The repo is public to read but not licensed for reuse; if you want the data behind what wsoccer-stats will eventually display, consume it through [`cutline-go-sdk`](cutline-go-sdk/) against the live [thecutline.app](https://thecutline.app) service.
+
 ## Stack
 
 - **Tauri v2** (Rust backend, WebView frontend)
