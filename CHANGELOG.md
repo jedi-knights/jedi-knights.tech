@@ -1,3 +1,10 @@
+## [1.11.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.2...1.11.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** unify every page under the black-band header (F7) ([#27](https://github.com/jedi-knights/jedi-knights.tech/issues/27)) ([cc29587](https://github.com/jedi-knights/jedi-knights.tech/commit/cc29587261bc6a9b252b15693bb3522457f1dd75)), closes [#4](https://github.com/jedi-knights/jedi-knights.tech/issues/4)
+
 ## [1.10.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.1...1.10.2) (2026-12-25)
 
 
