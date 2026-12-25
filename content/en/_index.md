@@ -13,6 +13,7 @@ A few places to start, depending on why you're here:
 - **[Sports](/sports/)** — MCP servers that give Claude live sports data: ECNL and ECRL youth soccer, the NWSL, Premier League, MLS, NFL, and more.
 - **[Holocron](/holocron/)** — a Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
 - **[Identity](/identity/)** — [identity-platform-go](/identity/identity-platform-go/), a reference OAuth 2.0 / OIDC platform in Go (eight small services), plus [jk-metering](/identity/jk-metering/), the Lago billing shim that pairs with it.
+- **[Tools](/tools/)** — static analyzers ([kyber](/tools/kyber/), [nasm-lint](/tools/nasm-lint/), [vcl-toolkit](/tools/vcl-toolkit/)), services ([api-gateway](/tools/api-gateway/), [astromech](/tools/astromech/)), protocol auditing ([wireaudit](/tools/wireaudit/)), test analytics ([test-insights](/tools/test-insights/), [allure-rs](/tools/allure-rs/)), and scaffolding ([scaffit](/tools/scaffit/), [repometa](/tools/repometa/) + [repo](/tools/repo/)).
 - **[Articles](/post/)** — short pieces and a book-in-progress; the first chapters are up.
 
 If you're here for the mission — tech applied to youth-sports problems — the [About page](/about/) tells that story.
