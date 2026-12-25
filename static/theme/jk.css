@@ -137,9 +137,16 @@ article .lh-copy {
   max-width: 34em;
 }
 
-/* Reading Gray: body copy is dark-gray, not black. Scoped to
- * article content — nav bars and other explicit-white contexts
- * keep their own color story. */
+/* Reading Gray: body copy is dark-gray, not black. Applied at the
+ * body root so every un-overridden descendant inherits it, including
+ * content outside `<article>` (home hero description, footer copy,
+ * lists outside article wrappers). Nav bars and the black masthead
+ * carry their own explicit color rules (white-90, white-70, white)
+ * which win by specificity, so this rule does not bleed into
+ * white-text contexts. Closes impeccable F12 (2026-12-25). */
+body {
+  color: var(--jk-color-dark-gray);
+}
 article,
 article p,
 article li,
