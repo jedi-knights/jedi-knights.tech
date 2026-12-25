@@ -1,11 +1,11 @@
 ---
 title: "The Jedi-Knights Collective"
 
-description: "A tech collective that builds in the open. Developer tools, platforms, plugins, writing — all free, all on GitHub."
+description: "A tech collective that builds in the open. Developer tools, platforms, plugins, writing — all MIT-licensed, all on GitHub."
 theme_version: '2.8.2'
 ---
 
-Welcome. We're a tech collective that builds in the open. Developer tools, platforms, plugins, writing — all free, all on [GitHub](https://github.com/jedi-knights). Most of the work is MIT-licensed; individual repos list their license.
+Welcome. We're a tech collective that builds in the open. Developer tools, platforms, plugins, writing — all MIT-licensed, all on [GitHub](https://github.com/jedi-knights). Hosted services built on top of the code (the Cutline API behind `cutline-go-sdk`, for example) may have their own pricing; the code stays open.
 
 A few places to start, depending on why you're here:
 

@@ -6,7 +6,7 @@ date: 2026-12-25
 
 ## What this section is about
 
-This part of the site covers **identity-platform-go** — a reference OAuth 2.0 and OpenID Connect platform we've built in Go — and **jk-metering**, the billing shim that converts the platform's audit events into Lago usage events. Everything here lives on [GitHub](https://github.com/jedi-knights) — most of it MIT-licensed; individual repos list their license.
+This part of the site covers **identity-platform-go** — a reference OAuth 2.0 and OpenID Connect platform we've built in Go — and **jk-metering**, the billing shim that converts the platform's audit events into Lago usage events. Everything here lives on [GitHub](https://github.com/jedi-knights), all MIT-licensed.
 
 The platform exists because most OAuth tutorials ship one grant type and stop; most production implementations are too large to read end-to-end. This one sits in between: small enough to read on a laptop in an afternoon, complete enough that the hard parts — PKCE, key rotation, token introspection and revocation, refresh-token rotation with replay detection, RBAC — are all present with Architecture Decision Records that explain each choice.
 

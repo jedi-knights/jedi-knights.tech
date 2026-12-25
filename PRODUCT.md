@@ -10,16 +10,16 @@ web
 
 Two co-primary audiences the site must serve without hiding either from the other:
 
-- **Developers** who arrive via any of the public projects — the Neovim ecosystem, the Holocron message broker, the identity-platform-go reference, the Tools cluster (static analyzers, HTTP services, protocol audit, CI analytics), Chess, TOON, Workflows — and want to explore the work, read the writing, or learn from it. Most projects are MIT-licensed; a handful (Workflows CI utilities, Aurora, a few others) are source-visible but not yet openly licensed.
+- **Developers** who arrive via any of the public projects — the Neovim ecosystem, the Holocron message broker, the identity-platform-go reference, the Tools cluster (static analyzers, HTTP services, protocol audit, CI analytics), Chess, TOON, Workflows — and want to explore the work, read the writing, or learn from it. Every project surfaced on the site is MIT-licensed; hosted services built on top of the code (The Cutline API behind `cutline-go-sdk`, for example) may have their own pricing.
 - **Tech + youth-sports collaborators** — community members, contributors, and parents who come for the sports-data work the collective publishes (ECNL / ECRL soccer MCP, NCAA stack) and the broader mission.
 
 ## Product Purpose
 
-jedi-knights.tech is the home of the Jedi-Knights Collective: a community hub that actively recruits contributors around tools and writing built in the open across software — developer tools, platforms, plugins, sports-data servers, writing. Most shipped work is openly licensed (MIT); a growing minority is source-visible-but-not-yet-licensed. Success is visitors who leave as contributors, collaborators, or users of the published work — not just as readers.
+jedi-knights.tech is the home of the Jedi-Knights Collective: a community hub that actively recruits contributors around tools and writing built in the open across software — developer tools, platforms, plugins, sports-data servers, writing. Every shipped project is MIT-licensed; hosted services built on top of the code may have their own pricing (The Cutline API is the current example). Success is visitors who leave as contributors, collaborators, or users of the published work — not just as readers.
 
 ## Positioning
 
-A tech collective founded from frustrations with the youth-sports experience that has grown into a build-in-the-open hub across many domains. The mix of (a) real shipped work across eight content sections — Neovim, Sports, Holocron, Identity, Tools, Chess, TOON, Workflows — most of it MIT-licensed, and (b) a youth-sports origin story preserved in context, and (c) a book-in-progress and ongoing blog, is what a neighboring product could not truthfully copy. Youth sports is **origin and one anchor**, not the current center of gravity. The licensing mix means "open-source" is the dominant practice, not a universal claim; individual repos list their license.
+A tech collective founded from frustrations with the youth-sports experience that has grown into a build-in-the-open hub across many domains. The mix of (a) real shipped work across eight content sections — Neovim, Sports, Holocron, Identity, Tools, Chess, TOON, Workflows — every repo MIT-licensed, and (b) a youth-sports origin story preserved in context, and (c) a book-in-progress and ongoing blog, is what a neighboring product could not truthfully copy. Youth sports is **origin and one anchor**, not the current center of gravity. Open-source by license (MIT across the board); hosted services built on top of the code have their own terms.
 
 ## Operating Context
 
