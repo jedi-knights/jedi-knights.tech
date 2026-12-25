@@ -1,3 +1,10 @@
+## [1.24.4](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.3...1.24.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **content:** title the work landing 'Work', not a duplicate of the site title ([#69](https://github.com/jedi-knights/jedi-knights.tech/issues/69)) ([32211a3](https://github.com/jedi-knights/jedi-knights.tech/commit/32211a319ac5d96812af0068c00623732eb56663))
+
 ## [1.24.3](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.2...1.24.3) (2026-12-25)
 
 
