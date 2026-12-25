@@ -46,11 +46,28 @@ The NCAA coverage sits outside the MCP line because NCAA.com has no public API; 
 
 - [**college-sports-api**](college-sports-api/) — a Go HTTP API that scrapes NCAA.com and exposes scoreboards, per-team season schedules, standings, and RPI behind a Redis cache. Live at `jk-college-sports-api.fly.dev`. Being consolidated into cutline.
 - [**cutline-go-sdk**](cutline-go-sdk/) — the Go client for [The Cutline](https://thecutline.app). Standings, scoreboards, conferences, player career journeys, conference tournament brackets. Instrumented for OpenTelemetry.
+- [**cutline**](cutline/) — the Go monorepo behind The Cutline. Four services + one scheduled worker. The consolidation target for college-sports-api, athletics-ingest-platform, and wsoccer-stats.
+- [**wsoccer-stats**](wsoccer-stats/) — desktop viewer for NCAA D1 women's soccer (Tauri + React). Fresh scaffold today; being folded into the cutline platform.
+
+### The underlying SDK family
+
+Hexagonal-Python SDKs that back the MCP servers above and are reusable outside the MCP context. These are library repos — most visitors won't need them directly, but they're the seams if you want to build your own tool over the same data sources:
+
+- [`jk-soccer-core`](https://github.com/jedi-knights/jk-soccer-core) — the base soccer module every sibling SDK depends on.
+- [`jk-soccer-ecnl`](https://github.com/jedi-knights/jk-soccer-ecnl) — ECNL and ECRL youth soccer.
+- [`jk-soccer-nwsl`](https://github.com/jedi-knights/jk-soccer-nwsl) — NWSL.
+- [`jk-soccer-mls`](https://github.com/jedi-knights/jk-soccer-mls) — MLS.
+- [`jk-soccer-usl`](https://github.com/jedi-knights/jk-soccer-usl) — USL leagues.
+- [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa) — NCAA.
+- [`jk-soccer-wpsl`](https://github.com/jedi-knights/jk-soccer-wpsl) — WPSL (summer semi-pro).
+- [`jk-soccer-ga`](https://github.com/jedi-knights/jk-soccer-ga) — Girls Academy (youth, parallel to ECNL).
+- [`jk-soccer-soccerwire`](https://github.com/jedi-knights/jk-soccer-soccerwire) + [`jk-soccer-topdrawer`](https://github.com/jedi-knights/jk-soccer-topdrawer) — the two recruiting-news adapters.
+- [`rpi`](https://github.com/jedi-knights/rpi) — the shared Go module for RPI computation.
 
 ## Where this is going
 
-NCAA coverage is actively consolidating into a monorepo platform called [**cutline**](https://github.com/jedi-knights/cutline) — four services plus one scheduled worker that will subsume college-sports-api, `athletics-ingest-platform`, and `wsoccer-stats` with one shared Postgres and Redis. The public API surface stays shaped the same, and `cutline-go-sdk` is the forward-compatible Go client.
+NCAA coverage is actively consolidating into the [**cutline**](cutline/) monorepo described above. The public API surface stays shaped the same, and [`cutline-go-sdk`](cutline-go-sdk/) is the forward-compatible Go client.
 
-An NCAA MCP server is planned on top once the catalog and standings surfaces stabilize; the underlying [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa) SDK is in place. Expect international competitions and deeper analytics to follow — all of it hexagonal-Python with one SDK layer per data source. The underlying SDKs are separate repos ([`jk-soccer-core`](https://github.com/jedi-knights/jk-soccer-core), [`jk-soccer-ecnl`](https://github.com/jedi-knights/jk-soccer-ecnl), [`jk-soccer-nwsl`](https://github.com/jedi-knights/jk-soccer-nwsl), [`jk-soccer-ncaa`](https://github.com/jedi-knights/jk-soccer-ncaa), [`jk-soccer-mls`](https://github.com/jedi-knights/jk-soccer-mls)) so the data access is reusable outside the MCP context too.
+An NCAA MCP server is planned on top once the catalog and standings surfaces stabilize; the underlying `jk-soccer-ncaa` SDK is in place. Expect international competitions and deeper analytics to follow — all of it hexagonal-Python with one SDK layer per data source so the data access is reusable outside the MCP context too.
 
 If you'd like to follow along or contribute, everything lives under [github.com/jedi-knights](https://github.com/jedi-knights).
