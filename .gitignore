@@ -9,3 +9,20 @@ node_modules
 
 # npm
 package-lock.json
+
+# local task tracker
+TODO.md
+
+# Impeccable regenerable bundles — the durable intent (SKILL.md,
+# reference/*.md, agent defs, hook config, VERSION, launcher
+# shells) is committed; these are produced by `npx impeccable
+# install` and should be regenerated locally rather than tracked.
+.github/skills/impeccable/scripts/live-browser*.js
+.github/skills/impeccable/scripts/modern-screenshot.umd.js
+.github/skills/impeccable/scripts/engine-checksums.txt
+.github/skills/impeccable/scripts/data/
+
+# Impeccable per-project working output — audit reports, critique
+# snapshots, screenshots, motion captures. All derived from the
+# live site state; keep local and regenerate as needed.
+.impeccable/
