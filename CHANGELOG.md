@@ -1,3 +1,10 @@
+## [1.12.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.11.0...1.12.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** Reading-Gray body + Legal footer link (F12 + legal follow-up) ([#28](https://github.com/jedi-knights/jedi-knights.tech/issues/28)) ([14c0295](https://github.com/jedi-knights/jedi-knights.tech/commit/14c0295d2c9c2be4dc50ed9a53f049afe11fcf48)), closes [#333](https://github.com/jedi-knights/jedi-knights.tech/issues/333)
+
 ## [1.11.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.10.2...1.11.0) (2026-12-25)
 
 
