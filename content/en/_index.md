@@ -1,5 +1,5 @@
 ---
-title: "The Jedi-Knights Collective"
+title: "Work"
 
 description: "A tech collective that builds in the open. Developer tools, platforms, plugins, writing. Most of it MIT-licensed on GitHub; some pieces are commercial."
 theme_version: '2.8.2'
