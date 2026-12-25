@@ -588,19 +588,24 @@ header nav a[aria-current="page"],
   }
 }
 
-/* On wide viewports (-l / 60em+), the four destinations read as one
- * horizontal row. Keeps the eye moving left-to-right once, then down
- * into the Recent-work section — matches the information architecture
- * the markdown copy described ("A few places to start"). */
+/* On wide viewports (-l / 60em+), the six destinations lay out as a
+ * 3x2 grid. Six cards on one row at 1440px produces ~220px-wide
+ * slivers — too narrow for the Athelas card titles and the three-line
+ * descriptions — so the second row carries the overflow. Reading
+ * order stays left-to-right, top-to-bottom. The new row-gap gives
+ * the second row breathing room without blowing out the section.
+ * Doors expanded from 4 to 6 on 2026-12-25 — Identity + Tools added
+ * to the original Neovim / Sports / Holocron / Articles set. */
 @media screen and (min-width: 60em) {
   .jk-doors {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     column-gap: var(--jk-space-lg);
+    row-gap: var(--jk-space-lg);
   }
-  /* At four-across, the card bodies become narrow columns themselves;
-   * the earlier 34em cap is a ceiling that never bites here. Reset
-   * the title scale so four Athelas titles in a row read as a row,
-   * not four competing headlines. */
+  /* At three-across the card bodies are wider than the four-across
+   * previous layout. Keep the slightly-tighter title scale so a
+   * two-row grid still reads as a secondary element, not six
+   * competing h2s. */
   .jk-door__title {
     font-size: 1.5rem;
   }
