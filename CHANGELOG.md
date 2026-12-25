@@ -1,3 +1,10 @@
+## [1.24.6](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.5...1.24.6) (2026-12-25)
+
+
+### Bug Fixes
+
+* **content:** shorten identity-platform-go title to end masthead-height outlier ([#71](https://github.com/jedi-knights/jedi-knights.tech/issues/71)) ([8f816df](https://github.com/jedi-knights/jedi-knights.tech/commit/8f816df041348e91d18bf4d54ab263c0b00ad4a5))
+
 ## [1.24.5](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.4...1.24.5) (2026-12-25)
 
 
