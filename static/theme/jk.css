@@ -173,6 +173,24 @@ article .lh-copy {
  * white-text contexts. Closes impeccable F12 (2026-12-25). */
 body {
   color: var(--jk-color-dark-gray);
+  /* Line-break tuning (progressive enhancement; browsers that do
+   * not support `text-wrap` keep default wrap):
+   * - `pretty` on body copy pulls a lone last word up beside its
+   *   sibling, preventing one-word stragglers if content changes
+   *   later. The current prose was hand-tuned in the 2026-12-25
+   *   clarify pass, but `pretty` future-proofs the page against
+   *   future content edits without requiring hand-tuned no-break
+   *   spaces. Impeccable typeset (2026-12-25). */
+  text-wrap: pretty;
+}
+
+/* `balance` on headings distributes words evenly across lines of a
+ * multi-line heading — section headers ("Recent work", "More to
+ * explore") and door titles (Athelas serif) read better when a
+ * two-line heading does not end with one word alone. Applies to
+ * every heading level so future surfaces inherit the behavior. */
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
 }
 article,
 article p,
