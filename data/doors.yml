@@ -1,11 +1,17 @@
-# Doors — the four destinations rendered as the landing-page hero grid
+# Doors — the six destinations rendered as the landing-page hero grid
 # (layouts/index.html). Single source of truth; _index.md no longer lists
 # them inline. Order here is the on-page order on all viewports.
 #
-# Shape: each door is a horizontal card at mw8 width (one row on wide
-# viewports, 2x2 at tablet, stacked on mobile). Keep the 'description'
-# sentence short enough that a 2-column grid at ~480px per card does not
-# wrap to more than three lines at the body size.
+# Shape: each door is a horizontal card at mw8 width. One column stacked
+# on mobile; 2 at tablet (-ns); 3 at wide (-l) so the six cards form a
+# clean 3x2 grid on desktop. Keep each 'description' sentence short
+# enough that a 3-column grid at ~380px per card does not wrap past
+# three lines at the body size.
+#
+# What's NOT a door: Chess, TOON, Workflows, Aurora — reachable via the
+# Work-nav landing (/en/) but not surfaced on the hero to keep the door
+# set curated. If one of those grows a lot, promote it by replacing one
+# of the current six.
 doors:
   - name: Neovim
     href: /en/neovim/
@@ -16,6 +22,12 @@ doors:
   - name: Holocron
     href: /en/holocron/
     description: A Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
+  - name: Identity
+    href: /en/identity/
+    description: A reference OAuth 2.0 / OIDC platform in Go — eight small services, plus the metering plane that pairs with it.
+  - name: Tools
+    href: /en/tools/
+    description: Static analyzers, HTTP services, protocol auditing, test analytics, and the scaffolding we start every repo with.
   - name: Articles
     href: /en/post/
     description: Short pieces and a book-in-progress; the first chapters are up.
