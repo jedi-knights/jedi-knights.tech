@@ -13,6 +13,13 @@ package-lock.json
 # local task tracker
 TODO.md
 
+# Stray C/C++ compile output. Five empty `a.out` files were
+# accidentally committed across assets/, data/, i18n/, static/,
+# and resources/_gen/assets/ (likely used to hold otherwise-empty
+# directories open); all removed and ignored going forward so
+# `gcc test.c` in the repo root never lands in git again.
+a.out
+
 # Impeccable regenerable bundles — the durable intent (SKILL.md,
 # reference/*.md, agent defs, hook config, VERSION, launcher
 # shells) is committed; these are produced by `npx impeccable
