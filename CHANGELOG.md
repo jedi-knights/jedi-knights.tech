@@ -1,3 +1,10 @@
+## [1.13.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.0...1.13.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** terracotta deep rest color for markdown links (F14) ([#31](https://github.com/jedi-knights/jedi-knights.tech/issues/31)) ([ae4cfd0](https://github.com/jedi-knights/jedi-knights.tech/commit/ae4cfd08ce431f06c0a92442a565146b6d011ec5)), closes [#357](https://github.com/jedi-knights/jedi-knights.tech/issues/357) [#a2512](https://github.com/jedi-knights/jedi-knights.tech/issues/a2512) [#a2512](https://github.com/jedi-knights/jedi-knights.tech/issues/a2512) [#f4f4f4](https://github.com/jedi-knights/jedi-knights.tech/issues/f4f4f4)
+
 ## [1.13.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.12.0...1.13.0) (2026-12-25)
 
 
