@@ -1,3 +1,10 @@
+## [1.14.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.9...1.14.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** honor prefers-reduced-motion in tactile hover (animate) ([#40](https://github.com/jedi-knights/jedi-knights.tech/issues/40)) ([5a28c70](https://github.com/jedi-knights/jedi-knights.tech/commit/5a28c70e808e031c7d9e755a03663129340a2be5))
+
 ## [1.13.9](https://github.com/jedi-knights/jedi-knights.tech/compare/1.13.8...1.13.9) (2026-12-25)
 
 
