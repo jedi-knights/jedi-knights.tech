@@ -1,3 +1,10 @@
+## [1.19.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.18.0...1.19.0) (2026-12-25)
+
+
+### Features
+
+* **content:** add ncaa data stack to sports section (tier 3b) ([#51](https://github.com/jedi-knights/jedi-knights.tech/issues/51)) ([6841ce6](https://github.com/jedi-knights/jedi-knights.tech/commit/6841ce6876f7afd46e6281f3d1a279a311d6447a))
+
 ## [1.18.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.17.0...1.18.0) (2026-12-25)
 
 
