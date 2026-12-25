@@ -361,6 +361,13 @@ header nav a[aria-current="page"],
   font-weight: var(--jk-weight-thin);
   line-height: var(--jk-line-tight);
   letter-spacing: -0.01em;
+  /* Zero UA defaults: user-agent `h1` gets `margin: 0.67em 0`, which
+   * at this clamp's 5rem desktop size becomes ~53px above the glyph —
+   * larger than the fixed bottom stack below the description and the
+   * source of the top/bottom whitespace imbalance the user flagged
+   * (2026-12-25). The masthead body handles vertical spacing via
+   * flex auto-margins in `.jk-masthead-body`. */
+  margin: 0;
 }
 
 .jk-type-headline {
@@ -394,24 +401,32 @@ header nav a[aria-current="page"],
 }
 
 /* ================================================================
- * Masthead polish (2026-12-25) — user flagged jumpy, oversized
- * mastheads. The black band's height previously varied page-to-
- * page from ~210px (short-description pages) to ~450px (long-
- * title + 3-line-description pages), with the giant `pb6-l` 8rem
- * desktop-only bottom padding making every page uncomfortably
- * tall on top of the per-page variance.
+ * Masthead polish — user flagged jumpy, oversized mastheads and,
+ * in a follow-up (2026-12-25), the top gap above the title visibly
+ * larger than the bottom gap below the description.
  *
- * `.jk-masthead` sets a `min-height` floor so short pages do not
- * collapse below taller ones — the band stays visually consistent
- * as visitors navigate. The value (240px) is tuned to fit nav row
- * + title + typical single-line description + light padding
- * without any extra air. Taller content (long titles or multi-
- * line descriptions) still grows past the floor, just not by as
- * much as before now that the outer `pb3-m pb6-l` has been cut
- * to a flat `pb3`.
+ * `.jk-masthead` is a flex column with a `min-height` floor. The
+ * body wrapper carries `margin-block: auto` so any leftover
+ * vertical space (the gap between the floor and the content height)
+ * is distributed equally above and below the title block. Pages
+ * with short titles and pages with long titles both end up with
+ * top gap == bottom gap, and the band height stops jumping around.
+ *
+ * The 240px floor is tuned to fit nav row + title + typical
+ * single-line description without extra air. Long content still
+ * grows past the floor; the auto-margins resolve to 0 in that case
+ * and only the minimum `padding-block` on the body applies — still
+ * equal top and bottom.
  * ================================================================ */
 .jk-masthead {
+  display: flex;
+  flex-direction: column;
   min-height: 240px;
+}
+
+.jk-masthead-body {
+  margin-block: auto;
+  padding-block: 1.5rem;
 }
 
 /* ================================================================

@@ -21,19 +21,19 @@
        every page now uses the same h1 markup + classes + wrapper
        so "Page Title" reads as one visual role across the site. */}}
   {{/* Masthead height polish (2026-12-25): mirrors the exact
-       change in site-header.html — `pb3` instead of `pb3-m pb6-l`,
-       `.jk-type-display` instead of `f2 f-subheadline-l`, and the
-       `.jk-masthead` min-height floor so every page has a
-       consistent, minimal black band. */}}
-  <div class="pb3 {{ .Site.Params.background_color_class | default "bg-black" }} jk-masthead">
+       change in site-header.html — the `.jk-masthead` flex column
+       with `min-height` floor plus `.jk-masthead-body` carrying
+       `margin-block: auto` balances any extra vertical space
+       equally above and below the title block. */}}
+  <div class="{{ .Site.Params.background_color_class | default "bg-black" }} jk-masthead">
     {{ partial "site-navigation.html" . }}
     {{ if not .Params.omit_header_text }}
-    <div class="tc-l pv3 ph3 ph4-ns">
+    <div class="tc-l ph3 ph4-ns jk-masthead-body">
       <h1 class="jk-type-display light-silver mb0">
         {{ .Title | default .Site.Title }}
       </h1>
       {{ with .Params.description }}
-        <p class="fw1 f5 f3-l white-80 measure-wide-l center lh-copy mt3 mb4">
+        <p class="fw1 f5 f3-l white-80 measure-wide-l center lh-copy mt3 mb0">
           {{ . }}
         </p>
       {{ end }}
