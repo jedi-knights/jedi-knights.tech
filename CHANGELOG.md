@@ -1,3 +1,10 @@
+## [1.24.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.1...1.24.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **apex:** stop wasting horizontal space on contact + work (layout) ([#67](https://github.com/jedi-knights/jedi-knights.tech/issues/67)) ([26def7a](https://github.com/jedi-knights/jedi-knights.tech/commit/26def7a251cec7ee50716ce31364cf0eac13219f))
+
 ## [1.24.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.0...1.24.1) (2026-12-25)
 
 
