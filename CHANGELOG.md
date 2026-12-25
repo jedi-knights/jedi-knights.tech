@@ -1,3 +1,10 @@
+## [1.10.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.9.0...1.10.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** active-nav indicator in masthead (F8) ([#24](https://github.com/jedi-knights/jedi-knights.tech/issues/24)) ([f959605](https://github.com/jedi-knights/jedi-knights.tech/commit/f959605e240155925b334da6c985169857d3d3b7)), closes [#c3663](https://github.com/jedi-knights/jedi-knights.tech/issues/c3663)
+
 ## [1.9.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.8.1...1.9.0) (2026-12-25)
 
 
