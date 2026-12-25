@@ -1,3 +1,10 @@
+## [1.13.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.12.0...1.13.0) (2026-12-25)
+
+
+### Features
+
+* **apex:** clubhouse-doors grid under home hero (F13) ([#30](https://github.com/jedi-knights/jedi-knights.tech/issues/30)) ([e802b29](https://github.com/jedi-knights/jedi-knights.tech/commit/e802b29751fcb41cfca52d8d11b86c11ab2d902d))
+
 ## [1.12.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.11.0...1.12.0) (2026-12-25)
 
 
