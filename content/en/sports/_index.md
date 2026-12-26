@@ -6,7 +6,7 @@ date: 2026-12-16
 
 ## What this section is about
 
-This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here lives on [GitHub](https://github.com/jedi-knights); the MCP servers, `college-sports-api`, and `cutline-go-sdk` are MIT-licensed. The Cutline platform (`cutline` monorepo, [`wsoccer-stats`](wsoccer-stats/) desktop viewer, and the hosted service at [thecutline.app](https://thecutline.app)) is commercial — source-available, not open-sourced; it has its own pricing.
+This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here lives on [GitHub](https://github.com/jedi-knights); the MCP servers, `college-sports-api`, and `cutline-go-sdk` are MIT-licensed. The Cutline platform (`cutline` monorepo, [`wsoccer-stats`](wsoccer-stats/) desktop viewer, and the hosted service at [thecutline.net](https://thecutline.net)) is commercial — source-available, not open-sourced; it has its own pricing.
 
 The work spans youth, college, and pro — one youth-soccer server ([ECNL and ECRL](jk-mcp-ecnl/)) came first because that's where the original frustration was, and the sibling servers for women's and men's pro leagues grew out of the same engineering once the shape of a sports MCP was settled. The NCAA stack ([college-sports-api](college-sports-api/), [cutline-go-sdk](cutline-go-sdk/)) sits on top of a separate scraper-and-cache layer because NCAA.com has no public API of its own.
 
@@ -45,7 +45,7 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 The NCAA coverage sits outside the MCP line because NCAA.com has no public API; we built the data layer ourselves.
 
 - [**college-sports-api**](college-sports-api/) — a Go HTTP API that scrapes NCAA.com and exposes scoreboards, per-team season schedules, standings, and RPI behind a Redis cache. Live at `jk-college-sports-api.fly.dev`. Being consolidated into cutline.
-- [**cutline-go-sdk**](cutline-go-sdk/) — the Go client for [The Cutline](https://thecutline.app). Standings, scoreboards, conferences, player career journeys, conference tournament brackets. Instrumented for OpenTelemetry.
+- [**cutline-go-sdk**](cutline-go-sdk/) — the Go client for [The Cutline](https://thecutline.net). Standings, scoreboards, conferences, player career journeys, conference tournament brackets. Instrumented for OpenTelemetry.
 - [**cutline**](cutline/) — the Go monorepo behind The Cutline. Four services + one scheduled worker. The consolidation target for college-sports-api, athletics-ingest-platform, and wsoccer-stats.
 - [**wsoccer-stats**](wsoccer-stats/) — desktop viewer for NCAA D1 women's soccer (Tauri + React). Fresh scaffold today; being folded into the cutline platform.
 

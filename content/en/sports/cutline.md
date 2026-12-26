@@ -7,7 +7,7 @@ tags: ["ncaa", "sports", "go", "platform", "monorepo"]
 
 ## What it is
 
-**cutline** is the Go monorepo for the sports-data platform behind [The Cutline](https://thecutline.app). Four long-running services plus one scheduled worker, sharing one Postgres and one Redis.
+**cutline** is the Go monorepo for the sports-data platform behind [The Cutline](https://thecutline.net). Four long-running services plus one scheduled worker, sharing one Postgres and one Redis.
 
 It's the consolidation target for the three repos it replaces: `college-sports-api`, `athletics-ingest-platform`, and `wsoccer-stats`.
 
@@ -47,7 +47,7 @@ Active. Day-one sport is D1 women's soccer; broader sports and divisions queue b
 
 ## Licensing
 
-**Commercial, source-available, not open-sourced.** The cutline monorepo powers [The Cutline](https://thecutline.app), a for-profit platform; the repo is public to read but not licensed for reuse. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client. If you want to understand how the platform is built, the code on GitHub is the authoritative answer — just don't fork and redeploy.
+**Commercial, source-available, not open-sourced.** The cutline monorepo powers [The Cutline](https://thecutline.net), a for-profit platform; the repo is public to read but not licensed for reuse. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client. If you want to understand how the platform is built, the code on GitHub is the authoritative answer — just don't fork and redeploy.
 
 ## What you'll need
 
