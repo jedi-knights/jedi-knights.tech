@@ -5,7 +5,7 @@ date: 2026-12-25
 tags: ["assembly", "nasm", "static-analysis", "lsp", "sarif"]
 weight: 80
 aliases:
-  - /en/projects/nasm-lint/
+  - /projects/nasm-lint/
 ---
 
 ## What it is
