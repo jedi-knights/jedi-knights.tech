@@ -1,3 +1,10 @@
+## [1.24.9](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.8...1.24.9) (2026-12-28)
+
+
+### Bug Fixes
+
+* **content:** point the cutline links at thecutline.net ([4ba7f64](https://github.com/jedi-knights/jedi-knights.tech/commit/4ba7f6424cfc5ad2da2b267dc823420766dd5f2d))
+
 ## [1.24.8](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.7...1.24.8) (2026-12-25)
 
 
