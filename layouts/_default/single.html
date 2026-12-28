@@ -19,13 +19,15 @@
        F7 batch and the list.html widening: article drops flex, uses
        `mw7 center ph3 ph4-ns` so content runs the full article width
        (~77ch at f4 body — within the Measure-Wide comfort range).
-       TOC + Related move to a hairline-topped strip BELOW the
-       article when either exists (only legal/* and tag-overlapping
-       pages trigger it today), full-width within the same mw7
-       measure so there's no asymmetric rail. */}}
+       TOC renders ABOVE the article content (when `toc: true` — legal
+       pages) so section jumps are available before readers scroll;
+       Related renders BELOW the content (when tag overlap finds
+       anything). Both sit full-width within the same mw7 measure so
+       there's no asymmetric rail. The `menu-contextual.html` partial
+       is bypassed here because we need to split its two blocks across
+       top and bottom. */}}
   {{ $section := .Site.GetPage "section" .Section }}
   {{ $related := .Site.RegularPages.Related . | first 15 }}
-  {{ $hasAside := or .Params.toc $related }}
   <article class="mw7 center ph3 ph4-ns">
     <header class="mt4">
       <aside class="instapaper_ignoref b helvetica tracked">
@@ -68,6 +70,17 @@
         <span class="f6 mv4 dib tracked"> - {{ i18n "wordCount" .WordCount }} </span>
       {{ end }}
     </header>
+    {{ if .Params.toc }}
+      {{/* Table of contents at the top so readers can scan section
+           headings before committing to a read. Legal pages are the
+           only `toc: true` pages today (terms, privacy, cancellation);
+           the box's bg-light-gray + pa3 matches the Related block's
+           visual weight for consistency. */}}
+      <nav aria-label="Table of contents" class="bg-light-gray pa3 mt4 mb4 nested-list-reset nested-copy-line-height nested-links">
+        <p class="f5 b mt0 mb3">{{ i18n "whatsInThis" . }}</p>
+        {{ .TableOfContents }}
+      </nav>
+    {{ end }}
     <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "avenir"}} f4 nested-links {{ $.Param "text_color" | default "mid-gray" }}">
       {{- .Content -}}
       {{- partial "tags.html" . -}}
@@ -81,14 +94,23 @@
       </div>
     </div>
 
-    {{ if $hasAside }}
-      {{/* Below-article strip: TOC (when `toc: true`) and Related
-           (Hugo tag overlap) render here as full-width blocks rather
-           than a right rail. Hairline top rule keeps them visually
-           distinct from the body without boxing them per the Flat-
-           At-Rest + Rectangle-Default rules. */}}
+    {{ with $related }}
+      {{/* Below-article Related strip. Hairline top rule separates
+           it from the body without boxing it per the Flat-At-Rest +
+           Rectangle-Default rules. */}}
       <aside class="bt b--black-10 mt5 pt4 pb3">
-        {{- partial "menu-contextual.html" . -}}
+        <div class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links">
+          <p class="f5 b mt0 mb3">{{ i18n "related" }}</p>
+          <ul class="pa0 list">
+            {{ range . }}
+              <li class="mb2">
+                <a href="{{ .RelPermalink }}">
+                  {{- .Title -}}
+                </a>
+              </li>
+            {{ end }}
+          </ul>
+        </div>
       </aside>
     {{ end }}
   </article>
