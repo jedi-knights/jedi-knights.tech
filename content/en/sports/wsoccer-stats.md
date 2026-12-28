@@ -17,7 +17,7 @@ The surrounding effort is also consolidating — the roster, result, schedule, a
 
 ## Licensing
 
-**Commercial, source-available, not open-sourced** — part of The Cutline platform. The repo is public to read but not licensed for reuse; if you want the data behind what wsoccer-stats will eventually display, consume it through [`cutline-go-sdk`](cutline-go-sdk/) against the live [thecutline.app](https://thecutline.app) service.
+**Commercial, source-available, not open-sourced** — part of The Cutline platform. The repo is public to read but not licensed for reuse; if you want the data behind what wsoccer-stats will eventually display, consume it through [`cutline-go-sdk`](cutline-go-sdk/) against the live [thecutline.net](https://thecutline.net) service.
 
 ## Stack
 

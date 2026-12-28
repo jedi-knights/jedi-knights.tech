@@ -7,7 +7,7 @@ tags: ["ncaa", "sports", "soccer", "go", "sdk"]
 
 ## What it is
 
-**cutline-go-sdk** is the Go client for [The Cutline](https://thecutline.app) — a read-only API over NCAA standings, scoreboards, conferences, player career journeys, and conference tournament brackets.
+**cutline-go-sdk** is the Go client for [The Cutline](https://thecutline.net) — a read-only API over NCAA standings, scoreboards, conferences, player career journeys, and conference tournament brackets.
 
 The code is small enough to read in one sitting: one client, one options file, one resource file per API noun. Dependency surface is intentionally thin: `apperrors` from `go-platform` plus the OpenTelemetry API — no exporters, no gRPC, no transitive runtime dependencies.
 
@@ -75,7 +75,7 @@ Active. Tracks the Cutline API as it ships.
 ## What you'll need
 
 - **Go 1.23+**
-- **A Cutline API key** from [thecutline.app](https://thecutline.app)
+- **A Cutline API key** from [thecutline.net](https://thecutline.net)
 
 ## Where to get it
 
