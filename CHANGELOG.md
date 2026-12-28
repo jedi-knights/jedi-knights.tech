@@ -1,3 +1,10 @@
+## [1.24.10](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.9...1.24.10) (2026-12-28)
+
+
+### Bug Fixes
+
+* **site:** drop /en/ subdir so bare-path links resolve ([2fff1b1](https://github.com/jedi-knights/jedi-knights.tech/commit/2fff1b16f92938ce27423998ddb3bb82dd67c1ec))
+
 ## [1.24.9](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.8...1.24.9) (2026-12-28)
 
 
