@@ -4,9 +4,30 @@
 {{ end }}
 
 {{ define "main" }}
+  {{/* Collapsed the two-column flex (content `w-two-thirds-l` +
+       `w-30-l` right rail) on 2026-12-28 — user flagged section-
+       nested single pages (sports/cutline, tools/kyber,
+       neovim/yoda-nvim, etc.) as rendering a narrow center column
+       with heavy wrapping and dead space to the right. Root cause:
+       Ananke's default single reserved 30% of a `mw8` article for an
+       aside that only populates with a short Related list (Hugo tag
+       overlap) — a few rows at the top and then hundreds of pixels
+       of empty rail below. Body got stuck at ~683px for the whole
+       article length.
+
+       Fix mirrors the `page/single.html` intervention from the
+       F7 batch and the list.html widening: article drops flex, uses
+       `mw7 center ph3 ph4-ns` so content runs the full article width
+       (~77ch at f4 body — within the Measure-Wide comfort range).
+       TOC + Related move to a hairline-topped strip BELOW the
+       article when either exists (only legal/* and tag-overlapping
+       pages trigger it today), full-width within the same mw7
+       measure so there's no asymmetric rail. */}}
   {{ $section := .Site.GetPage "section" .Section }}
-  <article class="flex-l flex-wrap justify-between mw8 center ph3">
-    <header class="mt4 w-100">
+  {{ $related := .Site.RegularPages.Related . | first 15 }}
+  {{ $hasAside := or .Params.toc $related }}
+  <article class="mw7 center ph3 ph4-ns">
+    <header class="mt4">
       <aside class="instapaper_ignoref b helvetica tracked">
           {{/*
           CurrentSection allows us to use the section title instead of inferring from the folder.
@@ -47,7 +68,7 @@
         <span class="f6 mv4 dib tracked"> - {{ i18n "wordCount" .WordCount }} </span>
       {{ end }}
     </header>
-    <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "avenir"}} f4 nested-links {{ $.Param "text_color" | default "mid-gray" }} {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl4-l" "pr4-l" }} w-two-thirds-l">
+    <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "avenir"}} f4 nested-links {{ $.Param "text_color" | default "mid-gray" }}">
       {{- .Content -}}
       {{- partial "tags.html" . -}}
       <div class="mt6 instapaper_ignoref">
@@ -60,9 +81,15 @@
       </div>
     </div>
 
-    <aside class="w-30-l mt6-l">
-      {{- partial "menu-contextual.html" . -}}
-    </aside>
-
+    {{ if $hasAside }}
+      {{/* Below-article strip: TOC (when `toc: true`) and Related
+           (Hugo tag overlap) render here as full-width blocks rather
+           than a right rail. Hairline top rule keeps them visually
+           distinct from the body without boxing them per the Flat-
+           At-Rest + Rectangle-Default rules. */}}
+      <aside class="bt b--black-10 mt5 pt4 pb3">
+        {{- partial "menu-contextual.html" . -}}
+      </aside>
+    {{ end }}
   </article>
 {{ end }}
