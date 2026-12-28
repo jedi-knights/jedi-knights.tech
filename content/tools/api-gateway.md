@@ -5,7 +5,7 @@ date: 2026-12-25
 tags: ["go", "gateway", "reverse-proxy", "middleware"]
 weight: 60
 aliases:
-  - /en/projects/api-gateway/
+  - /projects/api-gateway/
 ---
 
 ## What it is

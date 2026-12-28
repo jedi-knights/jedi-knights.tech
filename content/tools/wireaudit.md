@@ -5,7 +5,7 @@ date: 2026-12-25
 tags: ["http", "conformance", "cli", "testing", "rfc"]
 weight: 100
 aliases:
-  - /en/projects/wireaudit/
+  - /projects/wireaudit/
 ---
 
 ## What it is

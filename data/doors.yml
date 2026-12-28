@@ -9,25 +9,25 @@
 # three lines at the body size.
 #
 # What's NOT a door: Chess, TOON, Workflows, Aurora — reachable via the
-# Work-nav landing (/en/) but not surfaced on the hero to keep the door
+# Work-nav landing (/work/) but not surfaced on the hero to keep the door
 # set curated. If one of those grows a lot, promote it by replacing one
 # of the current six.
 doors:
   - name: Neovim
-    href: /en/neovim/
+    href: /neovim/
     description: A Neovim distribution (yoda.nvim), ten plugins, and the tools behind them.
   - name: Sports
-    href: /en/sports/
+    href: /sports/
     description: MCP servers that bring live sports data to Claude. Youth soccer, women's and men's pro, and NFL.
   - name: Holocron
-    href: /en/holocron/
+    href: /holocron/
     description: A Go-native message broker with Python, TypeScript, and .NET SDKs plus a live-updating dashboard.
   - name: Identity
-    href: /en/identity/
+    href: /identity/
     description: A reference OAuth 2.0 / OIDC platform in Go — eight small services, plus the metering plane that pairs with it.
   - name: Tools
-    href: /en/tools/
+    href: /tools/
     description: Static analyzers, HTTP services, protocol auditing, test analytics, and the scaffolding we start every repo with.
   - name: Articles
-    href: /en/post/
+    href: /post/
     description: Short pieces and a book-in-progress; the first chapters are up.

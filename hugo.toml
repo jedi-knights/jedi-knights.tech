@@ -7,18 +7,18 @@ theme = 'ananke'
 # layouts/partials/site-navigation.html as a primary button and is
 # NOT part of this menu. Content sections (Holocron, Neovim, Sports,
 # Projects, Notes) are reachable through the home hero and the Work
-# index at /en/; Legal is still reachable at /en/legal/ directly.
+# index at /work/; Legal is still reachable at /legal/ directly.
 # Avoids SectionPagesMenu's wrap-10-items-across-3-rows behavior
 # (impeccable F6, 2026-12-24).
 [[menu.main]]
   name = "About"
-  url = "/en/about/"
+  url = "/about/"
   weight = 10
 [[menu.main]]
   name = "Contact"
-  url = "/en/contact/"
+  url = "/contact/"
   weight = 20
 [[menu.main]]
   name = "Work"
-  url = "/en/"
+  url = "/work/"
   weight = 30
