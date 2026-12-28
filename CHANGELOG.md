@@ -1,3 +1,10 @@
+## [1.24.12](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.11...1.24.12) (2026-12-28)
+
+
+### Bug Fixes
+
+* **layout:** move toc above article on legal pages ([5e2ff71](https://github.com/jedi-knights/jedi-knights.tech/commit/5e2ff71303025f42d59697e72dab557c7160feb1)), closes [#77](https://github.com/jedi-knights/jedi-knights.tech/issues/77)
+
 ## [1.24.11](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.10...1.24.11) (2026-12-28)
 
 
