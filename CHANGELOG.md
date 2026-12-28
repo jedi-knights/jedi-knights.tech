@@ -1,3 +1,10 @@
+## [1.24.11](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.10...1.24.11) (2026-12-28)
+
+
+### Bug Fixes
+
+* **layout:** widen section-nested single pages, drop empty right rail ([447090e](https://github.com/jedi-knights/jedi-knights.tech/commit/447090e3eb7ec54e10423f32984b270bed6b32dc))
+
 ## [1.24.10](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.9...1.24.10) (2026-12-28)
 
 
