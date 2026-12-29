@@ -1,3 +1,10 @@
+## [1.24.13](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.12...1.24.13) (2026-12-29)
+
+
+### Bug Fixes
+
+* **copy:** rename toc label to 'on this page' ([53e8342](https://github.com/jedi-knights/jedi-knights.tech/commit/53e834201e10bb285c0d4d8e9130feafe7648da6))
+
 ## [1.24.12](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.11...1.24.12) (2026-12-28)
 
 
