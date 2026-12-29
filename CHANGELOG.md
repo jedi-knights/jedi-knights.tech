@@ -1,3 +1,10 @@
+## [1.24.14](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.13...1.24.14) (2026-12-29)
+
+
+### Bug Fixes
+
+* **layout:** widen /post/ to match the f6 section-index pattern ([2127cff](https://github.com/jedi-knights/jedi-knights.tech/commit/2127cff4209b75c5c2d59c2b4fb98a9f2e822e9e))
+
 ## [1.24.13](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.12...1.24.13) (2026-12-29)
 
 
