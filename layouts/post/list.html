@@ -1,18 +1,23 @@
 {{ define "main" }}
-{{/*
-  This template is the same as the default and is here to demonstrate that if you have a content directory called "post" you can create a layouts directory, just for that section.
-   */}}
-  <article class="pa3 pa4-ns nested-copy-line-height">
-    <section class="cf ph3 ph5-l pv3 pv4-l f4 tc-l center measure-wide lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
-      {{ .Content }}
+  {{/* Hugo prefers section-specific templates over `_default/list.html`,
+       so /post/ needs its own local widening twin. This file mirrors
+       `layouts/_default/list.html` (F6 widening, 2026-12-25): `pv3 pv4-ns`
+       padding + inner section at `mw8` instead of the Ananke sample's
+       `pa3 pa4-ns` + `measure-wide tc-l` narrow-centered-ribbon.
+
+       Body is kept in sync with `layouts/_default/list.html` by hand;
+       if that file changes, bring the same change here. */}}
+  <article class="pv3 pv4-ns nested-copy-line-height">
+    <section class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
+      {{- .Content -}}
     </section>
-    <aside class="flex-ns flex-wrap justify-around mt5">
+    <section class="flex-ns flex-wrap justify-around mt5">
       {{ range .Paginator.Pages }}
         <div class="relative w-100 w-30-l mb4 bg-white">
           {{ .Render "summary" }}
         </div>
       {{ end }}
-    </aside>
-    {{ template "_internal/pagination.html" . }}
+    </section>
+    {{- template "_internal/pagination.html" . -}}
   </article>
 {{ end }}
