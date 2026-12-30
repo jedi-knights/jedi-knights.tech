@@ -3,6 +3,14 @@ languageCode = 'en-us'
 title = 'The Jedi-Knights Collective'
 theme = 'ananke'
 
+[params]
+  # Site-wide OpenGraph / Twitter card image. Hugo's internal
+  # opengraph.html and twitter_cards.html templates read this list
+  # when the current page has no `images:` front-matter of its own,
+  # so every page unfurls with a 1200x630 preview in iMessage,
+  # Slack, Twitter, etc. The path is resolved against baseURL.
+  images = ['images/og.png']
+
 # Top-nav. "Join the Collective" is hardcoded in
 # layouts/partials/site-navigation.html as a primary button and is
 # NOT part of this menu. Content sections (Holocron, Neovim, Sports,
