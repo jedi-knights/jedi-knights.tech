@@ -165,7 +165,11 @@ The cap is **opt-in per container**, never a blanket descendant selector. It pre
 
 The measure governs **prose only**. Navigation surfaces — the home-page doors, the destination list on a section index — are scanned rather than read, and take the container's full `mw8` width. See the Reading-vs-Scanning Rule below.
 
-**The Reading-vs-Scanning Rule.** Prose and navigation share containers but not widths. Text that is read left-to-right gets the measure; a list of destinations that is scanned gets the full width, and a second column (`.jk-section-index--nav`, opt in with `nav_columns: true`) once there are enough entries that one column becomes a scroll. Use multi-column flow rather than a grid for these lists: entries vary from one line to five, and a grid quantizes them into rows as tall as the tallest cell, parking dead whitespace beside every short entry.
+**The Reading-vs-Scanning Rule.** Prose and navigation share containers but not widths. Text that is read left-to-right gets the measure; a directory of destinations that is scanned gets the full width and a second column once there are enough entries that one column becomes a scroll. Use multi-column flow rather than a grid: entries vary from one line to five, and a grid quantizes them into rows as tall as the tallest cell, parking dead whitespace beside every short entry. Multicol balances by content height instead.
+
+**The Whole-Group Rule.** Once a scanned list is divided under headings, the unit that flows into the second column is the **group**, never the entry. A heading only works as a grouping cue when the eye can see the extent of what it governs, and multicol balances by height — so it will cut a flat list at whatever point evens the columns out, stranding entries under the wrong heading. Give each group a wrapper element (the `group` shortcode) so `break-inside: avoid` has something to hold onto, and let the surrounding prose `column-span: all` at the measure so the columns read as a block of directory between two sentences. Opt in with `nav_groups: true`.
+
+Vertical rhythm between groups belongs on the group box, never on the heading inside it: a heading's own top margin sits *inside* the box, so a group landing at the top of column two starts its text lower than one at the top of column one, and the two columns visibly fail to align.
 
 ## Elevation & Depth
 

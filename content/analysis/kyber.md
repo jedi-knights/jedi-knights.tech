@@ -5,6 +5,7 @@ date: 2026-12-25
 tags: ["go", "static-analysis", "code-quality", "ci"]
 weight: 50
 aliases:
+  - /tools/kyber/
   - /projects/kyber/
 ---
 

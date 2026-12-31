@@ -4,6 +4,8 @@ description: "A Go + HTMX web application for finding flaky tests, slowest cases
 date: 2026-12-25
 tags: ["testing", "ci", "go", "htmx", "flaky-tests"]
 weight: 110
+aliases:
+  - /tools/test-insights/
 ---
 
 ## What it is

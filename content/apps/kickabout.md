@@ -61,7 +61,7 @@ Kickabout is one Fly.io machine running a Go API (`cmd/kickabout` on `:8080`) an
 | Identity | OIDC relying-party to [`identity-platform-go`](/identity/identity-platform-go/) via Auth.js |
 | Token verification | RS256 + JWKS fetched from `jk-api-gateway.fly.dev/.well-known/jwks.json` |
 | Storage | Postgres 16 (Fly Managed) + `kickabout_pid` HTTP-only cookie for device-side prefill |
-| Hosting | Fly.io (`jk-kickabout`), fronted by the shared [`api-gateway`](/tools/api-gateway/) under `/kickabout` |
+| Hosting | Fly.io (`jk-kickabout`), fronted by the shared [`api-gateway`](/services/api-gateway/) under `/kickabout` |
 | Share-token entropy | 50 bits (10 chars of RFC 4648 base32, lowercase) |
 | Rate limiting | Per-(share_token, client_ip) token bucket on the public responder surface, 1 req / 6s refill, burst 10 |
 

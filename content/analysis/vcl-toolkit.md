@@ -4,6 +4,8 @@ description: "Static analysis and a test harness for VCL (Varnish Configuration 
 date: 2026-12-25
 tags: ["vcl", "varnish", "fastly", "static-analysis", "testing"]
 weight: 170
+aliases:
+  - /tools/vcl-toolkit/
 ---
 
 ## What it is

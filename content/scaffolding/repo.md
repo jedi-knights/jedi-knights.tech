@@ -4,6 +4,8 @@ description: "Hexagonal Go with cobra + viper. The reference consumer of the rep
 date: 2026-12-25
 tags: ["go", "cli", "cobra", "viper", "monorepo"]
 weight: 160
+aliases:
+  - /tools/repo/
 ---
 
 ## What it is

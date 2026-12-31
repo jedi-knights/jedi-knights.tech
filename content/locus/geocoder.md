@@ -37,7 +37,7 @@ The Census ZCTA Gazetteer (2024 vintage, public domain, ~34 000 rows) is embedde
 
 ## Deploy shape
 
-Single Fly app `jk-locus-geocoder`, `shared-cpu-1x:256MB`, `min_machines_running = 1`. Behind the shared [api-gateway](/tools/api-gateway/) at `/geocoder/*` on the apex. The `NOMINATIM_USER_AGENT` env var carries the required contact email; `NOMINATIM_ENDPOINT` can be overridden to point at a self-hosted mirror when volume outgrows public fair-use.
+Single Fly app `jk-locus-geocoder`, `shared-cpu-1x:256MB`, `min_machines_running = 1`. Behind the shared [api-gateway](/services/api-gateway/) at `/geocoder/*` on the apex. The `NOMINATIM_USER_AGENT` env var carries the required contact email; `NOMINATIM_ENDPOINT` can be overridden to point at a self-hosted mirror when volume outgrows public fair-use.
 
 ## Where to look
 

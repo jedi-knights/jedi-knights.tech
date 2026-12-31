@@ -5,6 +5,7 @@ date: 2026-12-25
 tags: ["go", "scheduler", "cron", "observability", "yaml"]
 weight: 90
 aliases:
+  - /tools/astromech/
   - /projects/astromech/
 ---
 

@@ -8,10 +8,18 @@
 # enough that a 3-column grid at ~380px per card does not wrap past
 # three lines at the body size.
 #
-# What's NOT a door: Chess, TOON, Workflows, Aurora — reachable via the
-# Work-nav landing (/work/) but not surfaced on the hero to keep the door
-# set curated. If one of those grows a lot, promote it by replacing one
-# of the current six.
+# What's NOT a door: Chess, TOON, Workflows, Aurora, and three of the
+# four sections the old Tools section split into (Testing, Scaffolding,
+# Services) — all reachable via the Work-nav landing (/work/) but not
+# surfaced on the hero to keep the door set curated. If one of those
+# grows a lot, promote it by replacing one of the current six.
+#
+# The Tools and Articles doors were replaced on 2026-12-31. Tools' URL
+# retired when the section split four ways, and no single successor
+# inherits a hero slot, so Analysis takes it as the largest of the four.
+# Articles pointed at /post/, which holds one book chapter and no
+# articles; Apps takes that slot because the hero reads stronger with a
+# finished consumer app in it than with a second tool family.
 doors:
   - name: Neovim
     href: /neovim/
@@ -25,9 +33,9 @@ doors:
   - name: Identity
     href: /identity/
     description: A reference OAuth 2.0 / OIDC platform in Go — eight small services, plus the metering plane that pairs with it.
-  - name: Tools
-    href: /tools/
-    description: Static analyzers, HTTP services, protocol auditing, test analytics, and the scaffolding we start every repo with.
-  - name: Articles
-    href: /post/
-    description: Short pieces and a book-in-progress; the first chapters are up.
+  - name: Analysis
+    href: /analysis/
+    description: Static analyzers for Go, assembly, and Varnish, plus an RFC-conformance auditor for live APIs.
+  - name: Apps
+    href: /apps/
+    description: Kickabout, a pickup-soccer scheduler that lives in your group text and skips accounts for the players.

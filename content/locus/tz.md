@@ -38,7 +38,7 @@ Offset computation is a `time.LoadLocation(name).In(time.Now()).Zone()` call. Th
 
 ## Deploy shape
 
-Single Fly app `jk-locus-tz`, `shared-cpu-1x:256MB`, scales to zero (no upstream dependency, no cache warmup, sub-second cold start). Behind the shared [api-gateway](/tools/api-gateway/) at `/tz/*` on the apex.
+Single Fly app `jk-locus-tz`, `shared-cpu-1x:256MB`, scales to zero (no upstream dependency, no cache warmup, sub-second cold start). Behind the shared [api-gateway](/services/api-gateway/) at `/tz/*` on the apex.
 
 ## Where to look
 
