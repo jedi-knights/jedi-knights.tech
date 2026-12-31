@@ -1,3 +1,21 @@
-{{ if .Site.Params.favicon }}
-<link rel="shortcut icon" href="{{ relURL ($.Site.Params.favicon) }}" type="image/x-icon" />
-{{ end }}
+{{/* Ananke's version of this partial emitted a single legacy
+     `rel="shortcut icon"` of type image/x-icon, and only when
+     `.Site.Params.favicon` was set — which it never was, so the site
+     shipped with no icon at all and browsers fell back to a blank page
+     glyph. The assets are committed under static/, so there is nothing
+     to configure and no param to gate on.
+
+     Order matters: browsers take the LAST icon link they understand, so
+     the SVG sits after the .ico. Chrome and Firefox use the SVG and get
+     a resolution-independent mark; Safari and older browsers ignore the
+     svg+xml type and keep the .ico. /favicon.ico is also requested at
+     the web root by default, without any markup, which is why that file
+     stays at static/favicon.ico rather than under static/images/.
+
+     The mark is "JK" in Avenir Next Bold on Terracotta Deep, with the
+     letterforms converted to outlines — an SVG favicon is rendered
+     outside the page, so a live <text> element would fall back to
+     whatever the viewer has installed. See DESIGN.md "The Mark". */}}
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="32x32">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
