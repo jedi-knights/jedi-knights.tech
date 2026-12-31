@@ -14,8 +14,11 @@ RUN apk add --no-cache ca-certificates curl git libstdc++ libc6-compat \
 
 WORKDIR /src
 COPY . .
+# HUGO_ENV gates the robots meta tag in layouts/_default/baseof.html. Without
+# it every deployed page shipped `noindex, nofollow` and the site was invisible
+# to search engines. ci.yml sets the same variable for its build.
 RUN git config --global --add safe.directory /src \
- && hugo --minify
+ && HUGO_ENV=production hugo --minify
 
 # Runtime: Caddy serves the compiled site over 6PN on :8080.
 # Gateway (jk-api-gateway) routes http://jk-apex.internal:8080 for the apex
