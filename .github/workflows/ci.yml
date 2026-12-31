@@ -33,12 +33,12 @@ jobs:
         run: sudo snap install dart-sass
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 18.17.1
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           fetch-depth: 0
@@ -78,7 +78,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
           submodules: recursive
@@ -101,7 +101,7 @@ jobs:
       # Semantic Release uses the committed CHANGELOG + conventional
       # commits to cut version tags. Unaffected by the deploy switch.
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 18.17.1
 
