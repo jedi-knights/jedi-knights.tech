@@ -1,14 +1,22 @@
 ---
 title: "Workflows"
-description: "The CI-pipeline utilities — release automation, commit-message linting, coverage badges, test-result publishing, Python setup and publishing — that the rest of the portfolio depends on."
+description: "Ten MIT-licensed CI tools you can drop into your own pipeline — eight of them GitHub Actions. Release automation, commit-message linting, coverage badges, test-result publishing, and Python setup and publishing."
 date: 2026-12-25
+# Lead with what a stranger can take, not with what this portfolio
+# depends on. The earlier framing — "utilities that sit underneath the
+# other projects" — described these same ten repos as private plumbing,
+# which made the section read as something not worth publishing. All ten
+# are public and MIT; eight carry an action.yml. If either count moves,
+# fix the description and the opening line with it.
 ---
 
 ## What this section is about
 
-This part of the site covers the small CI-pipeline utilities that sit underneath the other projects — the ones that run after every commit, cut every release, publish every artifact, and update every badge. Everything here lives on [github.com/jedi-knights](https://github.com/jedi-knights), all MIT-licensed.
+Ten small CI tools, all public and MIT-licensed, all free for you to use. **Eight are GitHub Actions** — add a `uses:` line and you have them. The other two are Python CLIs that run in any pipeline that lets you call a binary and read an exit code.
 
-Each one does one thing. Shaped like a GitHub Action, a stand-alone CLI, or both, so you can run them in any pipeline that lets you call a binary and read exit codes.
+Each does exactly one job: cut a release, lint a commit message, publish a test report, draw a coverage badge, bootstrap a Python environment.
+
+They were built for the projects elsewhere on this site and still run on every commit here, which is the useful thing to know about them — none of this is a demo. But none of it is specific to this portfolio either, and nothing here assumes you use any of the rest.
 
 ## A quick vocabulary for newcomers
 
