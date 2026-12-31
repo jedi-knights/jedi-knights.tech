@@ -1,3 +1,15 @@
+## [1.29.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.28.0...1.29.0) (2026-12-31)
+
+
+### Features
+
+* **content:** add aurora and cutline to the apps section ([bdc1e4e](https://github.com/jedi-knights/jedi-knights.tech/commit/bdc1e4ed4452b408d28b13e45fdffe2a87a769d3))
+
+
+### Bug Fixes
+
+* **content:** correct the licensing and pricing claims for cutline ([0a7237c](https://github.com/jedi-knights/jedi-knights.tech/commit/0a7237c7aa6871f97c03380991f750f0da424c56))
+
 ## [1.28.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.27.0...1.28.0) (2026-12-31)
 
 
