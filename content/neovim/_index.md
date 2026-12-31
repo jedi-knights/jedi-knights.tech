@@ -21,44 +21,26 @@ If you've never used Neovim, the vocabulary below will help. If you have, skip p
 
 ## What's in this section
 
+Three things, and the difference between them is where the code runs.
+
 ### The distribution
 
-- [**yoda.nvim**](yoda-nvim/) — my full Neovim distribution. Batteries-included, beginner-friendly, and set up so you can start writing code the day you install it.
+[**yoda.nvim**](yoda-nvim/) — my full Neovim distribution. Batteries-included, beginner-friendly, and set up so you can start writing code the day you install it. If a plugin is a browser extension, this is the whole browser.
 
-### General-purpose tools
+### The plugins
 
-- [**keymap-forensics.nvim**](keymap-forensics-nvim/) — a debugger for keyboard shortcuts. Tells you which plugin bound a key and which shortcut is hiding another one.
-- [**operator.nvim**](operator-nvim/) — a small library for plugin authors who want to invent their own keyboard commands without wrestling with Vim's internals.
-- [**vimhelp.nvim**](vimhelp-nvim/) — a full-text search engine over Neovim's built-in help pages. Search for a concept, not just an exact tag.
-- [**asmview.nvim**](asmview-nvim/) — compile the function at your cursor to assembly side-by-side with your source, with the asm lines for the current source line highlighted as you navigate. C, C++, Rust, Go.
-- [**yaml.nvim**](yaml-nvim/) — a YAML parsing API for Lua inside Neovim. Pure Lua, no external dependencies. A library for other plugins.
+Ten add-ons that run **inside** Neovim and change how the editor behaves: a keymap debugger, an operator-authoring library, full-text help search, a side-by-side assembly viewer, and a pure-Lua YAML parser — plus dedicated support for Python and Go.
 
-### Plugin authoring tools
+[All ten plugins →](plugins/)
 
-- [**plug-audit**](plug-audit/) — a static analyzer that checks a Neovim plugin repo against the quiet conventions every long-lived plugin ends up following.
-- [**plug-scaffold**](plug-scaffold/) — a project generator that creates a new plugin skeleton, ready to build and release on the first commit. Pairs with `plug-audit`: scaffolds are clean out of the box.
+### The tooling
 
-### Testing and CI
+Three programs that run **outside** the editor. What they operate on is a plugin repository rather than your code, so they're for people maintaining a plugin rather than people editing one: a project generator, a static analyzer, and a CI test runner with coverage.
 
-- [**neospec**](neospec/) — one Go binary that runs Lua tests for Neovim plugins and distributions in CI, with coverage. Downloads a pinned Neovim, sandboxes the environment, emits LCOV / Cobertura / JUnit / Coveralls reports. Includes a Neovim-version matrix mode with merged coverage.
-
-### Python-focused tools
-
-- [**python.nvim**](python-nvim/) — a one-stop plugin for Python development in Neovim: testing, debugging, formatting, virtual environments, and task runners.
-- [**pytest.nvim**](pytest-nvim/) — a focused plugin for running the pytest test framework from inside the editor.
-- [**invoke.nvim**](invoke-nvim/) — runs [Invoke](https://www.pyinvoke.org/) tasks (a Python task runner) from a searchable menu in Neovim.
-
-### Go-focused tools
-
-- [**go.nvim**](go-nvim/) — a full plugin for Go development in Neovim: tests, debugging, formatting, linters, and module management.
-- [**go-task.nvim**](go-task-nvim/) — runs [Task](https://taskfile.dev) commands (a modern Make replacement) from a searchable menu in Neovim.
+[All three tools →](tools/)
 
 ## Where this is going
 
-This section will grow as I publish more plugins, distributions, and command-line tools around Neovim. Expect additions covering:
-
-- More language-specific plugins (Rust, TypeScript, Lua tooling).
-- Command-line utilities that pair with Neovim but run outside it.
-- Guides for using the tools together.
+This section will grow as I publish more plugins, distributions, and command-line tools around Neovim — more language-specific plugins (Rust, TypeScript, Lua tooling) first, then guides for using the pieces together.
 
 If you'd like to follow along or contribute, everything lives under [github.com/jedi-knights](https://github.com/jedi-knights).

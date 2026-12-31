@@ -1,12 +1,21 @@
-# Doors — the six destinations rendered as the landing-page hero grid
+# Doors — the eight destinations rendered as the landing-page hero grid
 # (layouts/index.html). Single source of truth; _index.md no longer lists
 # them inline. Order here is the on-page order on all viewports.
 #
 # Shape: each door is a horizontal card at mw8 width. One column stacked
-# on mobile; 2 at tablet (-ns); 3 at wide (-l) so the six cards form a
-# clean 3x2 grid on desktop. Keep each 'description' sentence short
-# enough that a 3-column grid at ~380px per card does not wrap past
-# three lines at the body size.
+# on mobile; 2 at tablet (-ns); 3 at wide (-l). At 3 columns a card is
+# ~300px, where every 'description' below wraps to exactly four lines.
+# Keep new ones to that length: a row's cards are not height-matched, so
+# a short or long one leaves the row visibly ragged.
+#
+# Order is load-bearing at 3 columns: the three Neovim doors fill row one
+# as a block, so the split reads as one family rather than three unrelated
+# destinations that happen to be adjacent. Eight into three leaves the
+# last row holding two, so .jk-doors in jk.css drops the hairline under
+# the final row — that rule is written against a last row of two and
+# needs revisiting if the count changes. Going back to a full grid means
+# six doors or nine, and nine would mean promoting a section to fill a
+# slot rather than on merit.
 #
 # What's NOT a door: Chess, TOON, Workflows, Aurora, and three of the
 # four sections the old Tools section split into (Testing, Scaffolding,
@@ -21,9 +30,15 @@
 # articles; Apps takes that slot because the hero reads stronger with a
 # finished consumer app in it than with a second tool family.
 doors:
-  - name: Neovim
-    href: /neovim/
-    description: A Neovim distribution (yoda.nvim), ten plugins, and the tools behind them.
+  - name: yoda.nvim
+    href: /neovim/yoda-nvim/
+    description: A batteries-included Neovim distribution — a configured editor on day one, not an empty config to fill in.
+  - name: Neovim plugins
+    href: /neovim/plugins/
+    description: Ten add-ons that run inside the editor — keymap forensics, help search, an assembly viewer, Python and Go support.
+  - name: Neovim tooling
+    href: /neovim/tools/
+    description: Three programs that run outside it — a plugin generator, a repo analyzer, and a CI test runner with coverage.
   - name: Sports
     href: /sports/
     description: MCP servers that bring live sports data to Claude. Youth soccer, women's and men's pro, and NFL.
