@@ -6,7 +6,7 @@ date: 2026-12-16
 
 ## What this section is about
 
-This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Everything here lives on [GitHub](https://github.com/jedi-knights); the MCP servers, `college-sports-api`, and `cutline-go-sdk` are MIT-licensed. The Cutline platform (`cutline` monorepo, [`wsoccer-stats`](wsoccer-stats/) desktop viewer, and the hosted service at [thecutline.net](https://thecutline.net)) is commercial — source-available, not open-sourced; it has its own pricing.
+This part of the site covers the sports-data tools we've built so that **live sports data is easy to reach** — whether you want an AI assistant like Claude to answer today's questions, a Go client to pull standings into a dashboard, or a direct HTTP endpoint you can curl from anywhere. Today's standings, last night's scores, a team's upcoming schedule, how a club is doing in its conference right now. Most of it lives on [GitHub](https://github.com/jedi-knights): the MCP servers, `college-sports-api`, and `cutline-go-sdk` are MIT-licensed, and [`wsoccer-stats`](wsoccer-stats/) is public to read but carries no license. The `cutline` monorepo behind [thecutline.net](https://thecutline.net) is private. The service itself is [free to read](/apps/cutline/) — no account, no paywall.
 
 The work spans youth, college, and pro — one youth-soccer server ([ECNL and ECRL](jk-mcp-ecnl/)) came first because that's where the original frustration was, and the sibling servers for women's and men's pro leagues grew out of the same engineering once the shape of a sports MCP was settled. The NCAA stack ([college-sports-api](college-sports-api/), [cutline-go-sdk](cutline-go-sdk/)) sits on top of a separate scraper-and-cache layer because NCAA.com has no public API of its own.
 
@@ -21,6 +21,8 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 
 ## What's in this section
 
+The MCP servers come in two shapes, and it matters before you pick one. **Two are hosted** — `jk-mcp-ecnl` and `jk-mcp-nwsl` answer at a public URL, so you add one line to your MCP client config and you're done. **The other five you run yourself**: clone the repo, start the server, point your client at the local process. Nothing is missing from the self-hosted ones; they just have no endpoint we pay to keep warm. Each entry below says which it is.
+
 ### Youth soccer
 
 - [**jk-mcp-ecnl**](jk-mcp-ecnl/) — live **ECNL** (Elite Clubs National League) and **ECRL** data: schedules, standings, results, teams, clubs, and RPI ratings, for both boys and girls, every conference, every age group. Hosted as a public endpoint — no install required.
@@ -28,17 +30,17 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 ### Women's pro soccer
 
 - [**jk-mcp-nwsl**](jk-mcp-nwsl/) — live **NWSL** (National Women's Soccer League) data: scores, standings, rosters, player and team stats, historical seasons, award articles. Hosted as a public endpoint.
-- [**jk-mcp-wsl**](jk-mcp-wsl/) — **Women's Super League** (England). Teams, matches, standings, rosters, and schedule-strength analytics for the 14-team English top flight.
-- [**jk-mcp-usls**](jk-mcp-usls/) — **USL Super League**. Teams, matches, standings, rosters, and analytics for the U.S. women's league that kicked off in 2024.
+- [**jk-mcp-wsl**](jk-mcp-wsl/) — **Women's Super League** (England). Teams, matches, standings, rosters, and schedule-strength analytics for the 14-team English top flight. Run it yourself.
+- [**jk-mcp-usls**](jk-mcp-usls/) — **USL Super League**. Teams, matches, standings, rosters, and analytics for the U.S. women's league that kicked off in 2024. Run it yourself.
 
 ### Men's pro soccer
 
-- [**jk-mcp-mls**](jk-mcp-mls/) — **Major League Soccer**. 11 tools across live data and schedule-strength analytics, with Eastern and Western Conference standings.
-- [**jk-mcp-epl**](jk-mcp-epl/) — **English Premier League**. 12 tools: ESPN-backed league data plus a Pulselive/Opta feed for richer player registrations (shirt number, positional detail, Opta IDs).
+- [**jk-mcp-mls**](jk-mcp-mls/) — **Major League Soccer**. 11 tools across live data and schedule-strength analytics, with Eastern and Western Conference standings. Run it yourself.
+- [**jk-mcp-epl**](jk-mcp-epl/) — **English Premier League**. 12 tools: ESPN-backed league data plus a Pulselive/Opta feed for richer player registrations (shirt number, positional detail, Opta IDs). Run it yourself.
 
 ### American football
 
-- [**jk-mcp-nfl**](jk-mcp-nfl/) — live NFL data, advanced analytics (EPA, success rate, red-zone efficiency), betting splits (ATS, O/U, situational), and kickoff weather. 22 tools across four free data sources.
+- [**jk-mcp-nfl**](jk-mcp-nfl/) — live NFL data, advanced analytics (EPA, success rate, red-zone efficiency), betting splits (ATS, O/U, situational), and kickoff weather. 22 tools across four free data sources. Run it yourself.
 
 ### NCAA — direct APIs and SDKs
 

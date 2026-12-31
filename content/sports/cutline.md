@@ -3,6 +3,10 @@ title: "cutline"
 description: "Four services plus a scheduled worker that make up the Cutline sports-data platform — the consolidation target for college-sports-api, athletics-ingest-platform, and wsoccer-stats."
 date: 2026-12-25
 tags: ["ncaa", "sports", "go", "platform", "monorepo"]
+# Two pages carry this name on purpose. This one is the monorepo, written
+# for operators and contributors; /apps/cutline/ is the product someone
+# visits. Each links to the other — keep that pair intact so neither reads
+# as a duplicate of the other.
 ---
 
 ## What it is
@@ -13,7 +17,7 @@ It's the consolidation target for the three repos it replaces: `college-sports-a
 
 ## Who it's for
 
-Operators and contributors who want to understand or extend the platform. If you just want to **consume** the API, use [cutline-go-sdk](cutline-go-sdk/) — the SDK is the supported interface, not the services directly.
+Operators and contributors who want to understand or extend the platform. If you just want to **consume** the API, use [cutline-go-sdk](cutline-go-sdk/) — the SDK is the supported interface, not the services directly. If you want the product rather than the plumbing, [The Cutline](/apps/cutline/) describes what the thing actually does.
 
 ## The five processes
 
@@ -47,7 +51,7 @@ Active. Day-one sport is D1 women's soccer; broader sports and divisions queue b
 
 ## Licensing
 
-**Commercial, source-available, not open-sourced.** The cutline monorepo powers [The Cutline](https://thecutline.net), a for-profit platform; the repo is public to read but not licensed for reuse. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client. If you want to understand how the platform is built, the code on GitHub is the authoritative answer — just don't fork and redeploy.
+**Private, not open-sourced.** The cutline monorepo is a closed repo — this page is the public description of it, not a pointer to readable code. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client and the supported way in.
 
 ## What you'll need
 
