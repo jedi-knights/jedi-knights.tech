@@ -13,8 +13,18 @@
        body width grew from ~230px to the full 48em, which is the
        right reading measure for individual pages. Prose at mw7 is
        55-65ch — within the Measure-Wide comfort range. */}}
+  {{/* `mw7` → `jk-prose` on 2026-12-31 — that `mw7` ceiling was never
+       what this page actually rendered at. jk.css's
+       `article .lh-copy { max-width: 34em }` (specificity 0,0,1,1)
+       outranked the Tachyons `mw*` utility (0,0,1,0) and pinned the
+       inner content div to 680px / ~53 characters — under the 65-75ch
+       band prose wants — leaving ~380px of dead gutter either side at
+       1440px and a needlessly long scroll. That blanket rule is gone;
+       the measure is explicit here now. `jk-prose` caps the article at
+       --jk-measure plus its own `ph4-ns` padding, so the text column
+       lands at ~70ch and the h1 shares that column with the body. */}}
   <div class="mt2 mw8 center">
-    <article class="center cf pv5 ph3 ph4-ns mw7">
+    <article class="center cf pv5 ph3 ph4-ns jk-prose">
       <header>
         <h1 class="f1">
           {{ .Title }}

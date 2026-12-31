@@ -28,7 +28,17 @@
        top and bottom. */}}
   {{ $section := .Site.GetPage "section" .Section }}
   {{ $related := .Site.RegularPages.Related . | first 15 }}
-  <article class="mw7 center ph3 ph4-ns">
+  {{/* `mw7` → `jk-prose` on 2026-12-31. Same root cause as the F7
+       and list.html interventions above, one layer deeper: jk.css's
+       `article .lh-copy { max-width: 34em }` (specificity 0,0,1,1)
+       outranked the Tachyons `mw*` utility (0,0,1,0), so the `mw7`
+       named here never rendered — the body sat at 680px / ~53
+       characters regardless. With the blanket rule removed these
+       pages reached `mw7`'s 704px (~61ch), still short of the
+       65-75ch band prose wants and now narrower than /about/.
+       `jk-prose` puts every long-form page on the one --jk-measure
+       token instead, so prose width is consistent sitewide. */}}
+  <article class="jk-prose center ph3 ph4-ns">
     <header class="mt4">
       <aside class="instapaper_ignoref b helvetica tracked">
           {{/*

@@ -73,6 +73,15 @@
   --jk-line-tight: 1.25;
   --jk-line-copy:  1.5;
 
+  /* Reading measure for long-form body copy. Expressed in `rem` so it
+   * resolves identically wherever it is declared; `ch` would re-resolve
+   * against each element's own font-size and silently shrink when set
+   * on a wrapper that is not itself at the f4 body size. 52rem lands a
+   * ~72-character line at the f4 (20px) Avenir body size — mid-band for
+   * prose. The previous `34em` cap produced a 53-character line, which
+   * is why reading columns looked squeezed. Measured, not derived. */
+  --jk-measure: 52rem;
+
   /* --- Spacing ---
    * Geometric scale mirroring Tachyons' pa3/pa4/pa5.
    */
@@ -156,12 +165,35 @@ section {
   box-shadow: none;
 }
 
-/* Measure-Wide: long-form body copy caps at ~34em. The Ananke
- * .measure-wide class already enforces this; the reinforcement
- * below locks it in case a future theme change loosens it. */
-.measure-wide,
-article .lh-copy {
+/* Measure-Wide: long-form body copy gets a comfortable reading
+ * column — now opt-in, via `.jk-measure` / `.jk-prose`, rather than
+ * imposed on every `.lh-copy` inside an `<article>`.
+ *
+ * The old selector was `article .lh-copy` (specificity 0,0,1,1),
+ * which outranks every Tachyons `mw*` utility (0,0,1,0). /work/,
+ * /about/ and every section index put their content wrapper INSIDE
+ * `<article>`, so that one rule silently overrode the `mw8`/`mw7`
+ * widths those templates ask for and pinned them all to 680px. The
+ * home page escaped only because its `.lh-copy` sits on the
+ * `<article>` itself, not a descendant — which is why the hero
+ * looked right while every other page looked squeezed. Each of
+ * those templates already declares its own `mw*` ceiling, so
+ * dropping the blanket cap widens them to their stated width
+ * instead of letting anything run edge-to-edge. */
+.measure-wide {
   max-width: 34em;
+}
+
+/* Caps the text column itself. Use on a content wrapper that has no
+ * horizontal padding of its own. */
+.jk-measure {
+  max-width: var(--jk-measure);
+}
+
+/* Caps a prose container that carries its own `ph4-ns` padding: the
+ * padding is added on top so the measure inside stays --jk-measure. */
+.jk-prose {
+  max-width: calc(var(--jk-measure) + 2 * var(--jk-space-lg));
 }
 
 /* Reading Gray: body copy is dark-gray, not black. Applied at the
@@ -644,6 +676,68 @@ header nav a[aria-current="page"],
    * competing h2s. */
   .jk-door__title {
     font-size: 1.5rem;
+  }
+}
+
+/* ================================================================
+ * Section index — the directory pages (/work/ foremost) whose body
+ * is a lead-in paragraph followed by a long bulleted list of
+ * destinations. Two different kinds of content share one container,
+ * so they want two different widths:
+ *
+ *   - Prose is read left-to-right and needs a measure. Capped at
+ *     --jk-measure; running it to the full mw8 would give an
+ *     ~83-character line.
+ *   - The destination list is navigation, not prose. It is scanned,
+ *     each entry is independent, and it earns the container's full
+ *     width plus a second column — the same "grid of destinations"
+ *     language the home-page doors already establish, so the shape
+ *     is familiar rather than novel.
+ *
+ * Opt-in per page via `nav_columns: true` in front matter, because
+ * a section index with a handful of bullets reads better as a
+ * single column than as a two-column grid with a ragged short side.
+ * ================================================================ */
+/* The whole content flow shares one measure so the column has a
+ * single consistent right edge. Capping only paragraphs would leave
+ * the lists on a section index like /neovim/ running ~128px wider
+ * than the prose they sit between, which reads as a ragged edge
+ * rather than a deliberate one. The nav list opts back out below. */
+.jk-section-index > p,
+.jk-section-index > ul,
+.jk-section-index > ol,
+.jk-section-index > h2,
+.jk-section-index > h3,
+.jk-section-index > blockquote {
+  max-width: var(--jk-measure);
+}
+
+@media screen and (min-width: 60em) {
+  /* Multi-column flow, not a two-track grid. The entries vary from
+   * one line to five, and a grid quantizes them into rows as tall as
+   * the tallest cell — which parks a block of dead whitespace beside
+   * every short entry and gives the column a ragged, accidental
+   * rhythm. Multicol balances the two columns by content height
+   * instead, so the spacing between entries stays the single
+   * deliberate interval it is in one column.
+   *
+   * Reading order runs down column one, then down column two, which
+   * is both the DOM order and the familiar index/newspaper reading
+   * pattern — so keyboard and assistive-technology order continue to
+   * agree with the visual order. Direct-child list only: a nested
+   * sub-list inside an entry keeps its normal flow. */
+  .jk-section-index--nav > ul {
+    /* Opts back out of the shared prose measure above: this list is
+     * scanned, not read, so it takes the container's full width. */
+    max-width: none;
+    column-count: 2;
+    column-gap: var(--jk-space-xl);
+  }
+
+  /* Never split one destination across the column break — half an
+   * entry at the foot of column one is unreadable as navigation. */
+  .jk-section-index--nav > ul > li {
+    break-inside: avoid;
   }
 }
 

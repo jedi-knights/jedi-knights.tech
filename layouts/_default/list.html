@@ -18,8 +18,18 @@
        about, and contact. Letting the section handle horizontal
        padding alone keeps the content edge consistent across
        every page type at mobile. */}}
+  {{/* The `mw8` above was declared on 2026-12-25 but never rendered:
+       jk.css's `article .lh-copy { max-width: 34em }` (specificity
+       0,0,1,1) outranked the Tachyons utility (0,0,1,0), so this
+       section sat at 680px inside a 1440px viewport the whole time.
+       That blanket rule is gone, so `mw8` is now live. With the real
+       width available, the two kinds of content here get the two
+       widths they want: `jk-section-index` holds prose to the reading
+       measure, and `nav_columns: true` pages put the destination list
+       into a second column so a 12-entry directory stops reading as
+       one long scroll. See the jk-section-index block in jk.css. */}}
   <article class="pv3 pv4-ns nested-copy-line-height">
-    <section class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy {{ $.Param "text_color" | default "mid-gray" }}">
+    <section class="cf ph3 ph4-ns pv3 pv4-l f4 center mw8 lh-copy jk-section-index {{ if $.Param "nav_columns" }}jk-section-index--nav {{ end }}{{ $.Param "text_color" | default "mid-gray" }}">
       {{- .Content -}}
     </section>
     <section class="flex-ns flex-wrap justify-around mt5">

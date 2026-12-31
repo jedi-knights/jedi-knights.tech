@@ -97,7 +97,7 @@ The look rides on Ananke's defaults — black masthead, near-white body, Avenir 
 - Flat surfaces at rest; hover is where lift, shift, and dim happen.
 - Two-face headline voice: Avenir for structural hierarchy, Athelas serif for editorial titles.
 - Hairline separators do the work shadows would elsewhere.
-- Measure-controlled long-form body text (~34em) sized up (1.25rem+) for a reading room feel.
+- Measure-controlled long-form body text (~72 characters) sized up (1.25rem+) for a reading room feel.
 
 ## Colors
 
@@ -137,7 +137,7 @@ The palette is a near-white room with a black masthead, grey hairlines, and one 
 - **Display** (Avenir, 200, `clamp(2.25rem, 2rem + 2.5vw, 5rem)`, 1.25): the hero site title on the masthead. Thin-weight by design — the mass of the black band and the serif titles below do the shouting; the site name is poised, not loud.
 - **Headline** (Athelas, 100, 1.5rem, 1.25): article card titles, section titles inside long-form posts (`## What it is`, `## Who it's for`). The serif is the reading signal.
 - **Title** (Avenir, 400, 1.25rem, 1.25): sub-headlines and the few UI contexts where serif would feel off (e.g. section intros in About).
-- **Body** (Avenir, 400, 1.25rem on large (`f4`) / 1rem on small (`f5`), 1.5, max-width ~34em / `measure-wide`): article copy, descriptions, hero intros. Long enough to feel generous, constrained to a comfortable measure.
+- **Body** (Avenir, 400, 1.25rem on large (`f4`) / 1rem on small (`f5`), 1.5, max-width `--jk-measure` / 52rem / ~72 characters): article copy, descriptions, hero intros. Long enough to feel generous, constrained to a comfortable measure. The home hero intro is the one deliberate exception, held at `measure-wide` (34em) so its left edge lines up with the doors grid beneath it.
 - **Label** (Avenir, 400, 1rem, 1.25, 0.02em letter-spacing): navigation items, button labels, ghost-button inline tokens.
 
 ### Named Rules
@@ -159,7 +159,13 @@ The system is a centered single-column content measure sitting on a near-white p
 
 ### Named Rules
 
-**The Measure-Wide Rule.** Long-form body content is constrained to ~34em (`measure-wide`). Expanding the measure "to use the space" breaks the reading experience and should be rejected regardless of viewport size.
+**The Measure-Wide Rule.** Long-form body content is constrained to a reading measure — `--jk-measure` (52rem, ~72 characters at the `f4` body size), applied via `.jk-prose` on a padded container or `.jk-measure` on an unpadded one. Expanding the measure "to use the space" breaks the reading experience and should be rejected regardless of viewport size.
+
+The cap is **opt-in per container**, never a blanket descendant selector. It previously shipped as `article .lh-copy { max-width: 34em }`, whose specificity (0,0,1,1) silently outranked every Tachyons `mw*` utility (0,0,1,0) — so `/work/`, `/about/`, every section index and every project page rendered at 680px (~53 characters) no matter what width their template declared, and three separate attempts to widen them had no effect at all. A rule that overrides the layer above it is a rule nobody can see or debug.
+
+The measure governs **prose only**. Navigation surfaces — the home-page doors, the destination list on a section index — are scanned rather than read, and take the container's full `mw8` width. See the Reading-vs-Scanning Rule below.
+
+**The Reading-vs-Scanning Rule.** Prose and navigation share containers but not widths. Text that is read left-to-right gets the measure; a list of destinations that is scanned gets the full width, and a second column (`.jk-section-index--nav`, opt in with `nav_columns: true`) once there are enough entries that one column becomes a scroll. Use multi-column flow rather than a grid for these lists: entries vary from one line to five, and a grid quantizes them into rows as tall as the tallest cell, parking dead whitespace beside every short entry.
 
 ## Elevation & Depth
 
@@ -235,7 +241,8 @@ The 40/60 image-text split with Athelas title, Avenir body preview, and a ghost 
 - **Do** separate cards with hairline rules (`bb b--black-10`), not shadows or boxed containers.
 - **Do** give every interactive element a hover reaction: `dim`, `grow`, or `translateY(-2px)` depending on role.
 - **Do** keep the masthead site title at thin weight (`fw2`) and light-silver color; let the room around it carry the presence.
-- **Do** cap long-form body content at `measure-wide` (~34em) regardless of viewport width.
+- **Do** cap long-form body content at `--jk-measure` (~72 characters) regardless of viewport width, using `.jk-prose` / `.jk-measure` on the container that owns it — never a descendant selector that overrides the template's own width utility.
+- **Do** give scanned navigation lists the container's full width, and a second column once they are long enough to become a scroll.
 - **Do** ship new components as Hugo partials/shortcodes with no-JS fallbacks (no SPA primitives).
 
 ### Don't:
