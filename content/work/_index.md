@@ -1,7 +1,7 @@
 ---
 title: "Work"
 
-description: "A tech collective that builds in the open. Developer tools, platforms, plugins, writing. Most of it MIT-licensed on GitHub; some pieces are commercial."
+description: "A tech collective building developer tools, platforms, and apps. Much of it is MIT-licensed on GitHub; some of it is commercial."
 theme_version: '2.8.2'
 # Four coherent groups, each one element via the `group` shortcode so
 # they can flow in two balanced columns on wide viewports without a
@@ -17,7 +17,7 @@ aliases:
   - /tools/
 ---
 
-We're a tech collective that builds in the open — on [GitHub](https://github.com/jedi-knights). Most repos are MIT-licensed; [The Cutline](/sports/cutline/) and [Aurora](/aurora/) are source-available but not open-sourced, and each has its own pricing. Each repo's license (or absence of one) is the source of truth.
+We're a tech collective building developer tools, platforms, and apps — most of it on [GitHub](https://github.com/jedi-knights). Much of it is MIT-licensed; [The Cutline](/sports/cutline/) and [Aurora](/aurora/) are source-available but not open-sourced, and each has its own pricing. Each repo's license (or absence of one) is the source of truth.
 
 This page is the directory. Each section below describes its own work in full.
 
@@ -55,4 +55,4 @@ Things with a user interface, built on top of everything above.
 - **[Chess](/chess/)** — a C++ engine with bitboard move generation and UCI support, plus a Tauri + Three.js desktop viewer.
 {{< /group >}}
 
-If you want the origin story — how youth-sports frustrations turned into an open-source hub across many domains — the [About page](/about/) tells that.
+If you want the origin story — how youth-sports frustrations turned into a workshop spanning many domains — the [About page](/about/) tells that.
