@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Near-white ground, matching the site body color. -->
+  <rect width="1200" height="630" fill="#f4f4f4"/>
+
+  <!-- Thick terracotta column flush left — a quiet masthead bar that
+       reads as the site's identity without a logo mark. -->
+  <rect x="0" y="0" width="20" height="630" fill="#c3663a"/>
+
+  <!-- Masthead row: small label + separator. Avenir Next on the
+       live site; sans-serif fallback is fine for the png. -->
+  <g font-family="Avenir Next, Avenir, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="90" y="110" font-size="24" font-weight="500" letter-spacing="3" fill="#a2512a">
+      JEDI-KNIGHTS · COLLECTIVE
+    </text>
+
+    <!-- Display title — big, light weight to match the site hero. -->
+    <text x="90" y="245" font-size="92" font-weight="300" letter-spacing="-1.5" fill="#1a1a1a">
+      Tech built in the open.
+    </text>
+
+    <text x="90" y="310" font-size="36" font-weight="300" fill="#333333">
+      Developer tools, platforms, plugins, writing.
+    </text>
+
+    <!-- Short line list — concrete surfaces, dense -->
+    <text x="90" y="430" font-size="26" font-weight="400" fill="#555555">
+      Identity · Sports data · Holocron broker · Neovim · Apps · TOON
+    </text>
+
+    <!-- Footer row: wordmark URL on the right. -->
+    <text x="1175" y="580" font-size="24" font-weight="500" fill="#a2512a" text-anchor="end">
+      jedi-knights.tech
+    </text>
+  </g>
+
+  <!-- Thin horizontal rule above the url, tying the footer to the
+       masthead column. Terracotta at 30 percent to keep the room. -->
+  <line x1="90" y1="540" x2="1175" y2="540" stroke="#c3663a" stroke-width="2" stroke-opacity="0.3"/>
+</svg>
