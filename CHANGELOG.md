@@ -1,3 +1,11 @@
+## [1.25.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.14...1.25.0) (2026-12-31)
+
+
+### Features
+
+* **content:** add /locus/ section for jk-locus services ([32baab9](https://github.com/jedi-knights/jedi-knights.tech/commit/32baab92948e84fd04ee2975cb1680b78136e199))
+* **content:** add kickabout project page and site og image ([3f18593](https://github.com/jedi-knights/jedi-knights.tech/commit/3f185930a73d17cce78322a03d1dcc6797f75f37))
+
 ## [1.24.14](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.13...1.24.14) (2026-12-29)
 
 
