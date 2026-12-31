@@ -1,3 +1,10 @@
+## [1.25.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.0...1.25.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **layout:** stop measure cap from overriding declared widths ([8062900](https://github.com/jedi-knights/jedi-knights.tech/commit/80629005603df3893361a840db039af98aca0b9e))
+
 ## [1.25.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.24.14...1.25.0) (2026-12-31)
 
 
