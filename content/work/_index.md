@@ -50,7 +50,7 @@ Sources of structured data, and the wire formats that carry it.
 {{< group title="Applications" >}}
 Things with a user interface, built on top of everything above.
 
-- **[Apps](/apps/)** — [Kickabout](/apps/kickabout/) is a pickup-soccer scheduler: propose a few times, everyone taps in from the group text, lock in the winner. No accounts for players.
+- **[Kickabout](/apps/kickabout/)** — a pickup-soccer scheduler: propose a few times, everyone taps in from the group text, lock in the winner. No accounts for players.
 - **[Aurora](/aurora/)** — a unified personal-productivity app. Thinking, journaling, and planning in three modes over one store. In development.
 - **[Chess](/chess/)** — a C++ engine with bitboard move generation and UCI support, plus a Tauri + Three.js desktop viewer.
 {{< /group >}}
