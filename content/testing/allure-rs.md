@@ -4,6 +4,8 @@ description: "Same report shape, no JVM. For teams that love Allure's report for
 date: 2026-12-25
 tags: ["rust", "testing", "reporting", "allure"]
 weight: 120
+aliases:
+  - /tools/allure-rs/
 ---
 
 ## What it is

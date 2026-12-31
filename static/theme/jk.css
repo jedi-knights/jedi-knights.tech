@@ -681,28 +681,23 @@ header nav a[aria-current="page"],
 
 /* ================================================================
  * Section index — the directory pages (/work/ foremost) whose body
- * is a lead-in paragraph followed by a long bulleted list of
- * destinations. Two different kinds of content share one container,
- * so they want two different widths:
+ * is a lead-in paragraph followed by grouped lists of destinations.
  *
- *   - Prose is read left-to-right and needs a measure. Capped at
- *     --jk-measure; running it to the full mw8 would give an
- *     ~83-character line.
- *   - The destination list is navigation, not prose. It is scanned,
- *     each entry is independent, and it earns the container's full
- *     width plus a second column — the same "grid of destinations"
- *     language the home-page doors already establish, so the shape
- *     is familiar rather than novel.
- *
- * Opt-in per page via `nav_columns: true` in front matter, because
- * a section index with a handful of bullets reads better as a
- * single column than as a two-column grid with a ragged short side.
- * ================================================================ */
-/* The whole content flow shares one measure so the column has a
- * single consistent right edge. Capping only paragraphs would leave
- * the lists on a section index like /neovim/ running ~128px wider
+ * Every entry in those lists carries a real sentence or three of
+ * description, usually dense with inline links, so the whole flow is
+ * read rather than scanned and the whole flow shares one measure.
+ * Capping only paragraphs would leave the lists running ~128px wider
  * than the prose they sit between, which reads as a ragged edge
- * rather than a deliberate one. The nav list opts back out below. */
+ * rather than a deliberate one.
+ *
+ * The `--nav` modifier that ran /work/'s flat list in two balanced
+ * columns became `--groups` on 2026-12-31. The entry stopped being
+ * the right unit to flow into a second column once those entries were
+ * grouped under headings: multicol balances by content height, so it
+ * cuts at an arbitrary point and strands entries under the wrong
+ * heading. The unit is now the whole group, wrapped by the `group`
+ * shortcode so `break-inside: avoid` has an element to hold onto.
+ * ================================================================ */
 .jk-section-index > p,
 .jk-section-index > ul,
 .jk-section-index > ol,
@@ -712,32 +707,71 @@ header nav a[aria-current="page"],
   max-width: var(--jk-measure);
 }
 
+/* All vertical rhythm between groups lives on the group box, never on
+ * the heading inside it. A heading's own top margin would sit *inside*
+ * the box, so a group that lands at the top of column two would start
+ * its text lower than a group at the top of column one — the two
+ * columns measurably fail to align at the top. Zeroing it and spacing
+ * the boxes instead keeps every column top flush.
+ *
+ * Binding the heading tightly to what follows is the other half: at
+ * the default margin it reads as equidistant from the list above and
+ * the list below, so it floats between two groups instead of
+ * introducing one. */
+.jk-group {
+  margin-bottom: var(--jk-space-lg);
+}
+
+.jk-group__title {
+  margin-top: 0;
+  margin-bottom: var(--jk-space-sm);
+}
+
+.jk-group__title + p {
+  margin-top: 0;
+}
+
+.jk-group > ul:last-child {
+  margin-bottom: 0;
+}
+
 @media screen and (min-width: 60em) {
-  /* Multi-column flow, not a two-track grid. The entries vary from
-   * one line to five, and a grid quantizes them into rows as tall as
-   * the tallest cell — which parks a block of dead whitespace beside
-   * every short entry and gives the column a ragged, accidental
-   * rhythm. Multicol balances the two columns by content height
-   * instead, so the spacing between entries stays the single
-   * deliberate interval it is in one column.
-   *
-   * Reading order runs down column one, then down column two, which
-   * is both the DOM order and the familiar index/newspaper reading
-   * pattern — so keyboard and assistive-technology order continue to
-   * agree with the visual order. Direct-child list only: a nested
-   * sub-list inside an entry keeps its normal flow. */
-  .jk-section-index--nav > ul {
-    /* Opts back out of the shared prose measure above: this list is
-     * scanned, not read, so it takes the container's full width. */
-    max-width: none;
+  .jk-section-index--groups {
+    /* Multi-column flow, not a two-track grid. The groups hold three
+     * to five entries each, and a grid quantizes them into rows as
+     * tall as the tallest cell — which parks a block of dead space
+     * under every short group. Multicol balances by content height
+     * instead, so the four groups split into two columns of roughly
+     * equal depth whatever their entry counts are.
+     *
+     * Reading order runs down column one, then down column two: both
+     * the DOM order and the familiar index reading pattern, so
+     * keyboard and assistive-technology order still agree with the
+     * visual order. */
     column-count: 2;
     column-gap: var(--jk-space-xl);
   }
 
-  /* Never split one destination across the column break — half an
-   * entry at the foot of column one is unreadable as navigation. */
-  .jk-section-index--nav > ul > li {
+  /* The intro and the closing line are prose, read left to right.
+   * They sit outside the columns at the reading measure, so the
+   * columns read as a block of directory between two sentences. */
+  .jk-section-index--groups > p {
+    column-span: all;
+  }
+
+  /* Never split one group across the column break. */
+  .jk-group {
     break-inside: avoid;
+    /* Each column is ~460px at mw8, comfortably inside the measure,
+     * so the shared cap above would never bind here — but the group's
+     * own children still inherit it. Releasing it lets an entry use
+     * the full column. */
+    max-width: none;
+  }
+
+  .jk-group > p,
+  .jk-group > ul {
+    max-width: none;
   }
 }
 

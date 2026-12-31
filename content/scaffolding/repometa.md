@@ -4,6 +4,8 @@ description: "A bounded Go library that scans a source repository and reports it
 date: 2026-12-25
 tags: ["go", "library", "repo-analysis", "monorepo"]
 weight: 150
+aliases:
+  - /tools/repometa/
 ---
 
 ## What it is

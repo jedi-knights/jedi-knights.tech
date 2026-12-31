@@ -1,0 +1,17 @@
+{{/* One group on a directory page: a heading, an optional lead-in
+     sentence, and the list of destinations it governs.
+
+     This exists so the group is a single element. Plain markdown emits
+     the heading, paragraph, and list as flat siblings, which cannot be
+     laid out as a unit — a multi-column flow balances by content height
+     and so cuts a group at an arbitrary point, stranding entries under
+     the wrong heading. With a wrapper, `break-inside: avoid` keeps each
+     group whole and the columns still balance. See
+     .jk-section-index--groups in jk.css.
+
+     The heading stays an h2 so the document outline is unchanged from
+     the markdown version. */}}
+<div class="jk-group">
+  <h2 class="jk-group__title">{{ .Get "title" }}</h2>
+  {{ .Inner | markdownify }}
+</div>

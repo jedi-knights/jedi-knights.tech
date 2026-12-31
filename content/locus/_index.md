@@ -55,7 +55,7 @@ Call any of these today and you get `501 Not Implemented` with a JSON body that 
                                            (CC-BY-SA)
 ```
 
-Every service runs on Fly.io behind the shared [api-gateway](/tools/api-gateway/). The browser never calls a `jk-locus-*` Fly app directly — consumer apps proxy through their own Go API, which keeps attribution rendering centralized and sidesteps CORS entirely. Every response carries an `attribution` string; any rendered UI must surface it.
+Every service runs on Fly.io behind the shared [api-gateway](/services/api-gateway/). The browser never calls a `jk-locus-*` Fly app directly — consumer apps proxy through their own Go API, which keeps attribution rendering centralized and sidesteps CORS entirely. Every response carries an `attribution` string; any rendered UI must surface it.
 
 ## Attribution
 

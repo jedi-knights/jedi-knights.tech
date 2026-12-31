@@ -52,7 +52,7 @@ Results are normalized before returning: nodes, ways, and relations collapse to 
 
 ## Deploy shape
 
-Single Fly app `jk-locus-places`, `shared-cpu-1x:256MB`, `min_machines_running = 1` (cache warmup matters). Behind the shared [api-gateway](/tools/api-gateway/) at `/places/*` on the apex. The runtime image is distroless; the binary is ~15 MiB with the ZCTA data embedded.
+Single Fly app `jk-locus-places`, `shared-cpu-1x:256MB`, `min_machines_running = 1` (cache warmup matters). Behind the shared [api-gateway](/services/api-gateway/) at `/places/*` on the apex. The runtime image is distroless; the binary is ~15 MiB with the ZCTA data embedded.
 
 ## Where to look
 

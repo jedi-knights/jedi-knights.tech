@@ -4,6 +4,8 @@ description: "A small, intentional language for requirements that reads like mar
 date: 2026-12-25
 tags: ["dsl", "requirements", "bdd", "gherkin", "gauge"]
 weight: 130
+aliases:
+  - /tools/lexicon/
 ---
 
 ## What it is

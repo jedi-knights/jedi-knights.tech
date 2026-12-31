@@ -4,6 +4,8 @@ description: "A Go utility that creates a new Go project with a hexagonal layout
 date: 2026-12-25
 tags: ["go", "scaffolding", "cli", "template"]
 weight: 140
+aliases:
+  - /tools/scaffit/
 ---
 
 ## What it is
