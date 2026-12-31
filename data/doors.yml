@@ -53,4 +53,4 @@ doors:
     description: Static analyzers for Go, assembly, and Varnish, plus an RFC-conformance auditor for live APIs.
   - name: Apps
     href: /apps/
-    description: Kickabout, a pickup-soccer scheduler that lives in your group text and skips accounts for the players.
+    description: Kickabout for pickup soccer, Aurora for thinking and planning, and The Cutline for college sports standings.

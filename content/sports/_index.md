@@ -21,6 +21,8 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 
 ## What's in this section
 
+The MCP servers come in two shapes, and it matters before you pick one. **Two are hosted** — `jk-mcp-ecnl` and `jk-mcp-nwsl` answer at a public URL, so you add one line to your MCP client config and you're done. **The other five you run yourself**: clone the repo, start the server, point your client at the local process. Nothing is missing from the self-hosted ones; they just have no endpoint we pay to keep warm. Each entry below says which it is.
+
 ### Youth soccer
 
 - [**jk-mcp-ecnl**](jk-mcp-ecnl/) — live **ECNL** (Elite Clubs National League) and **ECRL** data: schedules, standings, results, teams, clubs, and RPI ratings, for both boys and girls, every conference, every age group. Hosted as a public endpoint — no install required.
@@ -28,17 +30,17 @@ If you want the short version: an MCP server fixes the "I don't know, my trainin
 ### Women's pro soccer
 
 - [**jk-mcp-nwsl**](jk-mcp-nwsl/) — live **NWSL** (National Women's Soccer League) data: scores, standings, rosters, player and team stats, historical seasons, award articles. Hosted as a public endpoint.
-- [**jk-mcp-wsl**](jk-mcp-wsl/) — **Women's Super League** (England). Teams, matches, standings, rosters, and schedule-strength analytics for the 14-team English top flight.
-- [**jk-mcp-usls**](jk-mcp-usls/) — **USL Super League**. Teams, matches, standings, rosters, and analytics for the U.S. women's league that kicked off in 2024.
+- [**jk-mcp-wsl**](jk-mcp-wsl/) — **Women's Super League** (England). Teams, matches, standings, rosters, and schedule-strength analytics for the 14-team English top flight. Run it yourself.
+- [**jk-mcp-usls**](jk-mcp-usls/) — **USL Super League**. Teams, matches, standings, rosters, and analytics for the U.S. women's league that kicked off in 2024. Run it yourself.
 
 ### Men's pro soccer
 
-- [**jk-mcp-mls**](jk-mcp-mls/) — **Major League Soccer**. 11 tools across live data and schedule-strength analytics, with Eastern and Western Conference standings.
-- [**jk-mcp-epl**](jk-mcp-epl/) — **English Premier League**. 12 tools: ESPN-backed league data plus a Pulselive/Opta feed for richer player registrations (shirt number, positional detail, Opta IDs).
+- [**jk-mcp-mls**](jk-mcp-mls/) — **Major League Soccer**. 11 tools across live data and schedule-strength analytics, with Eastern and Western Conference standings. Run it yourself.
+- [**jk-mcp-epl**](jk-mcp-epl/) — **English Premier League**. 12 tools: ESPN-backed league data plus a Pulselive/Opta feed for richer player registrations (shirt number, positional detail, Opta IDs). Run it yourself.
 
 ### American football
 
-- [**jk-mcp-nfl**](jk-mcp-nfl/) — live NFL data, advanced analytics (EPA, success rate, red-zone efficiency), betting splits (ATS, O/U, situational), and kickoff weather. 22 tools across four free data sources.
+- [**jk-mcp-nfl**](jk-mcp-nfl/) — live NFL data, advanced analytics (EPA, success rate, red-zone efficiency), betting splits (ATS, O/U, situational), and kickoff weather. 22 tools across four free data sources. Run it yourself.
 
 ### NCAA — direct APIs and SDKs
 
