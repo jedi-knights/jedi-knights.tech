@@ -198,6 +198,20 @@ Mostly rectangular. Small radius where radius appears at all.
 
 **The Rectangle-Default Rule.** Surfaces are rectangles. Radius is a signal specific to interactive chips, buttons, and tokens — 0.25rem max. Rounding article cards or image containers breaks the editorial feel.
 
+## The Mark
+
+The site has no logo and does not want one. Where an identity is needed at display size, a flush-left terracotta column stands in for it — see `static/images/og.svg`, where a 20px bar carries the masthead on its own.
+
+That device does not survive a browser tab. At 16px a near-white ground dissolves into light browser chrome and leaves a stray terracotta tick, and a bar alone identifies nothing. So the favicon is the one place the system spends a real mark: **"JK" in Avenir Next Bold, near-white on a Terracotta Deep tile.**
+
+- **Terracotta as a fill is deliberate here.** Elsewhere the accent is reserved for interactive surfaces, and Honeyed Terracotta is explicitly barred from persistent fills on large near-white surfaces. A 16px tile is neither large nor near-white, and the solid fill is what makes the icon findable in a crowded tab strip. The resting value `#a2512a` is used, not the hover value.
+- **Sized for 32px, not 16px.** A 16 CSS-px tab favicon renders at 32 device pixels on any HiDPI display, which is where the two letters are actually read. Judging the mark at 16px alone rejects a monogram that is in fact crisp in practice.
+- **The letterforms are outlines, not text.** An SVG favicon is rendered outside the page, so a live `<text>` element falls back to whatever font the viewer happens to have. The paths are extracted from Avenir Next Bold at build-authoring time and committed.
+
+### Named Rules
+
+**The Tab-Legibility Rule.** The mark is judged at 32 device pixels against both light (`#dee1e6`) and dark (`#202124`) browser chrome before it ships. Contrast comes from the tile, not from the letterforms — a mark that relies on a near-white ground disappears into light chrome, and terracotta-on-black goes muddy at tab size.
+
 ## Components
 
 ### Buttons
