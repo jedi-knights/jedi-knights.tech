@@ -1,3 +1,10 @@
+## [1.28.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.27.0...1.28.0) (2026-12-31)
+
+
+### Features
+
+* **content:** split the neovim door into three destinations ([9746687](https://github.com/jedi-knights/jedi-knights.tech/commit/9746687dea21147406f0b10bd77ac8640ecdfaa3))
+
 ## [1.27.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.26.0...1.27.0) (2026-12-31)
 
 
