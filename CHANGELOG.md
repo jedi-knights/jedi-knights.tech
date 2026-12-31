@@ -1,3 +1,10 @@
+## [1.25.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.1...1.25.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **build:** set hugo_env=production so deployed pages are indexable ([8a96c36](https://github.com/jedi-knights/jedi-knights.tech/commit/8a96c3654fd0da76b75a26ce670cbf047563feea))
+
 ## [1.25.1](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.0...1.25.1) (2026-12-31)
 
 
