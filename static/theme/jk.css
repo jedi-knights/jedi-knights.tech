@@ -625,6 +625,13 @@ header nav a[aria-current="page"],
   text-decoration: none;
 }
 
+/* The hairline separates a door from the door below it, so the final
+ * row has nothing to separate from and drops it. Stacked, that is the
+ * last card. See the breakpoints below for the multi-column cases. */
+.jk-door:last-child {
+  border-bottom: none;
+}
+
 /* Title: Athelas serif in dark-gray at rest; the a:hover rule above
  * already shifts the color to Honeyed Terracotta on hover-with-the-
  * accent-rules intact (link is the whole card). */
@@ -645,25 +652,32 @@ header nav a[aria-current="page"],
   max-width: 34em;
 }
 
-/* At tablet width (-ns / 30em+), split into a 2x2 grid; the gap
- * aligns with the lg spacing token so vertical and horizontal rhythm
- * match. The bottom border on each card doubles as the separator
- * row — no extra divider needed. */
+/* At tablet width (-ns / 30em+), two columns; the gap aligns with the
+ * xl spacing token so vertical and horizontal rhythm match. Eight
+ * doors fill this as a clean 4x2.
+ *
+ * Both multi-column breakpoints end on a row of two — four full rows
+ * at two columns, a short final row at three — so one rule covers the
+ * pair. It is tied to the door count in data/doors.yml: change the
+ * count and the final row's span changes with it. */
 @media screen and (min-width: 30em) {
   .jk-doors {
     grid-template-columns: 1fr 1fr;
     column-gap: var(--jk-space-xl);
   }
+  .jk-door:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
 }
 
-/* On wide viewports (-l / 60em+), the six destinations lay out as a
- * 3x2 grid. Six cards on one row at 1440px produces ~220px-wide
- * slivers — too narrow for the Athelas card titles and the three-line
- * descriptions — so the second row carries the overflow. Reading
- * order stays left-to-right, top-to-bottom. The new row-gap gives
- * the second row breathing room without blowing out the section.
- * Doors expanded from 4 to 6 on 2026-12-25 — Identity + Tools added
- * to the original Neovim / Sports / Holocron / Articles set. */
+/* On wide viewports (-l / 60em+), the eight destinations lay out three
+ * across. All eight on one row at 1440px produces ~130px slivers — too
+ * narrow for the Athelas card titles and the four-line descriptions —
+ * so the grid wraps. Reading order stays left-to-right, top-to-bottom,
+ * which puts the three Neovim doors in row one as a block. The row-gap
+ * gives the later rows breathing room without blowing out the section.
+ * Doors went 4 → 6 on 2026-12-25, then 6 → 8 on 2026-12-31 when the
+ * single Neovim door split into distribution / plugins / tooling. */
 @media screen and (min-width: 60em) {
   .jk-doors {
     grid-template-columns: repeat(3, 1fr);
@@ -672,7 +686,7 @@ header nav a[aria-current="page"],
   }
   /* At three-across the card bodies are wider than the four-across
    * previous layout. Keep the slightly-tighter title scale so a
-   * two-row grid still reads as a secondary element, not six
+   * multi-row grid still reads as a secondary element, not eight
    * competing h2s. */
   .jk-door__title {
     font-size: 1.5rem;
