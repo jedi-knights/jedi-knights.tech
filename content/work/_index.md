@@ -28,7 +28,7 @@ Install and run while building software — in your editor, from a terminal, or 
 - **[Analysis](/analysis/)** — analyzers that read your code or your traffic and report what's wrong. Go, assembly, Varnish, and live-API conformance.
 - **[Testing](/testing/)** — the chain from a written requirement to a report someone actually reads.
 - **[Scaffolding](/scaffolding/)** — tools for the shape of a repository: one writes a new one, two read an existing one.
-- **[Workflows](/workflows/)** — ten CI tools for your pipeline, eight of them GitHub Actions: release automation, commit linting, coverage badges, test-result publishing.
+- **[Workflows](/workflows/)** — nine CI tools for your pipeline, eight of them GitHub Actions: release automation, commit linting, coverage badges, test-result publishing.
 {{< /group >}}
 
 {{< group title="Platforms and infrastructure" >}}

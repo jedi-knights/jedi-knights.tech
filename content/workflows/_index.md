@@ -1,18 +1,23 @@
 ---
 title: "Workflows"
-description: "Ten MIT-licensed CI tools you can drop into your own pipeline — eight of them GitHub Actions. Release automation, commit-message linting, coverage badges, test-result publishing, and Python setup and publishing."
+description: "Nine MIT-licensed CI tools you can drop into your own pipeline — eight of them GitHub Actions. Release automation, commit-message linting, coverage badges, test-result publishing, and Python setup and publishing."
 date: 2026-12-25
 # Lead with what a stranger can take, not with what this portfolio
 # depends on. The earlier framing — "utilities that sit underneath the
-# other projects" — described these same ten repos as private plumbing,
-# which made the section read as something not worth publishing. All ten
+# other projects" — described these same repos as private plumbing,
+# which made the section read as something not worth publishing. All nine
 # are public and MIT; eight carry an action.yml. If either count moves,
 # fix the description and the opening line with it.
+#
+# Was ten. python-semantic-release was archived on 2026-12-31: it never
+# cut a release, and its repo name, its pyproject `name`, and its
+# `python_semantic_release` module directory all collided with the
+# canonical upstream, which that module would shadow on sys.path.
 ---
 
 ## What this section is about
 
-Ten small CI tools, all public and MIT-licensed, all free for you to use. **Eight are GitHub Actions** — add a `uses:` line and you have them. The other two are Python CLIs that run in any pipeline that lets you call a binary and read an exit code.
+Nine small CI tools, all public and MIT-licensed, all free for you to use. **Eight are GitHub Actions** — add a `uses:` line and you have them. The ninth is a Python CLI that runs in any pipeline that lets you call a binary and read an exit code.
 
 Each does exactly one job: cut a release, lint a commit message, publish a test report, draw a coverage badge, bootstrap a Python environment.
 
@@ -29,11 +34,10 @@ They were built for the projects elsewhere on this site and still run on every c
 
 ### Semantic release implementations
 
-Three implementations of the semantic-release idea, one per language, each independent so a Go project doesn't need a Node runtime to cut a release:
+Implementations of the semantic-release idea that don't drag a Node runtime into a project that has no other use for one:
 
-- [**go-semantic-release**](https://github.com/jedi-knights/go-semantic-release) — Go implementation. One binary, no Node needed.
-- [**python-semantic-release**](https://github.com/jedi-knights/python-semantic-release) — Python implementation.
-- [**relforge**](https://github.com/jedi-knights/relforge) — a second Python implementation, pure Python with zero native extensions. Written to see how small the semantic-release surface can be if you commit to a minimal dependency set.
+- [**go-semantic-release**](https://github.com/jedi-knights/go-semantic-release) — the maintained one, and the one to reach for. A single Go binary, no Node needed, released regularly.
+- [**relforge**](https://github.com/jedi-knights/relforge) — a pure-Python take with zero native extensions, written to see how small the semantic-release surface gets on a minimal dependency set. An experiment — it has never cut a release, so treat it as a sketch rather than something to depend on.
 - [**detect-semantic-release**](https://github.com/jedi-knights/detect-semantic-release) — a GitHub Action that wraps `go-semantic-release` and exposes the next version / released flag as job outputs, so downstream steps can gate on "did this commit cut a release?"
 
 ### Commit-message linting
@@ -53,7 +57,7 @@ Three implementations of the semantic-release idea, one per language, each indep
 
 ## Where this is going
 
-The semantic-release trio keeps tracking Conventional Commits as the spec clarifies. A JavaScript / TypeScript port is on the list but not written yet; most JS projects use `semantic-release/semantic-release` upstream, and that upstream is excellent, so the port is low priority.
+`go-semantic-release` keeps tracking Conventional Commits as the spec clarifies. A JavaScript / TypeScript port is on the list but not written yet; most JS projects use `semantic-release/semantic-release` upstream, and that upstream is excellent, so the port is low priority.
 
 New GitHub Actions land when something that was a copy-pasted inline step shows up in a third repo — that's the trigger to extract it into its own Action.
 
