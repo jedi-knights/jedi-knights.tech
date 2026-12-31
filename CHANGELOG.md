@@ -1,3 +1,15 @@
+## [1.26.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.2...1.26.0) (2026-12-31)
+
+
+### Features
+
+* **brand:** add a jk monogram favicon and wire up the icon tags ([163f585](https://github.com/jedi-knights/jedi-knights.tech/commit/163f58522f064f9af169af3b03e00eea45e04990))
+
+
+### Bug Fixes
+
+* **config:** enable robots.txt and drop the config file hugo ignored ([74543eb](https://github.com/jedi-knights/jedi-knights.tech/commit/74543ebabaad8f15df3f2527e998702a90277d5e))
+
 ## [1.25.2](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.1...1.25.2) (2026-12-31)
 
 
