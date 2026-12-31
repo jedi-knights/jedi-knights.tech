@@ -51,7 +51,7 @@ Active. Day-one sport is D1 women's soccer; broader sports and divisions queue b
 
 ## Licensing
 
-**Commercial, source-available, not open-sourced.** The cutline monorepo powers [The Cutline](https://thecutline.net), a for-profit platform; the repo is public to read but not licensed for reuse. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client. If you want to understand how the platform is built, the code on GitHub is the authoritative answer — just don't fork and redeploy.
+**Private, not open-sourced.** The cutline monorepo is a closed repo — this page is the public description of it, not a pointer to readable code. If you want to **consume** data from The Cutline, [`cutline-go-sdk`](cutline-go-sdk/) is the MIT-licensed Go client and the supported way in.
 
 ## What you'll need
 

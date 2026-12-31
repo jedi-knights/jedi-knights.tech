@@ -17,7 +17,7 @@ aliases:
   - /tools/
 ---
 
-We're a tech collective building developer tools, platforms, and apps — most of it on [GitHub](https://github.com/jedi-knights). Much of it is MIT-licensed; [The Cutline](/sports/cutline/) and [Aurora](/aurora/) are source-available but not open-sourced, and each has its own pricing. Each repo's license (or absence of one) is the source of truth.
+We're a tech collective building developer tools, platforms, and apps — most of it on [GitHub](https://github.com/jedi-knights). Much of it is MIT-licensed. Two things are not: [Aurora](/apps/aurora/) is commercial, with a free trial, and [The Cutline](/apps/cutline/) is free to read but built on a private repo. Each repo's license (or absence of one) is the source of truth.
 
 This page is the directory. Each section below describes its own work in full.
 
@@ -51,7 +51,8 @@ Sources of structured data, and the wire formats that carry it.
 Things with a user interface, built on top of everything above.
 
 - **[Kickabout](/apps/kickabout/)** — a pickup-soccer scheduler: propose a few times, everyone taps in from the group text, lock in the winner. No accounts for players.
-- **[Aurora](/aurora/)** — a unified personal-productivity app. Thinking, journaling, and planning in three modes over one store. Live, with a free trial.
+- **[Aurora](/apps/aurora/)** — a unified personal-productivity app. Thinking, journaling, and planning in three modes over one store. Live, with a free trial.
+- **[The Cutline](/apps/cutline/)** — a college-sports reader that shows each sport's own standings: RPI for soccer, NET and Quadrants for basketball. Live and free to read.
 - **[Chess](/chess/)** — a C++ engine with bitboard move generation and UCI support, plus a Tauri + Three.js desktop viewer.
 {{< /group >}}
 
