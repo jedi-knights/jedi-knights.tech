@@ -1,3 +1,10 @@
+## [1.27.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.26.0...1.27.0) (2026-12-31)
+
+
+### Features
+
+* **content:** reposition from open-source thesis to craft ([1e86eee](https://github.com/jedi-knights/jedi-knights.tech/commit/1e86eee9cda7524281877fb01f70aaf1f11bb685))
+
 ## [1.26.0](https://github.com/jedi-knights/jedi-knights.tech/compare/1.25.2...1.26.0) (2026-12-31)
 
 
