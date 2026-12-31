@@ -3,6 +3,13 @@ languageCode = 'en-us'
 title = 'The Jedi-Knights Collective'
 theme = 'ananke'
 
+# Emits /robots.txt from layouts/robots.txt, which allows crawling and
+# advertises /sitemap.xml. Both are gated on HUGO_ENV=production, set by
+# the Dockerfile build and ci.yml. This flag lived in a config.toml that
+# Hugo never read — hugo.toml takes precedence when both exist — so the
+# template was in the tree but the file 404'd on the live site.
+enableRobotsTXT = true
+
 [params]
   # Site-wide OpenGraph / Twitter card image. Hugo's internal
   # opengraph.html and twitter_cards.html templates read this list
